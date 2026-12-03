@@ -1,0 +1,130 @@
+{
+  "items": [
+    {
+      "year": 2026,
+      "names": [
+        "Robert E. Hall",
+        "Michael Woodford"
+      ],
+      "images": [
+        "./assets/hero/2026-hall.jpg",
+        "./assets/hero/2026-woodford.jpg"
+      ],
+      "sourceUrl": "https://www.nobelprize.org/all-nobel-prizes-2026/",
+      "originalImageUrls": [
+        "https://www.nobelprize.org/uploads/2026/10/1-3_2-6acc90cf7298a-scaled.jpg",
+        "https://www.nobelprize.org/uploads/2026/10/2-3_2-6acc90d665b9a-scaled.jpg"
+      ],
+      "credit": "Ill. Niklas Elmehed © Nobel Prize Outreach",
+      "status": "verified",
+      "checkedAt": "2026-10-17",
+      "termsUrl": "https://www.nobelprize.org/about/copyright-information/",
+      "usage": "노벨 저작권 안내의 편집·교육 목적 및 비공개 개인 이용 조항. 작가·저작권·출처 표기. 2024·2025는 공식 교육 PDF의 개별 그림을 픽셀 내용 변경 없이 추출하고 무손실 PNG로 인코딩. 2026은 공식 원본 파일을 보존. 확대·축소 표시 외 자르기·채도 변경 없음. 원본 및 저작권 표시는 정보 패널에 보존합니다.",
+      "originalImages": [
+        "./assets/hero/2026-hall.jpg",
+        "./assets/hero/2026-woodford.jpg"
+      ],
+      "faces": [
+        {
+          "id": "1069",
+          "name": "Robert E. Hall",
+          "image": "./assets/faces/1069.png"
+        },
+        {
+          "id": "1070",
+          "name": "Michael Woodford",
+          "image": "./assets/faces/1070.png"
+        }
+      ],
+      "editNote": "공식 원본 캐리커처를 기반으로 AI 이미지 편집으로 배경·의상을 제거한 얼굴 컷아웃입니다. 공식 배포 원본과 구분합니다."
+    },
+    {
+      "year": 2025,
+      "names": [
+        "Joel Mokyr",
+        "Philippe Aghion",
+        "Peter Howitt"
+      ],
+      "images": [
+        "./assets/hero/2025-embedded-0.png",
+        "./assets/hero/2025-embedded-1.png",
+        "./assets/hero/2025-embedded-2.png"
+      ],
+      "sourceUrl": "https://www.nobelprize.org/uploads/2025/10/Slideshow_EconomicSciences_2025_NobelPrizeLessons.pdf",
+      "sourcePage": 9,
+      "credit": "Ill. Niklas Elmehed © Nobel Prize Outreach",
+      "status": "verified",
+      "checkedAt": "2026-10-17",
+      "termsUrl": "https://www.nobelprize.org/about/copyright-information/",
+      "usage": "노벨 저작권 안내의 편집·교육 목적 및 비공개 개인 이용 조항. 작가·저작권·출처 표기. 2024·2025는 공식 교육 PDF의 개별 그림을 픽셀 내용 변경 없이 추출하고 무손실 PNG로 인코딩. 2026은 공식 원본 파일을 보존. 확대·축소 표시 외 자르기·채도 변경 없음. 원본 및 저작권 표시는 정보 패널에 보존합니다.",
+      "originalImages": [
+        "./assets/hero/2025-embedded-0.png",
+        "./assets/hero/2025-embedded-1.png",
+        "./assets/hero/2025-embedded-2.png"
+      ],
+      "faces": [
+        {
+          "id": "1058",
+          "name": "Joel Mokyr",
+          "image": "./assets/faces/1058.png"
+        },
+        {
+          "id": "1059",
+          "name": "Philippe Aghion",
+          "image": "./assets/faces/1059.png"
+        },
+        {
+          "id": "1060",
+          "name": "Peter Howitt",
+          "image": "./assets/faces/1060.png"
+        }
+      ],
+      "editNote": "공식 원본 캐리커처를 기반으로 AI 이미지 편집으로 배경·의상을 제거한 얼굴 컷아웃입니다. 공식 배포 원본과 구분합니다."
+    },
+    {
+      "year": 2024,
+      "names": [
+        "Daron Acemoglu",
+        "Simon Johnson",
+        "James A. Robinson"
+      ],
+      "images": [
+        "./assets/hero/2024-embedded-0.png",
+        "./assets/hero/2024-embedded-1.png",
+        "./assets/hero/2024-embedded-2.png"
+      ],
+      "sourceUrl": "https://www.nobelprize.org/uploads/2024/10/Slideshow_EconomicSciences_2024_NobelPrizeLessons.pdf",
+      "sourcePage": 4,
+      "credit": "Ill. Niklas Elmehed © Nobel Prize Outreach",
+      "status": "verified",
+      "checkedAt": "2026-10-17",
+      "termsUrl": "https://www.nobelprize.org/about/copyright-information/",
+      "usage": "노벨 저작권 안내의 편집·교육 목적 및 비공개 개인 이용 조항. 작가·저작권·출처 표기. 2024·2025는 공식 교육 PDF의 개별 그림을 픽셀 내용 변경 없이 추출하고 무손실 PNG로 인코딩. 2026은 공식 원본 파일을 보존. 확대·축소 표시 외 자르기·채도 변경 없음. 원본 및 저작권 표시는 정보 패널에 보존합니다.",
+      "originalImages": [
+        "./assets/hero/2024-embedded-0.png",
+        "./assets/hero/2024-embedded-1.png",
+        "./assets/hero/2024-embedded-2.png"
+      ],
+      "faces": [
+        {
+          "id": "1044",
+          "name": "Daron Acemoglu",
+          "image": "./assets/faces/1044.png"
+        },
+        {
+          "id": "1045",
+          "name": "Simon Johnson",
+          "image": "./assets/faces/1045.png"
+        },
+        {
+          "id": "1046",
+          "name": "James A. Robinson",
+          "image": "./assets/faces/1046.png"
+        }
+      ],
+      "editNote": "공식 원본 캐리커처를 기반으로 AI 이미지 편집으로 배경·의상을 제거한 얼굴 컷아웃입니다. 공식 배포 원본과 구분합니다."
+    }
+  ],
+  "termsUrl": "https://www.nobelprize.org/about/copyright-information/",
+  "credit": "Ill. Niklas Elmehed © Nobel Prize Outreach"
+}

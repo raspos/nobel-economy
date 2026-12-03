@@ -1,0 +1,3525 @@
+{
+  "source": "Nobel Prize API v2.1 (수상 사실); Wikimedia Commons 파일별 imageinfo/extmetadata (초상 출처·조건)",
+  "retrieved": "2026-10-17",
+  "counts": {
+    "prizes": 58,
+    "laureates": 101
+  },
+  "records": [
+    {
+      "id": "678",
+      "name": "Jan Tinbergen",
+      "fullName": "Jan Tinbergen",
+      "awardYear": 1969,
+      "portion": "1/2",
+      "motivation": "for having developed and applied dynamic models for the analysis of economic processes",
+      "profileUrl": "https://www.nobelprize.org/laureate/678",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/1969/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jan_Tinbergen",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Jan_Tinbergen_1982.jpg/960px-Jan_Tinbergen_1982.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:Jan_Tinbergen_1982.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Jan_Tinbergen_1982.jpg",
+        "license": "CC0",
+        "artist": "Anefo / Croes, R.C.",
+        "credit": "slightly cropped from GaHetNa (Nationaal Archief NL); Nummer toegang 2.24.01.05; Bestanddeelnummer 932-3849",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "usage": "Creative Commons Zero, Public Domain Dedication",
+        "copyrighted": "True",
+        "attributionRequired": "false",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/Jan_Tinbergen_1982.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정",
+        "isOfficialNobelPhoto": false
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/1969"
+      }
+    },
+    {
+      "id": "677",
+      "name": "Ragnar Frisch",
+      "fullName": "Ragnar Frisch",
+      "awardYear": 1969,
+      "portion": "1/2",
+      "motivation": "for having developed and applied dynamic models for the analysis of economic processes",
+      "profileUrl": "https://www.nobelprize.org/laureate/677",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/1969/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ragnar_Frisch",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Uio_frisch_2006_0025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "fileTitle": "File:Uio_frisch_2006_0025.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Uio_frisch_2006_0025.jpg",
+        "license": "Public domain",
+        "artist": "Borgens Atelier",
+        "credit": "uio.no",
+        "licenseUrl": "",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "usage": "Public domain",
+        "copyrighted": "False",
+        "attributionRequired": "false",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Uio_frisch_2006_0025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정",
+        "isOfficialNobelPhoto": false
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/1969"
+      }
+    },
+    {
+      "id": "679",
+      "name": "Paul A. Samuelson",
+      "fullName": "Paul A. Samuelson",
+      "awardYear": 1970,
+      "portion": "1",
+      "motivation": "for the scientific work through which he has developed static and dynamic economic theory and actively contributed to raising the level of analysis in economic science",
+      "profileUrl": "https://www.nobelprize.org/laureate/679",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/1970/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Paul_Samuelson",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Paul_A._Samuelson%2C_economist%2C_edited.jpg/960px-Paul_A._Samuelson%2C_economist%2C_edited.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:Paul_A._Samuelson,_economist,_edited.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Paul_A._Samuelson,_economist,_edited.jpg",
+        "license": "Public domain",
+        "artist": "Gotfryd, Bernard, photographer",
+        "credit": "Professor Paul A. Samuelson, economist",
+        "licenseUrl": "",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "usage": "Public domain",
+        "copyrighted": "False",
+        "attributionRequired": "false",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Paul_A._Samuelson%2C_economist%2C_edited.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정",
+        "isOfficialNobelPhoto": false
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/1970"
+      }
+    },
+    {
+      "id": "680",
+      "name": "Simon Kuznets",
+      "fullName": "Simon Kuznets",
+      "awardYear": 1971,
+      "portion": "1",
+      "motivation": "for his empirically founded interpretation of economic growth which has led to new and deepened insight into the economic and social structure and process of development",
+      "profileUrl": "https://www.nobelprize.org/laureate/680",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/1971/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Simon_Kuznets",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Simon_Kuznets_1971b.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "fileTitle": "File:Simon_Kuznets_1971b.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Simon_Kuznets_1971b.jpg",
+        "license": "Public domain",
+        "artist": "Unknown (Associated Press)",
+        "credit": "File:Simon Kuznets 1971.jpg",
+        "licenseUrl": "",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "usage": "Public domain",
+        "copyrighted": "False",
+        "attributionRequired": "false",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Simon_Kuznets_1971b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정",
+        "isOfficialNobelPhoto": false
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/1971"
+      }
+    },
+    {
+      "id": "681",
+      "name": "John R. Hicks",
+      "fullName": "John R. Hicks",
+      "awardYear": 1972,
+      "portion": "1/2",
+      "motivation": "for their pioneering contributions to general economic equilibrium theory and welfare theory",
+      "profileUrl": "https://www.nobelprize.org/laureate/681",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/1972/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/John_Hicks",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/John_Hicks_1972.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "fileTitle": "File:John_Hicks_1972.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:John_Hicks_1972.jpg",
+        "license": "Public domain",
+        "artist": "Unknown (Associated Press)",
+        "credit": "File:John Hicks with wife 1972.jpg",
+        "licenseUrl": "",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "usage": "Public domain",
+        "copyrighted": "False",
+        "attributionRequired": "false",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/26/John_Hicks_1972.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정",
+        "isOfficialNobelPhoto": false
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/1972"
+      }
+    },
+    {
+      "id": "682",
+      "name": "Kenneth J. Arrow",
+      "fullName": "Kenneth J. Arrow",
+      "awardYear": 1972,
+      "portion": "1/2",
+      "motivation": "for their pioneering contributions to general economic equilibrium theory and welfare theory",
+      "profileUrl": "https://www.nobelprize.org/laureate/682",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/1972/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kenneth_Arrow",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Kenneth_Arrow%2C_Stanford_University.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "fileTitle": "File:Kenneth_Arrow,_Stanford_University.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Kenneth_Arrow,_Stanford_University.jpg",
+        "license": "CC BY 3.0",
+        "artist": "Linda A. Cicero / Stanford News Service",
+        "credit": "Stanford News Service",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "usage": "Creative Commons Attribution 3.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Kenneth_Arrow%2C_Stanford_University.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정",
+        "isOfficialNobelPhoto": false
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/1972"
+      }
+    },
+    {
+      "id": "683",
+      "name": "Wassily Leontief",
+      "fullName": "Wassily Wassilyevich Leontief",
+      "awardYear": 1973,
+      "portion": "1",
+      "motivation": "for the development of the input-output method and for its application to important economic problems",
+      "profileUrl": "https://www.nobelprize.org/laureate/683",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/1973/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wassily_Leontief",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Wassily_Leontief_1973.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "fileTitle": "File:Wassily_Leontief_1973.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Wassily_Leontief_1973.jpg",
+        "license": "Public domain",
+        "artist": "Keystone",
+        "credit": "[1]",
+        "licenseUrl": "",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "usage": "Public domain",
+        "copyrighted": "False",
+        "attributionRequired": "false",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/Wassily_Leontief_1973.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정",
+        "isOfficialNobelPhoto": false
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/1973"
+      }
+    },
+    {
+      "id": "685",
+      "name": "Friedrich von Hayek",
+      "fullName": "Friedrich August von Hayek",
+      "awardYear": 1974,
+      "portion": "1/2",
+      "motivation": "for their pioneering work in the theory of money and economic fluctuations and for their penetrating analysis of the interdependence of economic, social and institutional phenomena",
+      "profileUrl": "https://www.nobelprize.org/laureate/685",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/1974/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Friedrich_Hayek",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Friedrich_Hayek_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "fileTitle": "File:Friedrich_Hayek_portrait.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Friedrich_Hayek_portrait.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "The original uploader was DickClarkMises at English Wikipedia.",
+        "credit": "Transferred from en.wikipedia to Commons by JohnDoe0007 using CommonsHelper.",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "usage": "Creative Commons Attribution-Share Alike 3.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Friedrich_Hayek_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정",
+        "isOfficialNobelPhoto": false
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/1974"
+      }
+    },
+    {
+      "id": "684",
+      "name": "Gunnar Myrdal",
+      "fullName": "Gunnar Myrdal",
+      "awardYear": 1974,
+      "portion": "1/2",
+      "motivation": "for their pioneering work in the theory of money and economic fluctuations and for their penetrating analysis of the interdependence of economic, social and institutional phenomena",
+      "profileUrl": "https://www.nobelprize.org/laureate/684",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/1974/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gunnar_Myrdal",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Gunnar_Myrdal_1964_002_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "fileTitle": "File:Gunnar_Myrdal_1964_002_(cropped).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Gunnar_Myrdal_1964_002_(cropped).jpg",
+        "license": "Public domain",
+        "artist": "Uppsala-Bild / Upplandsmuseet",
+        "credit": "This image has been extracted from another file",
+        "licenseUrl": "",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "usage": "Public domain",
+        "copyrighted": "False",
+        "attributionRequired": "false",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Gunnar_Myrdal_1964_002_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정",
+        "isOfficialNobelPhoto": false
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/1974"
+      }
+    },
+    {
+      "id": "686",
+      "name": "Leonid Vitaliyevich Kantorovich",
+      "fullName": "Leonid Vitaliyevich Kantorovich",
+      "awardYear": 1975,
+      "portion": "1/2",
+      "motivation": "for their contributions to the theory of optimum allocation of resources",
+      "profileUrl": "https://www.nobelprize.org/laureate/686",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/1975/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Leonid_Kantorovich",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Leonid_Kantorovich_1975.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "fileTitle": "File:Leonid_Kantorovich_1975.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Leonid_Kantorovich_1975.jpg",
+        "license": "CC BY 3.0",
+        "artist": "Андрей Богданов (Andrei-bogdanoffyandex.ru)",
+        "credit": "",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "usage": "Creative Commons Attribution 3.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Leonid_Kantorovich_1975.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정",
+        "isOfficialNobelPhoto": false
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/1975"
+      }
+    },
+    {
+      "id": "687",
+      "name": "Tjalling C. Koopmans",
+      "fullName": "Tjalling C. Koopmans",
+      "awardYear": 1975,
+      "portion": "1/2",
+      "motivation": "for their contributions to the theory of optimum allocation of resources",
+      "profileUrl": "https://www.nobelprize.org/laureate/687",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/1975/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tjalling_Koopmans",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/TjallingKoopmans1967.jpg/960px-TjallingKoopmans1967.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:TjallingKoopmans1967.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:TjallingKoopmans1967.jpg",
+        "license": "CC0",
+        "artist": "Eric Koch for Anefo ",
+        "credit": "GaHetNa (Nationaal Archief NL)",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Zero, Public Domain Dedication",
+        "copyrighted": "True",
+        "attributionRequired": "false",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/51/TjallingKoopmans1967.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/1975"
+      }
+    },
+    {
+      "id": "688",
+      "name": "Milton Friedman",
+      "fullName": "Milton Friedman",
+      "awardYear": 1976,
+      "portion": "1",
+      "motivation": "for his achievements in the fields of consumption analysis, monetary history and theory and for his demonstration of the complexity of stabilization policy",
+      "profileUrl": "https://www.nobelprize.org/laureate/688",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/1976/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Milton_Friedman",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Portrait_of_Milton_Friedman_%284x5_cropped%29.jpg/960px-Portrait_of_Milton_Friedman_%284x5_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:Portrait_of_Milton_Friedman_(4x5_cropped).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Milton_Friedman_(4x5_cropped).jpg",
+        "license": "Public domain",
+        "artist": "Bachrach Studios",
+        "credit": "https://www.gettyimages.com/detail/news-photo/portrait-of-the-noted-american-economist-milton-friedman-news-photo/82645388",
+        "licenseUrl": "",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Public domain",
+        "copyrighted": "False",
+        "attributionRequired": "false",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/Portrait_of_Milton_Friedman_%284x5_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/1976"
+      }
+    },
+    {
+      "id": "689",
+      "name": "Bertil Ohlin",
+      "fullName": "Bertil Ohlin",
+      "awardYear": 1977,
+      "portion": "1/2",
+      "motivation": "for their pathbreaking contribution to the theory of international trade and international capital movements",
+      "profileUrl": "https://www.nobelprize.org/laureate/689",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/1977/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bertil_Ohlin",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/BertilOhlin.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "fileTitle": "File:BertilOhlin.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:BertilOhlin.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Jan de Meyere",
+        "credit": "http://www.stockholmskallan.se/Soksida/Post/?nid=22376&transmitted=1",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution-Share Alike 3.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/23/BertilOhlin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/1977"
+      }
+    },
+    {
+      "id": "690",
+      "name": "James E. Meade",
+      "fullName": "James E. Meade",
+      "awardYear": 1977,
+      "portion": "1/2",
+      "motivation": "for their pathbreaking contribution to the theory of international trade and international capital movements",
+      "profileUrl": "https://www.nobelprize.org/laureate/690",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/1977/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/James_Meade",
+      "photo": null,
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/1977"
+      }
+    },
+    {
+      "id": "691",
+      "name": "Herbert Simon",
+      "fullName": "Herbert A. Simon",
+      "awardYear": 1978,
+      "portion": "1",
+      "motivation": "for his pioneering research into the decision-making process within economic organizations",
+      "profileUrl": "https://www.nobelprize.org/laureate/691",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/1978/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Herbert_A._Simon",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Herbert_Simon%2C_RIT_NandE_Vol13Num11_1981_Mar19_Complete.jpg/960px-Herbert_Simon%2C_RIT_NandE_Vol13Num11_1981_Mar19_Complete.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:Herbert_Simon,_RIT_NandE_Vol13Num11_1981_Mar19_Complete.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Herbert_Simon,_RIT_NandE_Vol13Num11_1981_Mar19_Complete.jpg",
+        "license": "Public domain",
+        "artist": "Rochester Institute of Technology",
+        "credit": "News & Events 1981 at the RIT Digital Archive",
+        "licenseUrl": "",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Public domain",
+        "copyrighted": "False",
+        "attributionRequired": "false",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Herbert_Simon%2C_RIT_NandE_Vol13Num11_1981_Mar19_Complete.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/1978"
+      }
+    },
+    {
+      "id": "693",
+      "name": "Sir Arthur Lewis",
+      "fullName": "Sir Arthur Lewis",
+      "awardYear": 1979,
+      "portion": "1/2",
+      "motivation": "for their pioneering research into economic development research with particular consideration of the problems of developing countries",
+      "profileUrl": "https://www.nobelprize.org/laureate/693",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/1979/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arthur_Lewis_(economist)",
+      "photo": null,
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/1979"
+      }
+    },
+    {
+      "id": "692",
+      "name": "Theodore W. Schultz",
+      "fullName": "Theodore W. Schultz",
+      "awardYear": 1979,
+      "portion": "1/2",
+      "motivation": "for their pioneering research into economic development research with particular consideration of the problems of developing countries",
+      "profileUrl": "https://www.nobelprize.org/laureate/692",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/1979/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Theodore_Schultz",
+      "photo": null,
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/1979"
+      }
+    },
+    {
+      "id": "694",
+      "name": "Lawrence R. Klein",
+      "fullName": "Lawrence R. Klein",
+      "awardYear": 1980,
+      "portion": "1",
+      "motivation": "for the creation of econometric models and the application to the analysis of economic fluctuations and economic policies",
+      "profileUrl": "https://www.nobelprize.org/laureate/694",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/1980/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lawrence_Klein",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Lawrence_Robert_Klein.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "fileTitle": "File:Lawrence_Robert_Klein.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Lawrence_Robert_Klein.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "AshokanMtn",
+        "credit": "Own work",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution-Share Alike 4.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Lawrence_Robert_Klein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/1980"
+      }
+    },
+    {
+      "id": "695",
+      "name": "James Tobin",
+      "fullName": "James Tobin",
+      "awardYear": 1981,
+      "portion": "1",
+      "motivation": "for his analysis of financial markets and their relations to expenditure decisions, employment, production and prices",
+      "profileUrl": "https://www.nobelprize.org/laureate/695",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/1981/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/James_Tobin",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/James_Tobin.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "fileTitle": "File:James_Tobin.png",
+        "source": "https://commons.wikimedia.org/wiki/File:James_Tobin.png",
+        "license": "Public domain",
+        "artist": "Unknown authorUnknown author",
+        "credit": "Council of Economic Advisers (via Cowles Foundation at Yale University)",
+        "licenseUrl": "",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Public domain",
+        "copyrighted": "False",
+        "attributionRequired": "false",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/James_Tobin.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/1981"
+      }
+    },
+    {
+      "id": "696",
+      "name": "George J. Stigler",
+      "fullName": "George J. Stigler",
+      "awardYear": 1982,
+      "portion": "1",
+      "motivation": "for his seminal studies of industrial structures, functioning of markets and causes and effects of public regulation",
+      "profileUrl": "https://www.nobelprize.org/laureate/696",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/1982/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/George_Stigler",
+      "photo": null,
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/1982"
+      }
+    },
+    {
+      "id": "697",
+      "name": "Gerard Debreu",
+      "fullName": "Gerard Debreu",
+      "awardYear": 1983,
+      "portion": "1",
+      "motivation": "for having incorporated new analytical methods into economic theory and for his rigorous reformulation of the theory of general equilibrium",
+      "profileUrl": "https://www.nobelprize.org/laureate/697",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/1983/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gérard_Debreu",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Debreu%2C_G%C3%A9rard_%281921-2004%29_%28cropped%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "fileTitle": "File:Debreu,_Gérard_(1921-2004)_(cropped).jpeg",
+        "source": "https://commons.wikimedia.org/wiki/File:Debreu,_G%C3%A9rard_(1921-2004)_(cropped).jpeg",
+        "license": "CC BY-SA 2.0 de",
+        "artist": "Konrad Jacobs, Erlangen, Copyright is with MFO",
+        "credit": "Mathematisches Institut Oberwolfach (MFO), https://opc.mfo.de/detail?photoID=800",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution-Share Alike 2.0 de",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Debreu%2C_G%C3%A9rard_%281921-2004%29_%28cropped%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/1983"
+      }
+    },
+    {
+      "id": "698",
+      "name": "Richard Stone",
+      "fullName": "Richard Stone",
+      "awardYear": 1984,
+      "portion": "1",
+      "motivation": "for having made fundamental contributions to the development of systems of national accounts and hence greatly improved the basis for empirical economic analysis",
+      "profileUrl": "https://www.nobelprize.org/laureate/698",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/1984/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Richard_Stone",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Economist_Richard_Stone_in_1984.jpg/960px-Economist_Richard_Stone_in_1984.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:Economist_Richard_Stone_in_1984.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Economist_Richard_Stone_in_1984.jpg",
+        "license": "Public domain",
+        "artist": "Associated Press",
+        "credit": "https://www.radiofarda.com/a/iran-1400-budget-through-richard-stone-eyes/31143196.html",
+        "licenseUrl": "",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Public domain",
+        "copyrighted": "False",
+        "attributionRequired": "false",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/Economist_Richard_Stone_in_1984.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/1984"
+      }
+    },
+    {
+      "id": "699",
+      "name": "Franco Modigliani",
+      "fullName": "Franco Modigliani",
+      "awardYear": 1985,
+      "portion": "1",
+      "motivation": "for his pioneering analyses of saving and of financial markets",
+      "profileUrl": "https://www.nobelprize.org/laureate/699",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/1985/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Franco_Modigliani",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Franco_Modigliani.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "fileTitle": "File:Franco_Modigliani.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Franco_Modigliani.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Umofomia",
+        "credit": "Own work",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution-Share Alike 3.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/Franco_Modigliani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/1985"
+      }
+    },
+    {
+      "id": "700",
+      "name": "James M. Buchanan Jr.",
+      "fullName": "James M. Buchanan Jr.",
+      "awardYear": 1986,
+      "portion": "1",
+      "motivation": "for his development of the contractual and constitutional bases for the theory of economic and political decision-making",
+      "profileUrl": "https://www.nobelprize.org/laureate/700",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/1986/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/James_M._Buchanan",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/James_Buchanan_by_Atlas_network.jpg/960px-James_Buchanan_by_Atlas_network.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:James_Buchanan_by_Atlas_network.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:James_Buchanan_by_Atlas_network.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Atlas Network Official website",
+        "credit": "https://www.flickr.com/photos/atlasnetwork/5008596095/",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution-Share Alike 3.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/James_Buchanan_by_Atlas_network.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/1986"
+      }
+    },
+    {
+      "id": "701",
+      "name": "Robert M. Solow",
+      "fullName": "Robert M. Solow",
+      "awardYear": 1987,
+      "portion": "1",
+      "motivation": "for his contributions to the theory of economic growth",
+      "profileUrl": "https://www.nobelprize.org/laureate/701",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/1987/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Robert_Solow",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Robert_Solow_by_Olaf_Storbeck_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "fileTitle": "File:Robert_Solow_by_Olaf_Storbeck_(cropped).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Robert_Solow_by_Olaf_Storbeck_(cropped).jpg",
+        "license": "CC BY-SA 2.0",
+        "artist": "Olaf Storbeck from Düsseldorf, Deutschland",
+        "credit": "Robert Solow",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution-Share Alike 2.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/25/Robert_Solow_by_Olaf_Storbeck_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/1987"
+      }
+    },
+    {
+      "id": "702",
+      "name": "Maurice Allais",
+      "fullName": "Maurice Allais",
+      "awardYear": 1988,
+      "portion": "1",
+      "motivation": "for his pioneering contributions to the theory of markets and efficient utilization of resources",
+      "profileUrl": "https://www.nobelprize.org/laureate/702",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/1988/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Maurice_Allais",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/ALLAIS_PN_Maurice-24x30-2001b.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "fileTitle": "File:ALLAIS_PN_Maurice-24x30-2001b.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:ALLAIS_PN_Maurice-24x30-2001b.jpg",
+        "license": "CC BY 3.0",
+        "artist": "ALLAIS_PN_Maurice-24x30-2001.jpg: Studio Harcourt\nderivative work: Materialscientist (talk)",
+        "credit": "ALLAIS_PN_Maurice-24x30-2001.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution 3.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/ALLAIS_PN_Maurice-24x30-2001b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/1988"
+      }
+    },
+    {
+      "id": "703",
+      "name": "Trygve Haavelmo",
+      "fullName": "Trygve Haavelmo",
+      "awardYear": 1989,
+      "portion": "1",
+      "motivation": "for his clarification of the probability theory foundations of econometrics and his analyses of simultaneous economic structures",
+      "profileUrl": "https://www.nobelprize.org/laureate/703",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/1989/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Trygve_Haavelmo",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Trygve_Haavelmo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "fileTitle": "File:Trygve_Haavelmo.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Trygve_Haavelmo.jpg",
+        "license": "Public domain",
+        "artist": "Unknown authorUnknown author",
+        "credit": "uio.no",
+        "licenseUrl": "",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Public domain",
+        "copyrighted": "False",
+        "attributionRequired": "false",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/25/Trygve_Haavelmo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/1989"
+      }
+    },
+    {
+      "id": "704",
+      "name": "Harry M. Markowitz",
+      "fullName": "Harry M. Markowitz",
+      "awardYear": 1990,
+      "portion": "1/3",
+      "motivation": "for their pioneering work in the theory of financial economics",
+      "profileUrl": "https://www.nobelprize.org/laureate/704",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/1990/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Harry_Markowitz",
+      "photo": null,
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/1990"
+      }
+    },
+    {
+      "id": "705",
+      "name": "Merton H. Miller",
+      "fullName": "Merton H. Miller",
+      "awardYear": 1990,
+      "portion": "1/3",
+      "motivation": "for their pioneering work in the theory of financial economics",
+      "profileUrl": "https://www.nobelprize.org/laureate/705",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/1990/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Merton_Miller",
+      "photo": null,
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/1990"
+      }
+    },
+    {
+      "id": "706",
+      "name": "William F. Sharpe",
+      "fullName": "William F. Sharpe",
+      "awardYear": 1990,
+      "portion": "1/3",
+      "motivation": "for their pioneering work in the theory of financial economics",
+      "profileUrl": "https://www.nobelprize.org/laureate/706",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/1990/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/William_Forsyth_Sharpe",
+      "photo": null,
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/1990"
+      }
+    },
+    {
+      "id": "707",
+      "name": "Ronald H. Coase",
+      "fullName": "Ronald H. Coase",
+      "awardYear": 1991,
+      "portion": "1",
+      "motivation": "for his discovery and clarification of the significance of transaction costs and property rights for the institutional structure and functioning of the economy",
+      "profileUrl": "https://www.nobelprize.org/laureate/707",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/1991/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ronald_Coase",
+      "photo": null,
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/1991"
+      }
+    },
+    {
+      "id": "708",
+      "name": "Gary Becker",
+      "fullName": "Gary S. Becker",
+      "awardYear": 1992,
+      "portion": "1",
+      "motivation": "for having extended the domain of microeconomic analysis to a wide range of human behaviour and interaction, including nonmarket behaviour",
+      "profileUrl": "https://www.nobelprize.org/laureate/708",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/1992/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gary_Becker",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/GaryBecker-May24-2008.jpg/960px-GaryBecker-May24-2008.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:GaryBecker-May24-2008.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:GaryBecker-May24-2008.jpg",
+        "license": "Public domain",
+        "artist": "MAR",
+        "credit": "I created this image entirely by myself.",
+        "licenseUrl": "",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Public domain",
+        "copyrighted": "False",
+        "attributionRequired": "false",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/GaryBecker-May24-2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/1992"
+      }
+    },
+    {
+      "id": "710",
+      "name": "Douglass C. North",
+      "fullName": "Douglass C. North",
+      "awardYear": 1993,
+      "portion": "1/2",
+      "motivation": "for having renewed research in economic history by applying economic theory and quantitative methods in order to explain economic and institutional change",
+      "profileUrl": "https://www.nobelprize.org/laureate/710",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/1993/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Douglass_North",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Douglass_North.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "fileTitle": "File:Douglass_North.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Douglass_North.jpg",
+        "license": "CC BY 2.0",
+        "artist": "UNU-WIDER",
+        "credit": "https://www.flickr.com/photos/unu-wider/10033951844/in/photolist-ghECiJ-dQXTHT-dR4sLW-dR4u11-7stFWa-6bW4tQ-ac1Rk-7jU2EN-4Vr75c-9fFYY1-c1fUxN-81wG36-29bhf8-8VE5K-aMsTUV-7GDKdT-f9akKs-4VDCsc-4VDC9F-cWJvJb-5o1MXh-c1fUyS-c1gSKf-c1gSHf-7GDKaM-5W4Jv9-5W4JnN-fpNWyn-5pHUqc-5pNdYS-7NqUsB-bdxL7i-bdxL6p-bdxKP6-fpPd8v-fpPmZB-fq4kRq-fq4iSm-fq4zJw-fpNKJa-fpNMAP-fq4r1f-fq4fvJ-fpP7VH-fq3VG9-fpPrmt-fpNDhv-fq3Xq5-fpPv2r-fq45ab",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution 2.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Douglass_North.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/1993"
+      }
+    },
+    {
+      "id": "709",
+      "name": "Robert W. Fogel",
+      "fullName": "Robert W. Fogel",
+      "awardYear": 1993,
+      "portion": "1/2",
+      "motivation": "for having renewed research in economic history by applying economic theory and quantitative methods in order to explain economic and institutional change",
+      "profileUrl": "https://www.nobelprize.org/laureate/709",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/1993/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Robert_Fogel",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Robert_William_Fogel.jpg/960px-Robert_William_Fogel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:Robert_William_Fogel.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Robert_William_Fogel.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Michael Fogel",
+        "credit": "submission by Michael Fogel",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution-Share Alike 3.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Robert_William_Fogel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/1993"
+      }
+    },
+    {
+      "id": "711",
+      "name": "John C. Harsanyi",
+      "fullName": "John C. Harsanyi",
+      "awardYear": 1994,
+      "portion": "1/3",
+      "motivation": "for their pioneering analysis of equilibria in the theory of non-cooperative games",
+      "profileUrl": "https://www.nobelprize.org/laureate/711",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/1994/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/John_Harsanyi",
+      "photo": null,
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/1994"
+      }
+    },
+    {
+      "id": "712",
+      "name": "John F. Nash Jr.",
+      "fullName": "John F. Nash Jr.",
+      "awardYear": 1994,
+      "portion": "1/3",
+      "motivation": "for their pioneering analysis of equilibria in the theory of non-cooperative games",
+      "profileUrl": "https://www.nobelprize.org/laureate/712",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/1994/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/John_Forbes_Nash,_Jr.",
+      "photo": null,
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/1994"
+      }
+    },
+    {
+      "id": "713",
+      "name": "Reinhard Selten",
+      "fullName": "Reinhard Selten",
+      "awardYear": 1994,
+      "portion": "1/3",
+      "motivation": "for their pioneering analysis of equilibria in the theory of non-cooperative games",
+      "profileUrl": "https://www.nobelprize.org/laureate/713",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/1994/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Reinhard_Selten",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Reinhard_Selten2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "fileTitle": "File:Reinhard_Selten2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Reinhard_Selten2.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Tohma (talk)",
+        "credit": "Own work",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution-Share Alike 4.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/Reinhard_Selten2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/1994"
+      }
+    },
+    {
+      "id": "714",
+      "name": "Robert E. Lucas Jr.",
+      "fullName": "Robert E. Lucas Jr.",
+      "awardYear": 1995,
+      "portion": "1",
+      "motivation": "for having developed and applied the hypothesis of rational expectations, and thereby having transformed macroeconomic analysis and deepened our understanding of economic policy",
+      "profileUrl": "https://www.nobelprize.org/laureate/714",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/1995/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Robert_Lucas,_Jr.",
+      "photo": null,
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/1995"
+      }
+    },
+    {
+      "id": "715",
+      "name": "James A. Mirrlees",
+      "fullName": "James A. Mirrlees",
+      "awardYear": 1996,
+      "portion": "1/2",
+      "motivation": "for their fundamental contributions to the economic theory of incentives under asymmetric information",
+      "profileUrl": "https://www.nobelprize.org/laureate/715",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/1996/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/James_Mirrlees",
+      "photo": null,
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/1996"
+      }
+    },
+    {
+      "id": "716",
+      "name": "William Vickrey",
+      "fullName": "William Vickrey",
+      "awardYear": 1996,
+      "portion": "1/2",
+      "motivation": "for their fundamental contributions to the economic theory of incentives under asymmetric information",
+      "profileUrl": "https://www.nobelprize.org/laureate/716",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/1996/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/William_Vickrey",
+      "photo": null,
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/1996"
+      }
+    },
+    {
+      "id": "718",
+      "name": "Myron Scholes",
+      "fullName": "Myron S. Scholes",
+      "awardYear": 1997,
+      "portion": "1/2",
+      "motivation": "for a new method to determine the value of derivatives",
+      "profileUrl": "https://www.nobelprize.org/laureate/718",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/1997/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Myron_Scholes",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Myron_Scholes_2008_in_Lindau.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "fileTitle": "File:Myron_Scholes_2008_in_Lindau.png",
+        "source": "https://commons.wikimedia.org/wiki/File:Myron_Scholes_2008_in_Lindau.png",
+        "license": "CC BY-SA 3.0",
+        "artist": "The original uploader was Nobellaureatesphotographer at English Wikipedia.",
+        "credit": "Transferred from en.wikipedia to Commons by Homonihilis using CommonsHelper.",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution-Share Alike 3.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Myron_Scholes_2008_in_Lindau.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/1997"
+      }
+    },
+    {
+      "id": "717",
+      "name": "Robert C. Merton",
+      "fullName": "Robert C. Merton",
+      "awardYear": 1997,
+      "portion": "1/2",
+      "motivation": "for a new method to determine the value of derivatives",
+      "profileUrl": "https://www.nobelprize.org/laureate/717",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/1997/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Robert_C._Merton",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Robert_Merton_November_2010_03%281%29.jpg/960px-Robert_Merton_November_2010_03%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:Robert_Merton_November_2010_03(1).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Robert_Merton_November_2010_03(1).jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Massachusetts Institute of Technology",
+        "credit": "Massachusetts Institute of Technology",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution-Share Alike 4.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Robert_Merton_November_2010_03%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/1997"
+      }
+    },
+    {
+      "id": "719",
+      "name": "Amartya Sen",
+      "fullName": "Amartya Sen",
+      "awardYear": 1998,
+      "portion": "1",
+      "motivation": "for his contributions to welfare economics",
+      "profileUrl": "https://www.nobelprize.org/laureate/719",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/1998/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Amartya_Sen",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Amartya_Sen_20071128_cologne_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "fileTitle": "File:Amartya_Sen_20071128_cologne_cropped.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Amartya_Sen_20071128_cologne_cropped.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Amartya_Sen_20071128_cologne.jpg: Elke Wetzig (Elya)\nderivative work: ChaudhryAzan (talk)",
+        "credit": "Amartya_Sen_20071128_cologne.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution-Share Alike 3.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/Amartya_Sen_20071128_cologne_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/1998"
+      }
+    },
+    {
+      "id": "720",
+      "name": "Robert Mundell",
+      "fullName": "Robert A. Mundell",
+      "awardYear": 1999,
+      "portion": "1",
+      "motivation": "for his analysis of monetary and fiscal policy under different exchange rate regimes and his analysis of optimum currency areas",
+      "profileUrl": "https://www.nobelprize.org/laureate/720",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/1999/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Robert_Mundell",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Robert_Mundell_%28cropped%29.jpg/960px-Robert_Mundell_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:Robert_Mundell_(cropped).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Robert_Mundell_(cropped).jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Economicforum",
+        "credit": "Own work",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution-Share Alike 3.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/Robert_Mundell_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/1999"
+      }
+    },
+    {
+      "id": "733",
+      "name": "Daniel L. McFadden",
+      "fullName": "Daniel L. McFadden",
+      "awardYear": 2000,
+      "portion": "1/2",
+      "motivation": "for his development of theory and methods for analyzing discrete choice",
+      "profileUrl": "https://www.nobelprize.org/laureate/733",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2000/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Daniel_McFadden",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Daniel_McFadden_01.JPG/960px-Daniel_McFadden_01.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:Daniel_McFadden_01.JPG",
+        "source": "https://commons.wikimedia.org/wiki/File:Daniel_McFadden_01.JPG",
+        "license": "CC BY-SA 4.0",
+        "artist": "Bengt Oberger",
+        "credit": "Own work",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution-Share Alike 4.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Daniel_McFadden_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2000"
+      }
+    },
+    {
+      "id": "732",
+      "name": "James J. Heckman",
+      "fullName": "James J. Heckman",
+      "awardYear": 2000,
+      "portion": "1/2",
+      "motivation": "for his development of theory and methods for analyzing selective samples",
+      "profileUrl": "https://www.nobelprize.org/laureate/732",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2000/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/James_Heckman",
+      "photo": null,
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2000"
+      }
+    },
+    {
+      "id": "745",
+      "name": "A. Michael Spence",
+      "fullName": "A. Michael Spence",
+      "awardYear": 2001,
+      "portion": "1/3",
+      "motivation": "for their analyses of markets with asymmetric information",
+      "profileUrl": "https://www.nobelprize.org/laureate/745",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2001/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Michael_Spence",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/A_Michael_Spence.jpg/960px-A_Michael_Spence.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:A_Michael_Spence.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:A_Michael_Spence.jpg",
+        "license": "CC BY 2.0",
+        "artist": "Robert Scoble from Half Moon Bay, USA",
+        "credit": "Michael Spence: Nobel winning economist",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution 2.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/A_Michael_Spence.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2001"
+      }
+    },
+    {
+      "id": "744",
+      "name": "George A. Akerlof",
+      "fullName": "George A. Akerlof",
+      "awardYear": 2001,
+      "portion": "1/3",
+      "motivation": "for their analyses of markets with asymmetric information",
+      "profileUrl": "https://www.nobelprize.org/laureate/744",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2001/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/George_Akerlof",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/George_Akerlof_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "fileTitle": "File:George_Akerlof_(cropped).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:George_Akerlof_(cropped).jpg",
+        "license": "CC BY 3.0",
+        "artist": "Yan Chi Vinci Chow",
+        "credit": "https://www.flickr.com/photos/ticoneva/444805175/",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution 3.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/George_Akerlof_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2001"
+      }
+    },
+    {
+      "id": "746",
+      "name": "Joseph E. Stiglitz",
+      "fullName": "Joseph E. Stiglitz",
+      "awardYear": 2001,
+      "portion": "1/3",
+      "motivation": "for their analyses of markets with asymmetric information",
+      "profileUrl": "https://www.nobelprize.org/laureate/746",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2001/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Joseph_Stiglitz",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Joseph_E._Stiglitz%2C_2019_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "fileTitle": "File:Joseph_E._Stiglitz,_2019_(cropped).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Joseph_E._Stiglitz,_2019_(cropped).jpg",
+        "license": "CC BY-SA 2.0",
+        "artist": "Jérémy Barande",
+        "credit": "Conférence à l'Ecole polytechnique",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution-Share Alike 2.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Joseph_E._Stiglitz%2C_2019_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2001"
+      }
+    },
+    {
+      "id": "759",
+      "name": "Daniel Kahneman",
+      "fullName": "Daniel Kahneman",
+      "awardYear": 2002,
+      "portion": "1/2",
+      "motivation": "for having integrated insights from psychological research into economic science, especially concerning human judgment and decision-making under uncertainty",
+      "profileUrl": "https://www.nobelprize.org/laureate/759",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2002/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Daniel_Kahneman",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Daniel_Kahneman_%283283955327%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "fileTitle": "File:Daniel_Kahneman_(3283955327)_(cropped).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Daniel_Kahneman_(3283955327)_(cropped).jpg",
+        "license": "CC BY-SA 2.0",
+        "artist": "nrkbeta",
+        "credit": "IMG_4330",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution-Share Alike 2.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Daniel_Kahneman_%283283955327%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2002"
+      }
+    },
+    {
+      "id": "760",
+      "name": "Vernon L. Smith",
+      "fullName": "Vernon L. Smith",
+      "awardYear": 2002,
+      "portion": "1/2",
+      "motivation": "for having established laboratory experiments as a tool in empirical economic analysis, especially in the study of alternative market mechanisms",
+      "profileUrl": "https://www.nobelprize.org/laureate/760",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2002/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vernon_L._Smith",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Vernon_L._Smith_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "fileTitle": "File:Vernon_L._Smith_2011.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Vernon_L._Smith_2011.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Dstringer71",
+        "credit": "Own work",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution-Share Alike 3.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Vernon_L._Smith_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2002"
+      }
+    },
+    {
+      "id": "772",
+      "name": "Clive W.J. Granger",
+      "fullName": "Clive W.J. Granger",
+      "awardYear": 2003,
+      "portion": "1/2",
+      "motivation": "for methods of analyzing economic time series with common trends (cointegration)",
+      "profileUrl": "https://www.nobelprize.org/laureate/772",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2003/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Clive_Granger",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Clive_Granger_by_Olaf_Storbeck_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "fileTitle": "File:Clive_Granger_by_Olaf_Storbeck_(3x4_cropped).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Clive_Granger_by_Olaf_Storbeck_(3x4_cropped).jpg",
+        "license": "CC BY-SA 2.0",
+        "artist": "redfalo (Olaf)",
+        "credit": "https://www.flickr.com/photos/redfalo/2800913330/",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution-Share Alike 2.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/26/Clive_Granger_by_Olaf_Storbeck_%283x4_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2003"
+      }
+    },
+    {
+      "id": "771",
+      "name": "Robert F. Engle III",
+      "fullName": "Robert F. Engle III",
+      "awardYear": 2003,
+      "portion": "1/2",
+      "motivation": "for methods of analyzing economic time series with time-varying volatility (ARCH)",
+      "profileUrl": "https://www.nobelprize.org/laureate/771",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2003/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Robert_F._Engle",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/0603-Kraneshares_KRBN-RobertEngle-JonDemske-16_%28cropped%29.jpg/960px-0603-Kraneshares_KRBN-RobertEngle-JonDemske-16_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:0603-Kraneshares_KRBN-RobertEngle-JonDemske-16_(cropped).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:0603-Kraneshares_KRBN-RobertEngle-JonDemske-16_(cropped).jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Jon Demske",
+        "credit": "Own work",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution-Share Alike 4.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/0603-Kraneshares_KRBN-RobertEngle-JonDemske-16_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2003"
+      }
+    },
+    {
+      "id": "787",
+      "name": "Edward C. Prescott",
+      "fullName": "Edward C. Prescott",
+      "awardYear": 2004,
+      "portion": "1/2",
+      "motivation": "for their contributions to dynamic macroeconomics: the time consistency of economic policy and the driving forces behind business cycles",
+      "profileUrl": "https://www.nobelprize.org/laureate/787",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2004/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Edward_C._Prescott",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Edward_C_Prescott_2015.jpg/960px-Edward_C_Prescott_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:Edward_C_Prescott_2015.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Edward_C_Prescott_2015.jpg",
+        "license": "CC BY-SA 2.0",
+        "artist": "Narodowy Bank Polski from Poland",
+        "credit": "The Poor Economic Performances in the EU and the US: Problems are Political, not Economic",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution-Share Alike 2.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/Edward_C_Prescott_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2004"
+      }
+    },
+    {
+      "id": "786",
+      "name": "Finn E. Kydland",
+      "fullName": "Finn E. Kydland",
+      "awardYear": 2004,
+      "portion": "1/2",
+      "motivation": "for their contributions to dynamic macroeconomics: the time consistency of economic policy and the driving forces behind business cycles",
+      "profileUrl": "https://www.nobelprize.org/laureate/786",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2004/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Finn_E._Kydland",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Finn_E_Kydland_2015_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "fileTitle": "File:Finn_E_Kydland_2015_(cropped).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Finn_E_Kydland_2015_(cropped).jpg",
+        "license": "CC BY-SA 2.0",
+        "artist": "Narodowy Bank Polski from Poland",
+        "credit": "The Poor Economic Performances in the EU and the US: Problems are Political, not Economic",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution-Share Alike 2.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/Finn_E_Kydland_2015_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2004"
+      }
+    },
+    {
+      "id": "799",
+      "name": "Robert J. Aumann",
+      "fullName": "Robert J. Aumann",
+      "awardYear": 2005,
+      "portion": "1/2",
+      "motivation": "for having enhanced our understanding of conflict and cooperation through game-theory analysis",
+      "profileUrl": "https://www.nobelprize.org/laureate/799",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2005/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Robert_Aumann",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/OMAN.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "fileTitle": "File:OMAN.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:OMAN.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Kobi Kalmanivich for The EMET Prize for Art, Science and Culture",
+        "credit": "The EMET Prize for Art, Science and Culture",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution-Share Alike 3.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/OMAN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2005"
+      }
+    },
+    {
+      "id": "800",
+      "name": "Thomas C. Schelling",
+      "fullName": "Thomas C. Schelling",
+      "awardYear": 2005,
+      "portion": "1/2",
+      "motivation": "for having enhanced our understanding of conflict and cooperation through game-theory analysis",
+      "profileUrl": "https://www.nobelprize.org/laureate/800",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2005/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Thomas_Schelling",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Thomas_C._Schelling_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "fileTitle": "File:Thomas_C._Schelling_(cropped).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Thomas_C._Schelling_(cropped).jpg",
+        "license": "CC BY 2.0",
+        "artist": "New America",
+        "credit": "https://www.flickr.com/photos/newamerica/4525833911/",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution 2.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Thomas_C._Schelling_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2005"
+      }
+    },
+    {
+      "id": "807",
+      "name": "Edmund S. Phelps",
+      "fullName": "Edmund S. Phelps",
+      "awardYear": 2006,
+      "portion": "1",
+      "motivation": "for his analysis of intertemporal tradeoffs in macroeconomic policy",
+      "profileUrl": "https://www.nobelprize.org/laureate/807",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2006/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Edmund_Phelps",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Edmund_Phelps_2017.jpg/960px-Edmund_Phelps_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:Edmund_Phelps_2017.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Edmund_Phelps_2017.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Cp2960",
+        "credit": "Own work",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution-Share Alike 4.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Edmund_Phelps_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2006"
+      }
+    },
+    {
+      "id": "821",
+      "name": "Eric S. Maskin",
+      "fullName": "Eric S. Maskin",
+      "awardYear": 2007,
+      "portion": "1/3",
+      "motivation": "for having laid the foundations of mechanism design theory",
+      "profileUrl": "https://www.nobelprize.org/laureate/821",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2007/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Eric_Maskin",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/05N3441_emaskin.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "fileTitle": "File:05N3441_emaskin.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:05N3441_emaskin.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Nomo michael hoefner http://www.zwo5.de",
+        "credit": "Own work",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution-Share Alike 3.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/05N3441_emaskin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2007"
+      }
+    },
+    {
+      "id": "820",
+      "name": "Leonid Hurwicz",
+      "fullName": "Leonid Hurwicz",
+      "awardYear": 2007,
+      "portion": "1/3",
+      "motivation": "for having laid the foundations of mechanism design theory",
+      "profileUrl": "https://www.nobelprize.org/laureate/820",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2007/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Leonid_Hurwicz",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Leonid_Hurwicz_%28cropped%29.jpg/960px-Leonid_Hurwicz_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:Leonid_Hurwicz_(cropped).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Leonid_Hurwicz_(cropped).jpg",
+        "license": "CC BY 3.0",
+        "artist": "Dong Oh",
+        "credit": "University of Minnesota, http://www.econ.umn.edu/hurwicz/",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution 3.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Leonid_Hurwicz_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2007"
+      }
+    },
+    {
+      "id": "822",
+      "name": "Roger B. Myerson",
+      "fullName": "Roger B. Myerson",
+      "awardYear": 2007,
+      "portion": "1/3",
+      "motivation": "for having laid the foundations of mechanism design theory",
+      "profileUrl": "https://www.nobelprize.org/laureate/822",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2007/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Roger_Myerson",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Myerson_roger_b_print.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "fileTitle": "File:Myerson_roger_b_print.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Myerson_roger_b_print.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "The original uploader was MS!Mit8rd; at English Wikipedia.",
+        "credit": "Transferred from en.wikipedia to Commons by Homonihilis using CommonsHelper.",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution-Share Alike 3.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Myerson_roger_b_print.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2007"
+      }
+    },
+    {
+      "id": "834",
+      "name": "Paul Krugman",
+      "fullName": "Paul Krugman",
+      "awardYear": 2008,
+      "portion": "1",
+      "motivation": "for his analysis of trade patterns and location of economic activity",
+      "profileUrl": "https://www.nobelprize.org/laureate/834",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2008/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Paul_Krugman",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/P20230814AS-0367_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "fileTitle": "File:P20230814AS-0367_(cropped).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:P20230814AS-0367_(cropped).jpg",
+        "license": "Public domain",
+        "artist": "The White House",
+        "credit": "https://www.flickr.com/photos/whitehouse/53234995598/",
+        "licenseUrl": "",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Public domain",
+        "copyrighted": "False",
+        "attributionRequired": "false",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/P20230814AS-0367_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2008"
+      }
+    },
+    {
+      "id": "846",
+      "name": "Elinor Ostrom",
+      "fullName": "Elinor Ostrom",
+      "awardYear": 2009,
+      "portion": "1/2",
+      "motivation": "for her analysis of economic governance, especially the commons",
+      "profileUrl": "https://www.nobelprize.org/laureate/846",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2009/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Elinor_Ostrom",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Nobel_Prize_2009-Press_Conference_KVA-30.jpg/960px-Nobel_Prize_2009-Press_Conference_KVA-30.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:Nobel_Prize_2009-Press_Conference_KVA-30.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Nobel_Prize_2009-Press_Conference_KVA-30.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Holger Motzkau",
+        "credit": "Own work",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution-Share Alike 3.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Nobel_Prize_2009-Press_Conference_KVA-30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2009"
+      }
+    },
+    {
+      "id": "847",
+      "name": "Oliver E. Williamson",
+      "fullName": "Oliver E. Williamson",
+      "awardYear": 2009,
+      "portion": "1/2",
+      "motivation": "for his analysis of economic governance, especially the boundaries of the firm",
+      "profileUrl": "https://www.nobelprize.org/laureate/847",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2009/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Oliver_E._Williamson",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Nobel_Prize_2009-Press_Conference_KVA-42.jpg/960px-Nobel_Prize_2009-Press_Conference_KVA-42.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:Nobel_Prize_2009-Press_Conference_KVA-42.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Nobel_Prize_2009-Press_Conference_KVA-42.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Prolineserver (talk)",
+        "credit": "Own work",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution-Share Alike 3.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/Nobel_Prize_2009-Press_Conference_KVA-42.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2009"
+      }
+    },
+    {
+      "id": "858",
+      "name": "Christopher A. Pissarides",
+      "fullName": "Christopher A. Pissarides",
+      "awardYear": 2010,
+      "portion": "1/3",
+      "motivation": "for their analysis of markets with search frictions",
+      "profileUrl": "https://www.nobelprize.org/laureate/858",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2010/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Christopher_A._Pissarides",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Christopher_Pissarides_Wiki_MR2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "fileTitle": "File:Christopher_Pissarides_Wiki_MR2013.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Christopher_Pissarides_Wiki_MR2013.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Magnus Rew",
+        "credit": "Magnus Rew",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution-Share Alike 3.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Christopher_Pissarides_Wiki_MR2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2010"
+      }
+    },
+    {
+      "id": "857",
+      "name": "Dale T. Mortensen",
+      "fullName": "Dale T. Mortensen",
+      "awardYear": 2010,
+      "portion": "1/3",
+      "motivation": "for their analysis of markets with search frictions",
+      "profileUrl": "https://www.nobelprize.org/laureate/857",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2010/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dale_T._Mortensen",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Dale_Mortensen_2.jpg/960px-Dale_Mortensen_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:Dale_Mortensen_2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Dale_Mortensen_2.jpg",
+        "license": "CC BY 2.0",
+        "artist": "US Embassy Sweden",
+        "credit": "Flickr: Nobel 2010 16",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution 2.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/Dale_Mortensen_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2010"
+      }
+    },
+    {
+      "id": "856",
+      "name": "Peter A. Diamond",
+      "fullName": "Peter A. Diamond",
+      "awardYear": 2010,
+      "portion": "1/3",
+      "motivation": "for their analysis of markets with search frictions",
+      "profileUrl": "https://www.nobelprize.org/laureate/856",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2010/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Peter_Diamond",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Peter_Diamond_%28economist%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "fileTitle": "File:Peter_Diamond_(economist).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Peter_Diamond_(economist).jpg",
+        "license": "Public domain",
+        "artist": "The White House from Washington, DC",
+        "credit": "Cropped from P113010PS-0619",
+        "licenseUrl": "",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Public domain",
+        "copyrighted": "False",
+        "attributionRequired": "false",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Peter_Diamond_%28economist%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2010"
+      }
+    },
+    {
+      "id": "873",
+      "name": "Christopher A. Sims",
+      "fullName": "Christopher A. Sims",
+      "awardYear": 2011,
+      "portion": "1/2",
+      "motivation": "for their empirical research on cause and effect in the macroeconomy",
+      "profileUrl": "https://www.nobelprize.org/laureate/873",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2011/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Christopher_A._Sims",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Nobel_Prize_2011-Press_Conference_KVA-DSC_7720.jpg/960px-Nobel_Prize_2011-Press_Conference_KVA-DSC_7720.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:Nobel_Prize_2011-Press_Conference_KVA-DSC_7720.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Nobel_Prize_2011-Press_Conference_KVA-DSC_7720.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Holger Motzkau",
+        "credit": "Own work",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution-Share Alike 3.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/Nobel_Prize_2011-Press_Conference_KVA-DSC_7720.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2011"
+      }
+    },
+    {
+      "id": "872",
+      "name": "Thomas J. Sargent",
+      "fullName": "Thomas J. Sargent",
+      "awardYear": 2011,
+      "portion": "1/2",
+      "motivation": "for their empirical research on cause and effect in the macroeconomy",
+      "profileUrl": "https://www.nobelprize.org/laureate/872",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2011/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Thomas_J._Sargent",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Nobel_Prize_2011-Press_Conference_KVA-DSC_7770.jpg/960px-Nobel_Prize_2011-Press_Conference_KVA-DSC_7770.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:Nobel_Prize_2011-Press_Conference_KVA-DSC_7770.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Nobel_Prize_2011-Press_Conference_KVA-DSC_7770.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Holger Motzkau",
+        "credit": "Own work",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution-Share Alike 3.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/Nobel_Prize_2011-Press_Conference_KVA-DSC_7770.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2011"
+      }
+    },
+    {
+      "id": "882",
+      "name": "Alvin E. Roth",
+      "fullName": "Alvin E. Roth",
+      "awardYear": 2012,
+      "portion": "1/2",
+      "motivation": "for the theory of stable allocations and the practice of market design",
+      "profileUrl": "https://www.nobelprize.org/laureate/882",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2012/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alvin_E._Roth",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Alvin_E._Roth_3_2012.jpg/960px-Alvin_E._Roth_3_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:Alvin_E._Roth_3_2012.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Alvin_E._Roth_3_2012.jpg",
+        "license": "CC BY 2.0",
+        "artist": "Bengt Nyman",
+        "credit": "Flickr: IMG_4793",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution 2.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/37/Alvin_E._Roth_3_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2012"
+      }
+    },
+    {
+      "id": "883",
+      "name": "Lloyd S. Shapley",
+      "fullName": "Lloyd S. Shapley",
+      "awardYear": 2012,
+      "portion": "1/2",
+      "motivation": "for the theory of stable allocations and the practice of market design",
+      "profileUrl": "https://www.nobelprize.org/laureate/883",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2012/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lloyd_Shapley",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Shapley%2C_Lloyd_%281980%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "fileTitle": "File:Shapley,_Lloyd_(1980).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Shapley,_Lloyd_(1980).jpg",
+        "license": "CC BY-SA 2.0 de",
+        "artist": "Konrad Jacobs, Erlangen, Copyright is with MFO",
+        "credit": "Mathematisches Institut Oberwolfach (MFO), https://opc.mfo.de/detail?photoID=3808",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution-Share Alike 2.0 de",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Shapley%2C_Lloyd_%281980%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2012"
+      }
+    },
+    {
+      "id": "894",
+      "name": "Eugene F. Fama",
+      "fullName": "Eugene F. Fama",
+      "awardYear": 2013,
+      "portion": "1/3",
+      "motivation": "for their empirical analysis of asset prices",
+      "profileUrl": "https://www.nobelprize.org/laureate/894",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2013/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Eugene_Fama",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Eugene_Fama_at_Nobel_Prize%2C_2013.jpg/960px-Eugene_Fama_at_Nobel_Prize%2C_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:Eugene_Fama_at_Nobel_Prize,_2013.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Eugene_Fama_at_Nobel_Prize,_2013.jpg",
+        "license": "CC BY 2.0",
+        "artist": "Bengt Nyman",
+        "credit": "Flickr: IMG_7460",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution 2.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Eugene_Fama_at_Nobel_Prize%2C_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2013"
+      }
+    },
+    {
+      "id": "895",
+      "name": "Lars Peter Hansen",
+      "fullName": "Lars Peter Hansen",
+      "awardYear": 2013,
+      "portion": "1/3",
+      "motivation": "for their empirical analysis of asset prices",
+      "profileUrl": "https://www.nobelprize.org/laureate/895",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2013/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lars_Peter_Hansen",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Lars_Peter_Hansen_photo_in_2007.jpg/960px-Lars_Peter_Hansen_photo_in_2007.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:Lars_Peter_Hansen_photo_in_2007.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Lars_Peter_Hansen_photo_in_2007.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Ricardomayer at English Wikipedia",
+        "credit": "Transferred from en.wikipedia to Commons by Jacopo Werther.",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution-Share Alike 3.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Lars_Peter_Hansen_photo_in_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2013"
+      }
+    },
+    {
+      "id": "896",
+      "name": "Robert J. Shiller",
+      "fullName": "Robert J. Shiller",
+      "awardYear": 2013,
+      "portion": "1/3",
+      "motivation": "for their empirical analysis of asset prices",
+      "profileUrl": "https://www.nobelprize.org/laureate/896",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2013/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Robert_J._Shiller",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Robert_J._Shiller_2017.jpg/960px-Robert_J._Shiller_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:Robert_J._Shiller_2017.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Robert_J._Shiller_2017.jpg",
+        "license": "CC BY 2.0",
+        "artist": "w:en:Presidential Office Building, Taiwan",
+        "credit": "https://www.flickr.com/photos/presidentialoffice/35023272993/",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution 2.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/Robert_J._Shiller_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2013"
+      }
+    },
+    {
+      "id": "915",
+      "name": "Jean Tirole",
+      "fullName": "Jean Tirole",
+      "awardYear": 2014,
+      "portion": "1",
+      "motivation": "for his analysis of market power and regulation",
+      "profileUrl": "https://www.nobelprize.org/laureate/915",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2014/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jean_Tirole",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Jean_Tirole_%28cropped%29.jpg/960px-Jean_Tirole_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:Jean_Tirole_(cropped).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Jean_Tirole_(cropped).jpg",
+        "license": "CC BY-SA 2.0",
+        "artist": "Ecole polytechnique Université Paris-Saclay",
+        "credit": "Prix Nobel d'économie 2014",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution-Share Alike 2.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/Jean_Tirole_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2014"
+      }
+    },
+    {
+      "id": "926",
+      "name": "Angus Deaton",
+      "fullName": "Angus Deaton",
+      "awardYear": 2015,
+      "portion": "1",
+      "motivation": "for his analysis of consumption, poverty, and welfare",
+      "profileUrl": "https://www.nobelprize.org/laureate/926",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2015/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Angus_Deaton",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Angus_Deaton_5289-2015.jpg/960px-Angus_Deaton_5289-2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:Angus_Deaton_5289-2015.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Angus_Deaton_5289-2015.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Bengt Nyman",
+        "credit": "Own work",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution-Share Alike 4.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/Angus_Deaton_5289-2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2015"
+      }
+    },
+    {
+      "id": "936",
+      "name": "Bengt Holmström",
+      "fullName": "Bengt Holmström",
+      "awardYear": 2016,
+      "portion": "1/2",
+      "motivation": "for their contributions to contract theory",
+      "profileUrl": "https://www.nobelprize.org/laureate/936",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2016/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bengt_Holmström",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Nobel_Laureates_0889_%2830679343193%29.jpg/960px-Nobel_Laureates_0889_%2830679343193%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:Nobel_Laureates_0889_(30679343193).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Nobel_Laureates_0889_(30679343193).jpg",
+        "license": "CC BY 2.0",
+        "artist": "Bengt Nyman from Vaxholm, Sweden",
+        "credit": "EM1A0889",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution 2.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/Nobel_Laureates_0889_%2830679343193%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2016"
+      }
+    },
+    {
+      "id": "935",
+      "name": "Oliver Hart",
+      "fullName": "Oliver Hart",
+      "awardYear": 2016,
+      "portion": "1/2",
+      "motivation": "for their contributions to contract theory",
+      "profileUrl": "https://www.nobelprize.org/laureate/935",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2016/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Oliver_Hart_(economist)",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Nobel_Laureates_0983_%2831117127490%29.jpg/960px-Nobel_Laureates_0983_%2831117127490%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:Nobel_Laureates_0983_(31117127490).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Nobel_Laureates_0983_(31117127490).jpg",
+        "license": "CC BY 2.0",
+        "artist": "Bengt Nyman from Vaxholm, Sweden",
+        "credit": "EM1A0983",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution 2.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Nobel_Laureates_0983_%2831117127490%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2016"
+      }
+    },
+    {
+      "id": "949",
+      "name": "Richard H. Thaler",
+      "fullName": "Richard H. Thaler",
+      "awardYear": 2017,
+      "portion": "1",
+      "motivation": "for his contributions to behavioural economics",
+      "profileUrl": "https://www.nobelprize.org/laureate/949",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2017/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Richard_Thaler",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Richard_Thaler_Chatham.jpg/960px-Richard_Thaler_Chatham.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:Richard_Thaler_Chatham.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Richard_Thaler_Chatham.jpg",
+        "license": "CC BY 2.0",
+        "artist": "Chatham House",
+        "credit": "https://www.flickr.com/photos/chathamhouse/19531134028/",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution 2.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Richard_Thaler_Chatham.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2017"
+      }
+    },
+    {
+      "id": "969",
+      "name": "Paul M. Romer",
+      "fullName": "Paul M. Romer",
+      "awardYear": 2018,
+      "portion": "1/2",
+      "motivation": "for integrating technological innovations into long-run macroeconomic analysis",
+      "profileUrl": "https://www.nobelprize.org/laureate/969",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2018/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Paul_Romer",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Paul_Romer_in_2005.jpg/960px-Paul_Romer_in_2005.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:Paul_Romer_in_2005.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Paul_Romer_in_2005.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "The original uploader was Doerrb at English Wikipedia.",
+        "credit": "Transferred from en.wikipedia to Commons by Stefan Bernd.",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution-Share Alike 3.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Paul_Romer_in_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2018"
+      }
+    },
+    {
+      "id": "968",
+      "name": "William D. Nordhaus",
+      "fullName": "William D. Nordhaus",
+      "awardYear": 2018,
+      "portion": "1/2",
+      "motivation": "for integrating climate change into long-run macroeconomic analysis",
+      "profileUrl": "https://www.nobelprize.org/laureate/968",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2018/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/William_Nordhaus",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/William_Nordhaus_EM1B6043_%2846234132921%29.jpg/960px-William_Nordhaus_EM1B6043_%2846234132921%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:William_Nordhaus_EM1B6043_(46234132921).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:William_Nordhaus_EM1B6043_(46234132921).jpg",
+        "license": "CC BY 2.0",
+        "artist": "Bengt Nyman ",
+        "credit": "Flickr ",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution 2.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/William_Nordhaus_EM1B6043_%2846234132921%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2018"
+      }
+    },
+    {
+      "id": "982",
+      "name": "Abhijit Banerjee",
+      "fullName": "Abhijit Banerjee",
+      "awardYear": 2019,
+      "portion": "1/3",
+      "motivation": "for their experimental approach to alleviating global poverty",
+      "profileUrl": "https://www.nobelprize.org/laureate/982",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2019/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Abhijit_Banerjee",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Abhijit_Banerjee_at_the_2025_Jaipur_Literature_Festival.jpg/960px-Abhijit_Banerjee_at_the_2025_Jaipur_Literature_Festival.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:Abhijit_Banerjee_at_the_2025_Jaipur_Literature_Festival.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Abhijit_Banerjee_at_the_2025_Jaipur_Literature_Festival.jpg",
+        "license": "CC BY 4.0",
+        "artist": "Sriya Sarkar",
+        "credit": "Own work",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution 4.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Abhijit_Banerjee_at_the_2025_Jaipur_Literature_Festival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2019"
+      }
+    },
+    {
+      "id": "983",
+      "name": "Esther Duflo",
+      "fullName": "Esther Duflo",
+      "awardYear": 2019,
+      "portion": "1/3",
+      "motivation": "for their experimental approach to alleviating global poverty",
+      "profileUrl": "https://www.nobelprize.org/laureate/983",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2019/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Esther_Duflo",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Nobel_9_Dec_2019_Esther_Duflo_%28cropped%29.jpg/960px-Nobel_9_Dec_2019_Esther_Duflo_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:Nobel_9_Dec_2019_Esther_Duflo_(cropped).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Nobel_9_Dec_2019_Esther_Duflo_(cropped).jpg",
+        "license": "CC BY 2.0",
+        "artist": "US Embassy Sweden",
+        "credit": "Nobel 9 Dec 2019 027 copy",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution 2.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/42/Nobel_9_Dec_2019_Esther_Duflo_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2019"
+      }
+    },
+    {
+      "id": "984",
+      "name": "Michael Kremer",
+      "fullName": "Michael Kremer",
+      "awardYear": 2019,
+      "portion": "1/3",
+      "motivation": "for their experimental approach to alleviating global poverty",
+      "profileUrl": "https://www.nobelprize.org/laureate/984",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2019/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Michael_Kremer",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Kremer_bio.jpg/960px-Kremer_bio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:Kremer_bio.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Kremer_bio.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Harvard University",
+        "credit": "Harvard University Profile",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution-Share Alike 4.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Kremer_bio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2019"
+      }
+    },
+    {
+      "id": "995",
+      "name": "Paul R. Milgrom",
+      "fullName": "Paul R. Milgrom",
+      "awardYear": 2020,
+      "portion": "1/2",
+      "motivation": "for improvements to auction theory and inventions of new auction formats",
+      "profileUrl": "https://www.nobelprize.org/laureate/995",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2020/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Paul_Milgrom",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Paul_Milgrom_Headshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "fileTitle": "File:Paul_Milgrom_Headshot.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Paul_Milgrom_Headshot.jpg",
+        "license": "Public domain",
+        "artist": "Eva Meyersson Milgrom",
+        "credit": "Sent to me personally",
+        "licenseUrl": "",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Public domain",
+        "copyrighted": "False",
+        "attributionRequired": "false",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Paul_Milgrom_Headshot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2020"
+      }
+    },
+    {
+      "id": "996",
+      "name": "Robert B. Wilson",
+      "fullName": "Robert B. Wilson",
+      "awardYear": 2020,
+      "portion": "1/2",
+      "motivation": "for improvements to auction theory and inventions of new auction formats",
+      "profileUrl": "https://www.nobelprize.org/laureate/996",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2020/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Robert_B._Wilson",
+      "photo": null,
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2020"
+      }
+    },
+    {
+      "id": "1007",
+      "name": "David Card",
+      "fullName": "David Card",
+      "awardYear": 2021,
+      "portion": "1/2",
+      "motivation": "for his empirical contributions to labour economics",
+      "profileUrl": "https://www.nobelprize.org/laureate/1007",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2021/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/David_Card",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/David_Card_-_Nobel_prize_interview_screenshot_%28cropped%29.png/960px-David_Card_-_Nobel_prize_interview_screenshot_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:David_Card_-_Nobel_prize_interview_screenshot_(cropped).png",
+        "source": "https://commons.wikimedia.org/wiki/File:David_Card_-_Nobel_prize_interview_screenshot_(cropped).png",
+        "license": "CC BY 3.0",
+        "artist": "Roxanne Makasdjian and Alan Toth for the University of California, Berkeley",
+        "credit": "https://www.youtube.com/watch?v=yyGuA2gMRqg (screenshot taken at 1:46)",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution 3.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/89/David_Card_-_Nobel_prize_interview_screenshot_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2021"
+      }
+    },
+    {
+      "id": "1009",
+      "name": "Guido W. Imbens",
+      "fullName": "Guido W. Imbens",
+      "awardYear": 2021,
+      "portion": "1/4",
+      "motivation": "for their methodological contributions to the analysis of causal relationships",
+      "profileUrl": "https://www.nobelprize.org/laureate/1009",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2021/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Guido_Imbens",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Guido_Imbens_2025_Reprocessed.jpg/960px-Guido_Imbens_2025_Reprocessed.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:Guido_Imbens_2025_Reprocessed.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Guido_Imbens_2025_Reprocessed.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Cmichel67",
+        "credit": "Own work",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution-Share Alike 4.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Guido_Imbens_2025_Reprocessed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2021"
+      }
+    },
+    {
+      "id": "1008",
+      "name": "Joshua D. Angrist",
+      "fullName": "Joshua D. Angrist",
+      "awardYear": 2021,
+      "portion": "1/4",
+      "motivation": "for their methodological contributions to the analysis of causal relationships",
+      "profileUrl": "https://www.nobelprize.org/laureate/1008",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2021/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Joshua_Angrist",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Joshua_Angrist_-_2011.jpg/960px-Joshua_Angrist_-_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:Joshua_Angrist_-_2011.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Joshua_Angrist_-_2011.jpg",
+        "license": "CC BY 3.0",
+        "artist": "\nMeJudice",
+        "credit": "YouTube: Joshua Angrist over elitescholen – View/save archived versions on archive.org",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution 3.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/42/Joshua_Angrist_-_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2021"
+      }
+    },
+    {
+      "id": "1021",
+      "name": "Ben Bernanke",
+      "fullName": "Ben S. Bernanke",
+      "awardYear": 2022,
+      "portion": "1/3",
+      "motivation": "for research on banks and financial crises",
+      "profileUrl": "https://www.nobelprize.org/laureate/1021",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2022/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ben_Bernanke",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Ben_Bernanke_official_portrait.jpg/960px-Ben_Bernanke_official_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:Ben_Bernanke_official_portrait.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Ben_Bernanke_official_portrait.jpg",
+        "license": "Public domain",
+        "artist": "United States Federal Reserve",
+        "credit": "Obtained via email from Federal Reserve OPA.",
+        "licenseUrl": "",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Public domain",
+        "copyrighted": "False",
+        "attributionRequired": "false",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Ben_Bernanke_official_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2022"
+      }
+    },
+    {
+      "id": "1022",
+      "name": "Douglas Diamond",
+      "fullName": "Douglas W. Diamond",
+      "awardYear": 2022,
+      "portion": "1/3",
+      "motivation": "for research on banks and financial crises",
+      "profileUrl": "https://www.nobelprize.org/laureate/1022",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2022/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Douglas_Diamond",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Douglas_Diamond.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "fileTitle": "File:Douglas_Diamond.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Douglas_Diamond.jpg",
+        "license": "Public domain",
+        "artist": "Office of President Joe Biden",
+        "credit": "This image has been extracted from another file",
+        "licenseUrl": "",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Public domain",
+        "copyrighted": "False",
+        "attributionRequired": "false",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Douglas_Diamond.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2022"
+      }
+    },
+    {
+      "id": "1023",
+      "name": "Philip Dybvig",
+      "fullName": "Philip H. Dybvig",
+      "awardYear": 2022,
+      "portion": "1/3",
+      "motivation": "for research on banks and financial crises",
+      "profileUrl": "https://www.nobelprize.org/laureate/1023",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2022/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Philip_H._Dybvig",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/ASSA_2025_-_Philip_Dybvig_01.jpg/960px-ASSA_2025_-_Philip_Dybvig_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:ASSA_2025_-_Philip_Dybvig_01.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:ASSA_2025_-_Philip_Dybvig_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Xuthoria",
+        "credit": "Own work",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution-Share Alike 4.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/ASSA_2025_-_Philip_Dybvig_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2022"
+      }
+    },
+    {
+      "id": "1034",
+      "name": "Claudia Goldin",
+      "fullName": "Claudia Goldin",
+      "awardYear": 2023,
+      "portion": "1",
+      "motivation": "for having advanced our understanding of women’s labour market outcomes",
+      "profileUrl": "https://www.nobelprize.org/laureate/1034",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2023/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Claudia_Goldin",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Claudia_Goldin_%283x4_cropped%29.jpg/960px-Claudia_Goldin_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:Claudia_Goldin_(3x4_cropped).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Claudia_Goldin_(3x4_cropped).jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Editing1088",
+        "credit": "Own work",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution-Share Alike 4.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/26/Claudia_Goldin_%283x4_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2023"
+      }
+    },
+    {
+      "id": "1044",
+      "name": "Daron Acemoglu",
+      "fullName": "Daron Acemoglu",
+      "awardYear": 2024,
+      "portion": "1/3",
+      "motivation": "for studies of how institutions are formed and affect prosperity",
+      "profileUrl": "https://www.nobelprize.org/laureate/1044",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2024/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Daron_Acemoglu",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Acemoglu_2016_%283x4_cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "fileTitle": "File:Acemoglu_2016_(3x4_cropped).png",
+        "source": "https://commons.wikimedia.org/wiki/File:Acemoglu_2016_(3x4_cropped).png",
+        "license": "CC BY 3.0",
+        "artist": "MeJudice",
+        "credit": "YouTube: https://www.youtube.com/watch?v=4fp6YIDkFSU – View/save archived versions on archive.org",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution 3.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Acemoglu_2016_%283x4_cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2024"
+      }
+    },
+    {
+      "id": "1046",
+      "name": "James A. Robinson",
+      "fullName": "James A. Robinson",
+      "awardYear": 2024,
+      "portion": "1/3",
+      "motivation": "for studies of how institutions are formed and affect prosperity",
+      "profileUrl": "https://www.nobelprize.org/laureate/1046",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2024/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/James_A._Robinson",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/James_A._Robinson%2C_2024_Nobel_Prize_Laureate_in_Economics_3_%28cropped%29.jpg/960px-James_A._Robinson%2C_2024_Nobel_Prize_Laureate_in_Economics_3_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:James_A._Robinson,_2024_Nobel_Prize_Laureate_in_Economics_3_(cropped).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:James_A._Robinson,_2024_Nobel_Prize_Laureate_in_Economics_3_(cropped).jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "John Sears",
+        "credit": "Own work",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution-Share Alike 4.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/James_A._Robinson%2C_2024_Nobel_Prize_Laureate_in_Economics_3_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2024"
+      }
+    },
+    {
+      "id": "1045",
+      "name": "Simon Johnson",
+      "fullName": "Simon Henry Roberts Johnson",
+      "awardYear": 2024,
+      "portion": "1/3",
+      "motivation": "for studies of how institutions are formed and affect prosperity",
+      "profileUrl": "https://www.nobelprize.org/laureate/1045",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2024/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Simon_Johnson_(economist)",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Simon_Johnson%2C_2024_Nobel_Prize_Laureate_in_Economics_4_%28cropped%29.jpg/960px-Simon_Johnson%2C_2024_Nobel_Prize_Laureate_in_Economics_4_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:Simon_Johnson,_2024_Nobel_Prize_Laureate_in_Economics_4_(cropped).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Simon_Johnson,_2024_Nobel_Prize_Laureate_in_Economics_4_(cropped).jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "John Sears",
+        "credit": "Own work",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution-Share Alike 4.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Simon_Johnson%2C_2024_Nobel_Prize_Laureate_in_Economics_4_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2024"
+      }
+    },
+    {
+      "id": "1058",
+      "name": "Joel Mokyr",
+      "fullName": "Joel Mokyr",
+      "awardYear": 2025,
+      "portion": "1/2",
+      "motivation": "for having identified the prerequisites for sustained growth through technological progress",
+      "profileUrl": "https://www.nobelprize.org/laureate/1058",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2025/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Joel_Mokyr",
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Professor_Joel_Mokyr.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "fileTitle": "File:Professor_Joel_Mokyr.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Professor_Joel_Mokyr.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Joel Mokyr",
+        "credit": "https://en.wikipedia.org/wiki/File:Joel_Mokyr.png",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution-Share Alike 3.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Professor_Joel_Mokyr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2025"
+      }
+    },
+    {
+      "id": "1060",
+      "name": "Peter Howitt",
+      "fullName": "Peter Howitt",
+      "awardYear": 2025,
+      "portion": "1/4",
+      "motivation": "for the theory of sustained growth through creative destruction",
+      "profileUrl": "https://www.nobelprize.org/laureate/1060",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2025/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Peter Howitt_(economist)",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Peter_Howitt_2025_Nobel_laurates_in_economic_sciences_%28cropped%29.jpg/960px-Peter_Howitt_2025_Nobel_laurates_in_economic_sciences_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:Peter_Howitt_2025_Nobel_laurates_in_economic_sciences_(cropped).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Peter_Howitt_2025_Nobel_laurates_in_economic_sciences_(cropped).jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Karen Zhou",
+        "credit": "Own work",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution-Share Alike 4.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Peter_Howitt_2025_Nobel_laurates_in_economic_sciences_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2025"
+      }
+    },
+    {
+      "id": "1059",
+      "name": "Philippe Aghion",
+      "fullName": "Philippe Aghion",
+      "awardYear": 2025,
+      "portion": "1/4",
+      "motivation": "for the theory of sustained growth through creative destruction",
+      "profileUrl": "https://www.nobelprize.org/laureate/1059",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2025/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Philippe_Aghion",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Phillipe_Aghion_-_The_State_of_France_%28cropped%2Boptimised%29.jpg/960px-Phillipe_Aghion_-_The_State_of_France_%28cropped%2Boptimised%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "fileTitle": "File:Phillipe_Aghion_-_The_State_of_France_(cropped+optimised).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Phillipe_Aghion_-_The_State_of_France_(cropped%2Boptimised).jpg",
+        "license": "CC BY-SA 2.0",
+        "artist": "File:Phillipe Aghion - The State of France (cropped).jpg: Center for the Study of Europe Boston University from Boston, USA\nderivative work: TeKaBe",
+        "credit": "The State of France",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "verification": {
+          "status": "verified",
+          "checkedAt": "2026-10-17",
+          "note": "Commons 파일 메타데이터 대조. 노벨 공식 사진이라는 뜻이 아니며 초상 인물 식별은 원본 설명에 의존합니다."
+        },
+        "isOfficialNobelPhoto": false,
+        "usage": "Creative Commons Attribution-Share Alike 2.0",
+        "copyrighted": "True",
+        "attributionRequired": "true",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Phillipe_Aghion_-_The_State_of_France_%28cropped%2Boptimised%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "modification": "사이트 표시 시 프레임에 맞춘 자르기·채도 조정"
+      },
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2025"
+      }
+    },
+    {
+      "id": "1070",
+      "name": "Michael Woodford",
+      "fullName": "Michael Woodford",
+      "awardYear": 2026,
+      "portion": "1/2",
+      "motivation": "for microeconomic foundations of macroeconomic stabilisation",
+      "profileUrl": "https://www.nobelprize.org/laureate/1070",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2026/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Michael_Dean_Woodford",
+      "photo": null,
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2026"
+      }
+    },
+    {
+      "id": "1069",
+      "name": "Robert E. Hall",
+      "fullName": "Robert E. Hall",
+      "awardYear": 2026,
+      "portion": "1/2",
+      "motivation": "for microeconomic foundations of macroeconomic stabilisation",
+      "profileUrl": "https://www.nobelprize.org/laureate/1069",
+      "awardUrl": "https://www.nobelprize.org/prizes/economic-sciences/2026/summary/",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Robert_Hall_(economist)",
+      "photo": null,
+      "representativeWorks": [],
+      "expertTrack": null,
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.nobelprize.org/2.1/nobelPrize/eco/2026"
+      }
+    }
+  ]
+}

@@ -1,0 +1,3026 @@
+{
+  "sourceNote": "편집자가 선택한 읽을거리. 검증 상태는 개별 기록 참조. Crossref 출판사 등록 정보 또는 원출판사·대학·공식 원문을 대조하며, 미확인 항목은 검토 필요로 보존합니다.",
+  "items": [
+    {
+      "laureateId": "678",
+      "awardYear": 1969,
+      "author": "Jan Tinbergen",
+      "title": "Business Cycles in the United States of America, 1919–1932",
+      "publicationYear": 1939,
+      "venue": "League of Nations",
+      "type": "book",
+      "doi": null,
+      "url": "https://scholar.google.com/scholar?q=%22Business%20Cycles%20in%20the%20United%20States%20of%20America%2C%201919%E2%80%931932%22%20Jan%20Tinbergen",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "review",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://repub.eur.nl/pub/14937",
+        "note": "검토 필요: 저자 소속 기관 저장소에서 제목·저자·1939년 확인. 저장소 출판사 필드는 재판 Agaton Press로 기록됨. 원본 표제지 PDF 확보했으나 판독 실패; League of Nations 원판 출판사 추가 검토 필요."
+      },
+      "linkCheck": {
+        "status": 200,
+        "finalUrl": "https://scholar.google.com/scholar?q=%22Business%20Cycles%20in%20the%20United%20States%20of%20America%2C%201919%E2%80%931932%22%20Jan%20Tinbergen",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      },
+      "authors": [
+        "Jan Tinbergen"
+      ]
+    },
+    {
+      "laureateId": "677",
+      "awardYear": 1969,
+      "author": "Ragnar Frisch",
+      "title": "Propagation Problems and Impulse Problems in Dynamic Economics",
+      "publicationYear": 1933,
+      "venue": "Economic Essays in Honour of Gustav Cassel, George Allen & Unwin, pp. 171–205",
+      "type": "chapter",
+      "doi": null,
+      "url": "https://frischsenteret.no/wp-content/uploads/2025/07/rapp01_04.pdf",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://frischsenteret.no/wp-content/uploads/2025/07/rapp01_04.pdf",
+        "note": "Frisch Centre 공식 주석서지 1933i 항목(책 p.13/PDF p.16)에서 서지 확인. 단행본 내 장으로 수정. DOI 미확인."
+      },
+      "linkCheck": {
+        "status": 200,
+        "finalUrl": "https://frischsenteret.no/wp-content/uploads/2025/07/rapp01_04.pdf",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      },
+      "authors": [
+        "Ragnar Frisch"
+      ]
+    },
+    {
+      "laureateId": "679",
+      "awardYear": 1970,
+      "author": "Paul A. Samuelson",
+      "title": "The Pure Theory of Public Expenditure",
+      "publicationYear": 1954,
+      "venue": "The Review of Economics and Statistics",
+      "type": "article",
+      "doi": "10.2307/1925895",
+      "url": "https://doi.org/10.2307/1925895",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.2307%2F1925895",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "Paul A. Samuelson"
+      ],
+      "volume": "36",
+      "issue": "4",
+      "pages": "387",
+      "publisherUrl": "https://www.jstor.org/stable/1925895?origin=crossref",
+      "doiCheck": {
+        "status": 200,
+        "finalUrl": "https://www.jstor.org/stable/1925895?origin=crossref",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      }
+    },
+    {
+      "laureateId": "680",
+      "awardYear": 1971,
+      "author": "Simon Kuznets",
+      "title": "Modern Economic Growth: Rate, Structure, and Spread",
+      "publicationYear": 1966,
+      "venue": "Yale University Press",
+      "type": "book",
+      "doi": null,
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1971/kuznets/lecture/",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1971/kuznets/lecture/",
+        "note": "저자의 노벨강연 각주 1에서 제목·연도·출판사 확인. DOI 미확인."
+      },
+      "linkCheck": {
+        "status": 200,
+        "finalUrl": "https://www.nobelprize.org/prizes/economic-sciences/1971/kuznets/lecture/",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      },
+      "authors": [
+        "Simon Kuznets"
+      ]
+    },
+    {
+      "laureateId": "681",
+      "awardYear": 1972,
+      "author": "John R. Hicks",
+      "title": "Value and Capital",
+      "publicationYear": 1939,
+      "venue": "Oxford University Press",
+      "type": "book",
+      "doi": null,
+      "url": "https://scholar.google.com/scholar?q=%22Value%20and%20Capital%22%20John%20R.%20Hicks",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "review",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://academic.oup.com/book/9491/chapter-abstract/156434863",
+        "note": "검토 필요: 저자의 Capital and Time 서문이 Value and Capital (1939)를 확인. Clarendon Press 초판 상세는 아직 출판사 원판 페이지에서 재확인하지 못함. DOI 검토 필요."
+      },
+      "linkCheck": {
+        "status": 200,
+        "finalUrl": "https://scholar.google.com/scholar?q=%22Value%20and%20Capital%22%20John%20R.%20Hicks",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      },
+      "authors": [
+        "John R. Hicks"
+      ]
+    },
+    {
+      "laureateId": "682",
+      "awardYear": 1972,
+      "author": "Kenneth J. Arrow",
+      "title": "Social Choice and Individual Values",
+      "publicationYear": 1951,
+      "venue": "John Wiley & Sons",
+      "type": "book",
+      "doi": null,
+      "url": "https://cowles.yale.edu/publications/author/Kenneth%20J.%20Arrow",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://cowles.yale.edu/publications/author/Kenneth%20J.%20Arrow",
+        "note": "초판 1951년 및 Wiley 확인. Yale의 2012년 제3판과 구분. DOI 미확인."
+      },
+      "authors": [
+        "Kenneth J. Arrow"
+      ],
+      "linkCheck": {
+        "status": 200,
+        "finalUrl": "https://cowles.yale.edu/publications/author/Kenneth%20J.%20Arrow",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      }
+    },
+    {
+      "laureateId": "683",
+      "awardYear": 1973,
+      "author": "Wassily Leontief",
+      "title": "The Structure of American Economy, 1919–1929: An Empirical Application of Equilibrium Analysis",
+      "publicationYear": 1941,
+      "venue": "Harvard University Press",
+      "type": "book",
+      "doi": null,
+      "url": "https://hollisarchives.lib.harvard.edu/catalog/hua02016_hua02016c01438",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://hollisarchives.lib.harvard.edu/catalog/hua02016_hua02016c01438",
+        "note": "저자 소장기록 Harvard Archives에서 전체 제목·1941년 확인. 출판사는 대학도서관 원본 연결목록 https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=ha001312989 로 확인. DOI 미확인."
+      },
+      "linkCheck": {
+        "status": 202,
+        "finalUrl": "https://hollisarchives.lib.harvard.edu/catalog/hua02016_hua02016c01438",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 202)"
+      },
+      "authors": [
+        "Wassily Leontief"
+      ]
+    },
+    {
+      "laureateId": "685",
+      "awardYear": 1974,
+      "author": "F. A. Hayek",
+      "title": "The Use of Knowledge in Society",
+      "publicationYear": 1945,
+      "venue": "The American Economic Review 35(4), 519–530",
+      "type": "article",
+      "doi": null,
+      "url": "https://www.aeaweb.org/aer/top20/35.4.519-530.pdf",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://www.aeaweb.org/aer/top20/35.4.519-530.pdf",
+        "note": "AEA 제공 원문 표제면에서 제목·저자·1945년 9월·권호 확인. DOI 미확인."
+      },
+      "linkCheck": {
+        "status": 200,
+        "finalUrl": "https://www.aeaweb.org/aer/top20/35.4.519-530.pdf",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      },
+      "authors": [
+        "F. A. Hayek"
+      ]
+    },
+    {
+      "laureateId": "684",
+      "awardYear": 1974,
+      "author": "Gunnar Myrdal",
+      "title": "An American Dilemma: The Negro Problem and Modern Democracy",
+      "publicationYear": 1944,
+      "venue": "Harper & Brothers",
+      "type": "book",
+      "doi": null,
+      "url": "https://runeberg.org/adilemma/",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://runeberg.org/adilemma/",
+        "note": "디지털 원문 표제·저작권면에서 1944년, Harper & Brothers 확인. 표제면은 Richard Sterner와 Arnold Rose의 assistance도 명시. DOI 미확인."
+      },
+      "linkCheck": {
+        "status": 200,
+        "finalUrl": "https://runeberg.org/adilemma/",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      },
+      "authors": [
+        "Gunnar Myrdal"
+      ]
+    },
+    {
+      "laureateId": "686",
+      "awardYear": 1975,
+      "author": "L. V. Kantorovich",
+      "title": "The Best Use of Economic Resources",
+      "publicationYear": 1959,
+      "venue": "Pergamon Press",
+      "type": "book",
+      "doi": null,
+      "url": "https://scholar.google.com/scholar?q=%22The%20Best%20Use%20of%20Economic%20Resources%22%20Leonid%20Vitaliyevich%20Kantorovich",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "review",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://books.google.com/books/about/The_Best_Use_of_Economic_Resources.html?id=blAlAAAAMAAJ",
+        "note": "검토 필요: 기존 1959년 러시아어 원저 연도와 영어 Pergamon 출판사 혼합 오류. 영어 Harvard 판은 1965년으로 목록 확인되나 출판사 원문 추가 검토 필요. DOI 미확인."
+      },
+      "linkCheck": {
+        "status": 200,
+        "finalUrl": "https://scholar.google.com/scholar?q=%22The%20Best%20Use%20of%20Economic%20Resources%22%20Leonid%20Vitaliyevich%20Kantorovich",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      },
+      "authors": [
+        "L. V. Kantorovich"
+      ]
+    },
+    {
+      "laureateId": "687",
+      "awardYear": 1975,
+      "author": "Tjalling C. Koopmans",
+      "title": "Activity Analysis of Production and Allocation",
+      "publicationYear": 1951,
+      "venue": "John Wiley & Sons",
+      "type": "edited book",
+      "doi": null,
+      "url": "https://cowles.yale.edu/research/cfm-13-activity-analysis-production-and-allocation",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://cowles.yale.edu/research/cfm-13-activity-analysis-production-and-allocation",
+        "note": "Koopmans는 편집자. Cowles Monograph 13. DOI 미확인."
+      },
+      "authors": [
+        "Tjalling C. Koopmans"
+      ],
+      "linkCheck": {
+        "status": 200,
+        "finalUrl": "https://cowles.yale.edu/research/cfm-13-activity-analysis-production-and-allocation",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      }
+    },
+    {
+      "laureateId": "688",
+      "awardYear": 1976,
+      "author": "Milton Friedman",
+      "title": "A Theory of the Consumption Function",
+      "publicationYear": 1957,
+      "venue": "Princeton University Press",
+      "type": "book",
+      "doi": null,
+      "url": "https://www.nber.org/books-and-chapters/theory-consumption-function/implications-pure-theory-consumer-behavior",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://www.nber.org/books-and-chapters/theory-consumption-function/implications-pure-theory-consumer-behavior",
+        "note": "NBER 원전 서지로 저자·연도·출판사 확인. DOI 미확인."
+      },
+      "authors": [
+        "Milton Friedman"
+      ],
+      "linkCheck": {
+        "status": 200,
+        "finalUrl": "https://www.nber.org/books-and-chapters/theory-consumption-function/implications-pure-theory-consumer-behavior",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      }
+    },
+    {
+      "laureateId": "689",
+      "awardYear": 1977,
+      "author": "Bertil Ohlin",
+      "title": "Interregional and International Trade",
+      "publicationYear": 1933,
+      "venue": "Harvard University Press",
+      "type": "book",
+      "doi": null,
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000006289989",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I000006289989",
+        "note": "일본 국립국회도서관 직접 소장서지에서 저자·제목·출판사·1933년 확인. Nobel 공식 사실 페이지도 제목·1933년 확인. DOI 미확인."
+      },
+      "linkCheck": {
+        "status": 200,
+        "finalUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I000006289989",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      },
+      "authors": [
+        "Bertil Ohlin"
+      ]
+    },
+    {
+      "laureateId": "690",
+      "awardYear": 1977,
+      "author": "James E. Meade",
+      "title": "Efficiency, Equality and the Ownership of Property (Routledge Revivals)",
+      "publicationYear": 2012,
+      "venue": "Routledge",
+      "type": "book",
+      "doi": null,
+      "url": "https://www.routledge.com/Efficiency-Equality-and-the-Ownership-of-Property-Routledge-Revivals/Meadeah2/p/book/9780415621731",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://www.routledge.com/Efficiency-Equality-and-the-Ownership-of-Property-Routledge-Revivals/Meadeah2/p/book/9780415621731",
+        "note": "검증된 연결 판본은 Routledge 2012년 재판. 출판사 소개는 초판 1964년을 명시. 초판 George Allen & Unwin 서지는 별도 검토 대상. DOI 미확인."
+      },
+      "linkCheck": {
+        "status": 200,
+        "finalUrl": "https://www.routledge.com/Efficiency-Equality-and-the-Ownership-of-Property-Routledge-Revivals/Meadeah2/p/book/9780415621731",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      },
+      "authors": [
+        "James E. Meade"
+      ]
+    },
+    {
+      "laureateId": "691",
+      "awardYear": 1978,
+      "author": "Herbert A. Simon",
+      "title": "A Behavioral Model of Rational Choice",
+      "publicationYear": 1955,
+      "venue": "The Quarterly Journal of Economics",
+      "type": "article",
+      "doi": "10.2307/1884852",
+      "url": "https://doi.org/10.2307/1884852",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.2307%2F1884852",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "Herbert A. Simon"
+      ],
+      "volume": "69",
+      "issue": "1",
+      "pages": "99",
+      "publisherUrl": "https://academic.oup.com/qje/article-lookup/doi/10.2307/1884852",
+      "doiCheck": {
+        "status": 403,
+        "finalUrl": "https://academic.oup.com/qje/article-lookup/doi/10.2307/1884852",
+        "checkedAt": "2026-10-17",
+        "note": "출판사/서버 접근 제한 (HTTP 403). 원문 접근·구독 여부는 별도 확인."
+      }
+    },
+    {
+      "laureateId": "693",
+      "awardYear": 1979,
+      "author": "W. ARTHUR LEWIS",
+      "title": "Economic Development with Unlimited Supplies of Labour",
+      "publicationYear": 1954,
+      "venue": "The Manchester School",
+      "type": "article",
+      "doi": "10.1111/j.1467-9957.1954.tb00021.x",
+      "url": "https://doi.org/10.1111/j.1467-9957.1954.tb00021.x",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.1111%2Fj.1467-9957.1954.tb00021.x",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "W. ARTHUR LEWIS"
+      ],
+      "volume": "22",
+      "issue": "2",
+      "pages": "139-191",
+      "publisherUrl": "https://onlinelibrary.wiley.com/doi/10.1111/j.1467-9957.1954.tb00021.x",
+      "doiCheck": {
+        "status": 403,
+        "finalUrl": "https://onlinelibrary.wiley.com/doi/10.1111/j.1467-9957.1954.tb00021.x",
+        "checkedAt": "2026-10-17",
+        "note": "출판사/서버 접근 제한 (HTTP 403). 원문 접근·구독 여부는 별도 확인."
+      }
+    },
+    {
+      "laureateId": "692",
+      "awardYear": 1979,
+      "author": "Theodore W. Schultz",
+      "title": "Transforming Traditional Agriculture",
+      "publicationYear": 1964,
+      "venue": "Yale University Press",
+      "type": "book",
+      "doi": null,
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1979/schultz/lecture/",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1979/schultz/lecture/",
+        "note": "저자의 노벨강연 본문·참고문헌에서 1964년 저서 확인. IFAD 직접 소장서지 https://ifad.tind.io/record/13839 가 Yale University Press·1964·212쪽 확인. DOI 미확인."
+      },
+      "linkCheck": {
+        "status": 200,
+        "finalUrl": "https://www.nobelprize.org/prizes/economic-sciences/1979/schultz/lecture/",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      },
+      "authors": [
+        "Theodore W. Schultz"
+      ]
+    },
+    {
+      "laureateId": "694",
+      "awardYear": 1980,
+      "author": "Lawrence R. Klein; Arthur S. Goldberger",
+      "title": "An Econometric Model of the United States, 1929–1952",
+      "publicationYear": 1955,
+      "venue": "North-Holland",
+      "type": "book",
+      "doi": null,
+      "url": "https://scholar.google.com/scholar?q=%22An%20Econometric%20Model%20of%20the%20United%20States%2C%201929%E2%80%931952%22%20Lawrence%20R.%20Klein",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "review",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://agris.fao.org/search/en/providers/122535/records/65dde0b00f3e94b9e5c68293",
+        "note": "검토 필요: 공저자 Goldberger 누락 보완. FAO AGRIS 및 대학 소장서지 검색결과로 저자 확인. 출판사 원판 상세와 DOI는 추가 검토 필요."
+      },
+      "linkCheck": {
+        "status": 200,
+        "finalUrl": "https://scholar.google.com/scholar?q=%22An%20Econometric%20Model%20of%20the%20United%20States%2C%201929%E2%80%931952%22%20Lawrence%20R.%20Klein",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      },
+      "authors": [
+        "Lawrence R. Klein",
+        "Arthur S. Goldberger"
+      ]
+    },
+    {
+      "laureateId": "695",
+      "awardYear": 1981,
+      "author": "James Tobin",
+      "title": "A General Equilibrium Approach To Monetary Theory",
+      "publicationYear": 1969,
+      "venue": "Journal of Money, Credit and Banking",
+      "type": "article",
+      "doi": "10.2307/1991374",
+      "url": "https://doi.org/10.2307/1991374",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.2307%2F1991374",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "James Tobin"
+      ],
+      "volume": "1",
+      "issue": "1",
+      "pages": "15",
+      "publisherUrl": "https://www.jstor.org/stable/1991374?origin=crossref",
+      "doiCheck": {
+        "status": 200,
+        "finalUrl": "https://www.jstor.org/stable/1991374?origin=crossref",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      }
+    },
+    {
+      "laureateId": "696",
+      "awardYear": 1982,
+      "author": "George J. Stigler",
+      "title": "The Economics of Information",
+      "publicationYear": 1961,
+      "venue": "Journal of Political Economy",
+      "type": "article",
+      "doi": "10.1086/258464",
+      "url": "https://doi.org/10.1086/258464",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.1086%2F258464",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "George J. Stigler"
+      ],
+      "volume": "69",
+      "issue": "3",
+      "pages": "213-225",
+      "publisherUrl": "https://www.journals.uchicago.edu/doi/10.1086/258464",
+      "doiCheck": {
+        "status": 403,
+        "finalUrl": "https://www.journals.uchicago.edu/doi/10.1086/258464",
+        "checkedAt": "2026-10-17",
+        "note": "출판사/서버 접근 제한 (HTTP 403). 원문 접근·구독 여부는 별도 확인."
+      }
+    },
+    {
+      "laureateId": "697",
+      "awardYear": 1983,
+      "author": "Gérard Debreu",
+      "title": "Theory of Value: An Axiomatic Analysis of Economic Equilibrium",
+      "publicationYear": 1959,
+      "venue": "Yale University Press",
+      "type": "book",
+      "doi": null,
+      "url": "https://cowles.yale.edu/sites/default/files/2022-09/m17-all.pdf",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://cowles.yale.edu/sites/default/files/2022-09/m17-all.pdf",
+        "note": "Cowles 원문과 공식 아카이브 1959년 확인. DOI 미확인."
+      },
+      "authors": [
+        "Gérard Debreu"
+      ],
+      "linkCheck": {
+        "status": 200,
+        "finalUrl": "https://cowles.yale.edu/sites/default/files/2022-09/m17-all.pdf",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      }
+    },
+    {
+      "laureateId": "698",
+      "awardYear": 1984,
+      "author": "Richard Stone",
+      "title": "Nobel memorial lecture 1984. The accounts of society",
+      "publicationYear": 1986,
+      "venue": "Journal of Applied Econometrics 1(1), 5–28",
+      "type": "article",
+      "doi": "10.1002/jae.3950010103",
+      "url": "https://doi.org/10.1002/jae.3950010103",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/jae.3950010103",
+        "note": "1984년 노벨강연의 1986년 학술지 게재본. 제목: Nobel memorial lecture 1984. The accounts of society."
+      },
+      "authors": [
+        "Richard Stone"
+      ],
+      "doiCheck": {
+        "status": 403,
+        "finalUrl": "https://onlinelibrary.wiley.com/doi/10.1002/jae.3950010103",
+        "checkedAt": "2026-10-17",
+        "note": "출판사/서버 접근 제한 (HTTP 403). 원문 접근·구독 여부는 별도 확인."
+      }
+    },
+    {
+      "laureateId": "699",
+      "awardYear": 1985,
+      "author": "Franco Modigliani; Richard Brumberg",
+      "title": "Utility Analysis and the Consumption Function: An Interpretation of Cross-Section Data",
+      "publicationYear": 2005,
+      "venue": "The Collected Papers of Franco Modigliani, Volume 6, MIT Press",
+      "type": "chapter",
+      "doi": "10.7551/mitpress/1923.003.0004",
+      "url": "https://doi.org/10.7551/mitpress/1923.003.0004",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://doi.org/10.7551/mitpress/1923.003.0004",
+        "note": "공저자 Brumberg 보완. 연결 DOI는 MIT Press 2005년 재수록 장. 원래 Post-Keynesian Economics의 1954년 장과 판본 구분. 원래 장 DOI를 뜻하지 않음."
+      },
+      "linkCheck": {
+        "status": 200,
+        "finalUrl": "https://scholar.google.com/scholar?q=%22Utility%20Analysis%20and%20the%20Consumption%20Function%3A%20An%20Interpretation%20of%20Cross-Section%20Data%22%20Franco%20Modigliani",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      },
+      "authors": [
+        "Franco Modigliani",
+        "Richard Brumberg"
+      ],
+      "doiCheck": {
+        "status": 403,
+        "finalUrl": "https://direct.mit.edu/books/book/2669/chapter/72277/utility-analysis-and-the-consumption-function",
+        "checkedAt": "2026-10-17",
+        "note": "출판사/서버 접근 제한 (HTTP 403). 원문 접근·구독 여부는 별도 확인."
+      }
+    },
+    {
+      "laureateId": "700",
+      "awardYear": 1986,
+      "author": "James M. Buchanan; Gordon Tullock",
+      "title": "The Calculus of Consent: Logical Foundations of Constitutional Democracy",
+      "publicationYear": 1962,
+      "venue": "University of Michigan Press",
+      "type": "book",
+      "doi": "10.3998/mpub.7687",
+      "url": "https://doi.org/10.3998/mpub.7687",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://press.umich.edu/Books/T/The-Calculus-of-Consent",
+        "note": "공저자 Tullock 보완. 초판 1962년; 연결된 출판사 페이지는 1969년 페이퍼백과 전자판 DOI. 초판 연도는 허가된 원문 https://www.econlib.org/library/Buchanan/buchCv3.html?to_print=true 에서 확인."
+      },
+      "authors": [
+        "James M. Buchanan",
+        "Gordon Tullock"
+      ],
+      "doiCheck": {
+        "status": 200,
+        "finalUrl": "https://press.umich.edu/Books/T/The-Calculus-of-Consent",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      }
+    },
+    {
+      "laureateId": "701",
+      "awardYear": 1987,
+      "author": "Robert M. Solow",
+      "title": "A Contribution to the Theory of Economic Growth",
+      "publicationYear": 1956,
+      "venue": "The Quarterly Journal of Economics",
+      "type": "article",
+      "doi": "10.2307/1884513",
+      "url": "https://doi.org/10.2307/1884513",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.2307%2F1884513",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "Robert M. Solow"
+      ],
+      "volume": "70",
+      "issue": "1",
+      "pages": "65",
+      "publisherUrl": "https://academic.oup.com/qje/article-lookup/doi/10.2307/1884513",
+      "doiCheck": {
+        "status": 403,
+        "finalUrl": "https://academic.oup.com/qje/article-lookup/doi/10.2307/1884513",
+        "checkedAt": "2026-10-17",
+        "note": "출판사/서버 접근 제한 (HTTP 403). 원문 접근·구독 여부는 별도 확인."
+      }
+    },
+    {
+      "laureateId": "702",
+      "awardYear": 1988,
+      "author": "M. Allais",
+      "title": "Le Comportement de l'Homme Rationnel devant le Risque: Critique des Postulats et Axiomes de l'Ecole Americaine",
+      "publicationYear": 1953,
+      "venue": "Econometrica",
+      "type": "article",
+      "doi": "10.2307/1907921",
+      "url": "https://doi.org/10.2307/1907921",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.2307%2F1907921",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "M. Allais"
+      ],
+      "volume": "21",
+      "issue": "4",
+      "pages": "503",
+      "publisherUrl": "https://www.jstor.org/stable/1907921?origin=crossref",
+      "doiCheck": {
+        "status": 200,
+        "finalUrl": "https://www.jstor.org/stable/1907921?origin=crossref",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      }
+    },
+    {
+      "laureateId": "703",
+      "awardYear": 1989,
+      "author": "Trygve Haavelmo",
+      "title": "The Probability Approach in Econometrics",
+      "publicationYear": 1944,
+      "venue": "Econometrica",
+      "type": "article",
+      "doi": "10.2307/1906935",
+      "url": "https://doi.org/10.2307/1906935",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.2307%2F1906935",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "Trygve Haavelmo"
+      ],
+      "volume": "12",
+      "issue": null,
+      "pages": "iii",
+      "publisherUrl": "https://www.jstor.org/stable/1906935?origin=crossref",
+      "doiCheck": {
+        "status": 200,
+        "finalUrl": "https://www.jstor.org/stable/1906935?origin=crossref",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      }
+    },
+    {
+      "laureateId": "704",
+      "awardYear": 1990,
+      "author": "Harry Markowitz",
+      "title": "Portfolio Selection",
+      "publicationYear": 1952,
+      "venue": "The Journal of Finance",
+      "type": "article",
+      "doi": "10.2307/2975974",
+      "url": "https://doi.org/10.2307/2975974",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.2307%2F2975974",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "Harry Markowitz"
+      ],
+      "volume": "7",
+      "issue": "1",
+      "pages": "77",
+      "publisherUrl": "https://www.jstor.org/stable/2975974?origin=crossref",
+      "doiCheck": {
+        "status": 200,
+        "finalUrl": "https://www.jstor.org/stable/2975974?origin=crossref",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      }
+    },
+    {
+      "laureateId": "705",
+      "awardYear": 1990,
+      "author": "Franco Modigliani; Merton H. Miller",
+      "title": "The Cost of Capital, Corporation Finance and the Theory of Investment",
+      "publicationYear": 1958,
+      "venue": "The American Economic Review 48(3), 261–297",
+      "type": "article",
+      "doi": null,
+      "url": "https://www.jstor.org/stable/1809766",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://www.jstor.org/stable/1809766",
+        "note": "AEA 제공 JSTOR 원문 서지에서 저자 2명·1958년6월·권호·쪽 확인. DOI 미확인. JSTOR stable ID를 DOI로 추측하지 않음."
+      },
+      "linkCheck": {
+        "status": 200,
+        "finalUrl": "https://www.jstor.org/stable/1809766",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      },
+      "authors": [
+        "Franco Modigliani",
+        "Merton H. Miller"
+      ]
+    },
+    {
+      "laureateId": "706",
+      "awardYear": 1990,
+      "author": "William F. Sharpe",
+      "title": "CAPITAL ASSET PRICES: A THEORY OF MARKET EQUILIBRIUM UNDER CONDITIONS OF RISK*",
+      "publicationYear": 1964,
+      "venue": "The Journal of Finance",
+      "type": "article",
+      "doi": "10.1111/j.1540-6261.1964.tb02865.x",
+      "url": "https://doi.org/10.1111/j.1540-6261.1964.tb02865.x",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.1111%2Fj.1540-6261.1964.tb02865.x",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "William F. Sharpe"
+      ],
+      "volume": "19",
+      "issue": "3",
+      "pages": "425-442",
+      "publisherUrl": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.1964.tb02865.x",
+      "doiCheck": {
+        "status": 403,
+        "finalUrl": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.1964.tb02865.x",
+        "checkedAt": "2026-10-17",
+        "note": "출판사/서버 접근 제한 (HTTP 403). 원문 접근·구독 여부는 별도 확인."
+      }
+    },
+    {
+      "laureateId": "707",
+      "awardYear": 1991,
+      "author": "R. H. Coase",
+      "title": "The Problem of Social Cost",
+      "publicationYear": 1960,
+      "venue": "The Journal of Law and Economics",
+      "type": "article",
+      "doi": "10.1086/466560",
+      "url": "https://doi.org/10.1086/466560",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.1086%2F466560",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "R. H. Coase"
+      ],
+      "volume": "3",
+      "issue": null,
+      "pages": "1-44",
+      "publisherUrl": "https://www.journals.uchicago.edu/doi/10.1086/466560",
+      "doiCheck": {
+        "status": 403,
+        "finalUrl": "https://www.journals.uchicago.edu/doi/10.1086/466560",
+        "checkedAt": "2026-10-17",
+        "note": "출판사/서버 접근 제한 (HTTP 403). 원문 접근·구독 여부는 별도 확인."
+      }
+    },
+    {
+      "laureateId": "708",
+      "awardYear": 1992,
+      "author": "Gary S. Becker",
+      "title": "Human Capital: A Theoretical and Empirical Analysis with Special Reference to Education, Third Edition",
+      "publicationYear": 1994,
+      "venue": "University of Chicago Press",
+      "type": "book",
+      "doi": null,
+      "url": "https://www.nber.org/books-and-chapters/human-capital-theoretical-and-empirical-analysis-special-reference-education-third-edition/human-capital-revisited",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://www.nber.org/books-and-chapters/human-capital-theoretical-and-empirical-analysis-special-reference-education-third-edition/human-capital-revisited",
+        "note": "잘못 연결된 Mincer 논문 DOI를 제거하고 Becker의 검증된 대표 저서로 교체. NBER 공식 서지는 제3판1994년; Chicago 출판사 페이지 저작권은1993년이므로 판본 연도와 구분. 초판1964년과도 구분. DOI 미확인."
+      },
+      "originalRecord": {
+        "title": "Human Capital: A Theoretical and Empirical Analysis with Special Reference to Education, Third Edition",
+        "author": "Gary S. Becker",
+        "publicationYear": 1994,
+        "doi": null,
+        "url": "https://www.nber.org/books-and-chapters/human-capital-theoretical-and-empirical-analysis-special-reference-education-third-edition/human-capital-revisited"
+      },
+      "linkCheck": {
+        "status": 200,
+        "finalUrl": "https://www.nber.org/books-and-chapters/human-capital-theoretical-and-empirical-analysis-special-reference-education-third-edition/human-capital-revisited",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      },
+      "authors": [
+        "Gary S. Becker"
+      ]
+    },
+    {
+      "laureateId": "710",
+      "awardYear": 1993,
+      "author": "Douglass C. North",
+      "title": "Institutions, Institutional Change and Economic Performance",
+      "publicationYear": 1990,
+      "venue": "Cambridge University Press",
+      "type": "book",
+      "doi": "10.1017/CBO9780511808678",
+      "url": "https://doi.org/10.1017/CBO9780511808678",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://www.cambridge.org/core/books/institutions-institutional-change-and-economic-performance/AAE1E27DF8996E24C5DD07EB79BBA7EE",
+        "note": "인쇄본 1990년, 온라인 2012년 구분."
+      },
+      "authors": [
+        "Douglass C. North"
+      ],
+      "doiCheck": {
+        "status": 200,
+        "finalUrl": "https://www.cambridge.org/core/books/institutions-institutional-change-and-economic-performance/AAE1E27DF8996E24C5DD07EB79BBA7EE",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      }
+    },
+    {
+      "laureateId": "709",
+      "awardYear": 1993,
+      "author": "Robert W. Fogel",
+      "title": "Railroads and American Economic Growth: Essays in Econometric History",
+      "publicationYear": 1964,
+      "venue": "Johns Hopkins Press",
+      "type": "book",
+      "doi": null,
+      "url": "https://www.chicagobooth.edu/faculty/nobel-laureates/robert-fogel",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://www.chicagobooth.edu/faculty/nobel-laureates/robert-fogel",
+        "note": "저자 소속기관에서1964년 출간·제목 확인. 출판사는 연방도로청 서지 https://www.fhwa.dot.gov/policy/otps/060320a/appb.cfm 확인. 서평 DOI를 저서 DOI로 쓰지 않음. DOI 미확인."
+      },
+      "linkCheck": {
+        "status": 200,
+        "finalUrl": "https://www.chicagobooth.edu/faculty/nobel-laureates/robert-fogel",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      },
+      "authors": [
+        "Robert W. Fogel"
+      ]
+    },
+    {
+      "laureateId": "711",
+      "awardYear": 1994,
+      "author": "John C. Harsanyi",
+      "title": "Games with Incomplete Information Played by “Bayesian” Players, I–III Part I. The Basic Model",
+      "publicationYear": 1967,
+      "venue": "Management Science",
+      "type": "article",
+      "doi": "10.1287/mnsc.14.3.159",
+      "url": "https://doi.org/10.1287/mnsc.14.3.159",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.1287%2Fmnsc.14.3.159",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "John C. Harsanyi"
+      ],
+      "volume": "14",
+      "issue": "3",
+      "pages": "159-182",
+      "publisherUrl": "https://pubsonline.informs.org/doi/10.1287/mnsc.14.3.159",
+      "doiCheck": {
+        "status": 403,
+        "finalUrl": "https://pubsonline.informs.org/doi/10.1287/mnsc.14.3.159",
+        "checkedAt": "2026-10-17",
+        "note": "출판사/서버 접근 제한 (HTTP 403). 원문 접근·구독 여부는 별도 확인."
+      }
+    },
+    {
+      "laureateId": "712",
+      "awardYear": 1994,
+      "author": "John F. Nash",
+      "title": "Equilibrium points in\n                    n\n                    -person games",
+      "publicationYear": 1950,
+      "venue": "Proceedings of the National Academy of Sciences",
+      "type": "article",
+      "doi": "10.1073/pnas.36.1.48",
+      "url": "https://doi.org/10.1073/pnas.36.1.48",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.1073%2Fpnas.36.1.48",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "John F. Nash"
+      ],
+      "volume": "36",
+      "issue": "1",
+      "pages": "48-49",
+      "publisherUrl": "https://pnas.org/doi/full/10.1073/pnas.36.1.48",
+      "doiCheck": {
+        "status": 403,
+        "finalUrl": "https://pnas.org/doi/full/10.1073/pnas.36.1.48",
+        "checkedAt": "2026-10-17",
+        "note": "출판사/서버 접근 제한 (HTTP 403). 원문 접근·구독 여부는 별도 확인."
+      }
+    },
+    {
+      "laureateId": "713",
+      "awardYear": 1994,
+      "author": "R. Selten",
+      "title": "Reexamination of the perfectness concept for equilibrium points in extensive games",
+      "publicationYear": 1975,
+      "venue": "International Journal of Game Theory",
+      "type": "article",
+      "doi": "10.1007/bf01766400",
+      "url": "https://doi.org/10.1007/bf01766400",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.1007%2Fbf01766400",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "R. Selten"
+      ],
+      "volume": "4",
+      "issue": "1",
+      "pages": "25-55",
+      "publisherUrl": "http://link.springer.com/10.1007/BF01766400",
+      "doiCheck": {
+        "status": 200,
+        "finalUrl": "https://link.springer.com/article/10.1007/BF01766400",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      }
+    },
+    {
+      "laureateId": "714",
+      "awardYear": 1995,
+      "author": "Robert E Lucas",
+      "title": "Expectations and the neutrality of money",
+      "publicationYear": 1972,
+      "venue": "Journal of Economic Theory",
+      "type": "article",
+      "doi": "10.1016/0022-0531(72)90142-1",
+      "url": "https://doi.org/10.1016/0022-0531(72)90142-1",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.1016%2F0022-0531(72)90142-1",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "Robert E Lucas"
+      ],
+      "volume": "4",
+      "issue": "2",
+      "pages": "103-124",
+      "publisherUrl": "https://linkinghub.elsevier.com/retrieve/pii/0022053172901421",
+      "doiCheck": {
+        "status": 200,
+        "finalUrl": "https://linkinghub.elsevier.com/retrieve/pii/0022053172901421",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      }
+    },
+    {
+      "laureateId": "715",
+      "awardYear": 1996,
+      "author": "J. A. Mirrlees",
+      "title": "An Exploration in the Theory of Optimum Income Taxation",
+      "publicationYear": 1971,
+      "venue": "The Review of Economic Studies",
+      "type": "article",
+      "doi": "10.2307/2296779",
+      "url": "https://doi.org/10.2307/2296779",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.2307%2F2296779",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "J. A. Mirrlees"
+      ],
+      "volume": "38",
+      "issue": "2",
+      "pages": "175",
+      "publisherUrl": "https://academic.oup.com/restud/article-lookup/doi/10.2307/2296779",
+      "doiCheck": {
+        "status": 403,
+        "finalUrl": "https://academic.oup.com/restud/article-lookup/doi/10.2307/2296779",
+        "checkedAt": "2026-10-17",
+        "note": "출판사/서버 접근 제한 (HTTP 403). 원문 접근·구독 여부는 별도 확인."
+      }
+    },
+    {
+      "laureateId": "716",
+      "awardYear": 1996,
+      "author": "William Vickrey",
+      "title": "COUNTERSPECULATION, AUCTIONS, AND COMPETITIVE SEALED TENDERS",
+      "publicationYear": 1961,
+      "venue": "The Journal of Finance",
+      "type": "article",
+      "doi": "10.1111/j.1540-6261.1961.tb02789.x",
+      "url": "https://doi.org/10.1111/j.1540-6261.1961.tb02789.x",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.1111%2Fj.1540-6261.1961.tb02789.x",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "William Vickrey"
+      ],
+      "volume": "16",
+      "issue": "1",
+      "pages": "8-37",
+      "publisherUrl": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.1961.tb02789.x",
+      "doiCheck": {
+        "status": 403,
+        "finalUrl": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.1961.tb02789.x",
+        "checkedAt": "2026-10-17",
+        "note": "출판사/서버 접근 제한 (HTTP 403). 원문 접근·구독 여부는 별도 확인."
+      }
+    },
+    {
+      "laureateId": "718",
+      "awardYear": 1997,
+      "author": "Fischer Black; Myron Scholes",
+      "title": "The Pricing of Options and Corporate Liabilities",
+      "publicationYear": 1973,
+      "venue": "Journal of Political Economy",
+      "type": "article",
+      "doi": "10.1086/260062",
+      "url": "https://doi.org/10.1086/260062",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.1086%2F260062",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "Fischer Black",
+        "Myron Scholes"
+      ],
+      "volume": "81",
+      "issue": "3",
+      "pages": "637-654",
+      "publisherUrl": "https://www.journals.uchicago.edu/doi/10.1086/260062",
+      "doiCheck": {
+        "status": 403,
+        "finalUrl": "https://www.journals.uchicago.edu/doi/10.1086/260062",
+        "checkedAt": "2026-10-17",
+        "note": "출판사/서버 접근 제한 (HTTP 403). 원문 접근·구독 여부는 별도 확인."
+      }
+    },
+    {
+      "laureateId": "717",
+      "awardYear": 1997,
+      "author": "Robert C. Merton",
+      "title": "Theory of Rational Option Pricing",
+      "publicationYear": 1973,
+      "venue": "The Bell Journal of Economics and Management Science",
+      "type": "article",
+      "doi": "10.2307/3003143",
+      "url": "https://doi.org/10.2307/3003143",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.2307%2F3003143",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "Robert C. Merton"
+      ],
+      "volume": "4",
+      "issue": "1",
+      "pages": "141",
+      "publisherUrl": "https://www.jstor.org/stable/3003143?origin=crossref",
+      "doiCheck": {
+        "status": 200,
+        "finalUrl": "https://www.jstor.org/stable/3003143?origin=crossref",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      }
+    },
+    {
+      "laureateId": "719",
+      "awardYear": 1998,
+      "author": "Amartya Sen",
+      "title": "Poverty and Famines: An Essay on Entitlement and Deprivation",
+      "publicationYear": 1983,
+      "venue": "Oxford University Press",
+      "type": "book",
+      "doi": "10.1093/0198284632.001.0001",
+      "url": "https://doi.org/10.1093/0198284632.001.0001",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://academic.oup.com/book/32827",
+        "note": "검증된 링크는 1983년 판본. 기존 1981년 초판과 구분하여 표시. 초판 연도 별도 검토 필요."
+      },
+      "authors": [
+        "Amartya Sen"
+      ],
+      "doiCheck": {
+        "status": 403,
+        "finalUrl": "https://academic.oup.com/book/32827",
+        "checkedAt": "2026-10-17",
+        "note": "출판사/서버 접근 제한 (HTTP 403). 원문 접근·구독 여부는 별도 확인."
+      }
+    },
+    {
+      "laureateId": "720",
+      "awardYear": 1999,
+      "author": "Robert A. Mundell",
+      "title": "A Theory of Optimum Currency Areas",
+      "publicationYear": 1961,
+      "venue": "The American Economic Review 51(4), 657–665",
+      "type": "article",
+      "doi": null,
+      "url": "https://www.aeaweb.org/aer/top20/51.4.657-665.pdf",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://www.aeaweb.org/aer/top20/51.4.657-665.pdf",
+        "note": "AEA 공식 원문으로 저자·제목·1961년9월·권호·쪽 확인. DOI 미확인."
+      },
+      "linkCheck": {
+        "status": 200,
+        "finalUrl": "https://www.aeaweb.org/aer/top20/51.4.657-665.pdf",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      },
+      "authors": [
+        "Robert A. Mundell"
+      ]
+    },
+    {
+      "laureateId": "733",
+      "awardYear": 2000,
+      "author": "Daniel McFadden",
+      "title": "Conditional Logit Analysis of Qualitative Choice Behavior",
+      "publicationYear": 1974,
+      "venue": "Frontiers in Econometrics",
+      "type": "article",
+      "doi": null,
+      "url": "https://scholar.google.com/scholar?q=%22Conditional%20Logit%20Analysis%20of%20Qualitative%20Choice%20Behavior%22%20Daniel%20L.%20McFadden",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "review",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://eml.berkeley.edu/reprints/mcfadden/zarembka.pdf",
+        "note": "검토 필요: 저자 기관의 원문 및 저자 CV에서 장·쪽·Academic Press 확인. 저자 CV와 UC 저장소는1973년, 널리 인용된 단행본 서지는1974년으로 연도 상충. 원판 연도 추가 검토 필요. DOI 미확인."
+      },
+      "linkCheck": {
+        "status": 200,
+        "finalUrl": "https://scholar.google.com/scholar?q=%22Conditional%20Logit%20Analysis%20of%20Qualitative%20Choice%20Behavior%22%20Daniel%20L.%20McFadden",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      },
+      "authors": [
+        "Daniel McFadden"
+      ]
+    },
+    {
+      "laureateId": "732",
+      "awardYear": 2000,
+      "author": "James J. Heckman",
+      "title": "Sample Selection Bias as a Specification Error",
+      "publicationYear": 1979,
+      "venue": "Econometrica",
+      "type": "article",
+      "doi": "10.2307/1912352",
+      "url": "https://doi.org/10.2307/1912352",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.2307%2F1912352",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "James J. Heckman"
+      ],
+      "volume": "47",
+      "issue": "1",
+      "pages": "153",
+      "publisherUrl": "https://www.jstor.org/stable/1912352?origin=crossref",
+      "doiCheck": {
+        "status": 200,
+        "finalUrl": "https://www.jstor.org/stable/1912352?origin=crossref",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      }
+    },
+    {
+      "laureateId": "745",
+      "awardYear": 2001,
+      "author": "Michael Spence",
+      "title": "Job Market Signaling",
+      "publicationYear": 1973,
+      "venue": "The Quarterly Journal of Economics",
+      "type": "article",
+      "doi": "10.2307/1882010",
+      "url": "https://doi.org/10.2307/1882010",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.2307%2F1882010",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "Michael Spence"
+      ],
+      "volume": "87",
+      "issue": "3",
+      "pages": "355",
+      "publisherUrl": "https://academic.oup.com/qje/article-lookup/doi/10.2307/1882010",
+      "doiCheck": {
+        "status": 403,
+        "finalUrl": "https://academic.oup.com/qje/article-lookup/doi/10.2307/1882010",
+        "checkedAt": "2026-10-17",
+        "note": "출판사/서버 접근 제한 (HTTP 403). 원문 접근·구독 여부는 별도 확인."
+      }
+    },
+    {
+      "laureateId": "744",
+      "awardYear": 2001,
+      "author": "George A. Akerlof",
+      "title": "The Market for \"Lemons\": Quality Uncertainty and the Market Mechanism",
+      "publicationYear": 1970,
+      "venue": "The Quarterly Journal of Economics 84(3), 488–500",
+      "type": "article",
+      "doi": "10.2307/1879431",
+      "url": "https://doi.org/10.2307/1879431",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://www.jstor.org/stable/2b080e07-2197-39e6-8e29-cfa83db9de24",
+        "note": "JSTOR 원문 서지에서 저자·제목·1970년8월·권호·쪽·DOI 직접 확인. Crossref API 요청 제한과 별개로 원출판 서지 검증 완료."
+      },
+      "doiCheck": {
+        "status": 403,
+        "finalUrl": "https://academic.oup.com/qje/article-lookup/doi/10.2307/1879431",
+        "checkedAt": "2026-10-17",
+        "note": "출판사/서버 접근 제한 (HTTP 403). 원문 접근·구독 여부는 별도 확인."
+      },
+      "authors": [
+        "George A. Akerlof"
+      ]
+    },
+    {
+      "laureateId": "746",
+      "awardYear": 2001,
+      "author": "Joseph E. Stiglitz",
+      "title": "The Theory of ‘Screening’, Education, and the Distribution of Income",
+      "publicationYear": 1973,
+      "venue": "Cowles Foundation Discussion Paper 354",
+      "type": "working paper",
+      "doi": null,
+      "url": "https://elischolar.library.yale.edu/cowles-discussion-paper-series/587/",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://elischolar.library.yale.edu/cowles-discussion-paper-series/587/",
+        "note": "직접 검증한 판본은 Yale 공식저장소의1973년3월 Discussion Paper354. 기존1975년 AER65(3):283–300 게재본과 구분. 게재본 DOI 미확인."
+      },
+      "linkCheck": {
+        "status": 200,
+        "finalUrl": "https://elischolar.library.yale.edu/cowles-discussion-paper-series/587/",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      },
+      "authors": [
+        "Joseph E. Stiglitz"
+      ]
+    },
+    {
+      "laureateId": "759",
+      "awardYear": 2002,
+      "author": "Daniel Kahneman; Amos Tversky",
+      "title": "Prospect Theory: An Analysis of Decision under Risk",
+      "publicationYear": 1979,
+      "venue": "Econometrica",
+      "type": "article",
+      "doi": "10.2307/1914185",
+      "url": "https://doi.org/10.2307/1914185",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.2307%2F1914185",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "Daniel Kahneman",
+        "Amos Tversky"
+      ],
+      "volume": "47",
+      "issue": "2",
+      "pages": "263",
+      "publisherUrl": "https://www.jstor.org/stable/1914185?origin=crossref",
+      "doiCheck": {
+        "status": 200,
+        "finalUrl": "https://www.jstor.org/stable/1914185?origin=crossref",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      }
+    },
+    {
+      "laureateId": "760",
+      "awardYear": 2002,
+      "author": "Vernon L. Smith",
+      "title": "An Experimental Study of Competitive Market Behavior",
+      "publicationYear": 1962,
+      "venue": "Journal of Political Economy",
+      "type": "article",
+      "doi": "10.1086/258609",
+      "url": "https://doi.org/10.1086/258609",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.1086%2F258609",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "Vernon L. Smith"
+      ],
+      "volume": "70",
+      "issue": "2",
+      "pages": "111-137",
+      "publisherUrl": "https://www.journals.uchicago.edu/doi/10.1086/258609",
+      "doiCheck": {
+        "status": 403,
+        "finalUrl": "https://www.journals.uchicago.edu/doi/10.1086/258609",
+        "checkedAt": "2026-10-17",
+        "note": "출판사/서버 접근 제한 (HTTP 403). 원문 접근·구독 여부는 별도 확인."
+      }
+    },
+    {
+      "laureateId": "772",
+      "awardYear": 2003,
+      "author": "C. W. J. Granger",
+      "title": "Investigating Causal Relations by Econometric Models and Cross-spectral Methods",
+      "publicationYear": 1969,
+      "venue": "Econometrica 37(3), 424–438",
+      "type": "article",
+      "doi": "10.2307/1912791",
+      "url": "https://doi.org/10.2307/1912791",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://www.jstor.org/stable/i332739",
+        "note": "JSTOR 출판사 제공1969년37권3호 목차에서 제목·저자·쪽·DOI 확인."
+      },
+      "linkCheck": {
+        "status": 200,
+        "finalUrl": "https://scholar.google.com/scholar?q=%22Investigating%20Causal%20Relations%20by%20Econometric%20Models%20and%20Cross-spectral%20Methods%22%20Clive%20W.J.%20Granger",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      },
+      "authors": [
+        "C. W. J. Granger"
+      ],
+      "doiCheck": {
+        "status": 200,
+        "finalUrl": "https://www.jstor.org/stable/1912791?origin=crossref",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      }
+    },
+    {
+      "laureateId": "771",
+      "awardYear": 2003,
+      "author": "Robert F. Engle",
+      "title": "Autoregressive Conditional Heteroscedasticity with Estimates of the Variance of United Kingdom Inflation",
+      "publicationYear": 1982,
+      "venue": "Econometrica",
+      "type": "article",
+      "doi": "10.2307/1912773",
+      "url": "https://doi.org/10.2307/1912773",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.2307%2F1912773",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "Robert F. Engle"
+      ],
+      "volume": "50",
+      "issue": "4",
+      "pages": "987",
+      "publisherUrl": "https://www.jstor.org/stable/1912773?origin=crossref",
+      "doiCheck": {
+        "status": 200,
+        "finalUrl": "https://www.jstor.org/stable/1912773?origin=crossref",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      }
+    },
+    {
+      "laureateId": "787",
+      "awardYear": 2004,
+      "author": "Finn E. Kydland; Edward C. Prescott",
+      "title": "Time to Build and Aggregate Fluctuations",
+      "publicationYear": 1982,
+      "venue": "Econometrica",
+      "type": "article",
+      "doi": "10.2307/1913386",
+      "url": "https://doi.org/10.2307/1913386",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.2307%2F1913386",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "Finn E. Kydland",
+        "Edward C. Prescott"
+      ],
+      "volume": "50",
+      "issue": "6",
+      "pages": "1345",
+      "publisherUrl": "https://www.jstor.org/stable/1913386?origin=crossref",
+      "doiCheck": {
+        "status": 200,
+        "finalUrl": "https://www.jstor.org/stable/1913386?origin=crossref",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      }
+    },
+    {
+      "laureateId": "786",
+      "awardYear": 2004,
+      "author": "Finn E. Kydland; Edward C. Prescott",
+      "title": "Rules Rather than Discretion: The Inconsistency of Optimal Plans",
+      "publicationYear": 1977,
+      "venue": "Journal of Political Economy",
+      "type": "article",
+      "doi": "10.1086/260580",
+      "url": "https://doi.org/10.1086/260580",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.1086%2F260580",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "Finn E. Kydland",
+        "Edward C. Prescott"
+      ],
+      "volume": "85",
+      "issue": "3",
+      "pages": "473-491",
+      "publisherUrl": "https://www.journals.uchicago.edu/doi/10.1086/260580",
+      "doiCheck": {
+        "status": 403,
+        "finalUrl": "https://www.journals.uchicago.edu/doi/10.1086/260580",
+        "checkedAt": "2026-10-17",
+        "note": "출판사/서버 접근 제한 (HTTP 403). 원문 접근·구독 여부는 별도 확인."
+      }
+    },
+    {
+      "laureateId": "799",
+      "awardYear": 2005,
+      "author": "Robert J. Aumann",
+      "title": "Agreeing to Disagree",
+      "publicationYear": 1976,
+      "venue": "The Annals of Statistics",
+      "type": "article",
+      "doi": "10.1214/aos/1176343654",
+      "url": "https://doi.org/10.1214/aos/1176343654",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.1214%2Faos%2F1176343654",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "Robert J. Aumann"
+      ],
+      "volume": "4",
+      "issue": "6",
+      "pages": "1236-1239",
+      "publisherUrl": "https://projecteuclid.org/journals/annals-of-statistics/volume-4/issue-6/Agreeing-to-Disagree/10.1214/aos/1176343654.full",
+      "doiCheck": {
+        "status": 200,
+        "finalUrl": "https://projecteuclid.org/journals/annals-of-statistics/volume-4/issue-6/Agreeing-to-Disagree/10.1214/aos/1176343654.full",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      }
+    },
+    {
+      "laureateId": "800",
+      "awardYear": 2005,
+      "author": "Thomas C. Schelling",
+      "title": "The Strategy of Conflict",
+      "publicationYear": 1960,
+      "venue": "Harvard University Press",
+      "type": "book",
+      "doi": null,
+      "url": "https://garfield.library.upenn.edu/classics1993/A1993KH36300001.pdf",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://garfield.library.upenn.edu/classics1993/A1993KH36300001.pdf",
+        "note": "저자 본인이 작성한 Citation Classic의 자서지에서 Harvard University Press,1960 및 후속1963/1980판 구분 확인. DOI 미확인."
+      },
+      "linkCheck": {
+        "status": 200,
+        "finalUrl": "https://garfield.library.upenn.edu/classics1993/A1993KH36300001.pdf",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      },
+      "authors": [
+        "Thomas C. Schelling"
+      ]
+    },
+    {
+      "laureateId": "807",
+      "awardYear": 2006,
+      "author": "Edmund S. Phelps",
+      "title": "Phillips Curves, Expectations of Inflation and Optimal Unemployment over Time",
+      "publicationYear": 1967,
+      "venue": "Economica",
+      "type": "article",
+      "doi": "10.2307/2552025",
+      "url": "https://doi.org/10.2307/2552025",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.2307%2F2552025",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "Edmund S. Phelps"
+      ],
+      "volume": "34",
+      "issue": "135",
+      "pages": "254",
+      "publisherUrl": "https://www.jstor.org/stable/10.2307/2552025?origin=crossref",
+      "doiCheck": {
+        "status": 200,
+        "finalUrl": "https://www.jstor.org/stable/10.2307/2552025?origin=crossref",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      }
+    },
+    {
+      "laureateId": "821",
+      "awardYear": 2007,
+      "author": "Eric S. Maskin",
+      "title": "Nash Equilibrium and Welfare Optimality",
+      "publicationYear": 1999,
+      "venue": "The Review of Economic Studies 66, 23–38",
+      "type": "article",
+      "doi": null,
+      "url": "https://maskin.scholars.harvard.edu/publications/nash-equilibrium-and-welfare-optimality",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://maskin.scholars.harvard.edu/publications/nash-equilibrium-and-welfare-optimality",
+        "note": "저자 기관 서지 확인. DOI 추가 확인 필요."
+      },
+      "authors": [
+        "Eric S. Maskin"
+      ],
+      "linkCheck": {
+        "status": 403,
+        "finalUrl": "https://maskin.scholars.harvard.edu/publications/nash-equilibrium-and-welfare-optimality",
+        "checkedAt": "2026-10-17",
+        "note": "출판사/서버 접근 제한 (HTTP 403). 원문 접근·구독 여부는 별도 확인."
+      }
+    },
+    {
+      "laureateId": "820",
+      "awardYear": 2007,
+      "author": "Leonid Hurwicz",
+      "title": "On Informationally Decentralized Systems",
+      "publicationYear": 1972,
+      "venue": "Decision and Organization, C. B. McGuire and R. Radner (eds.), North-Holland, pp. 297–336",
+      "type": "chapter",
+      "doi": null,
+      "url": "https://www.nobelprize.org/uploads/2018/06/hurwicz_lecture.pdf",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://www.nobelprize.org/uploads/2018/06/hurwicz_lecture.pdf",
+        "note": "저자 노벨강연 참고문헌1972b에서 제목·편집자·출판사·쪽 확인. 논문이 아닌 편저 내 장으로 수정. DOI 미확인."
+      },
+      "linkCheck": {
+        "status": 200,
+        "finalUrl": "https://www.nobelprize.org/uploads/2018/06/hurwicz_lecture.pdf",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      },
+      "authors": [
+        "Leonid Hurwicz"
+      ]
+    },
+    {
+      "laureateId": "822",
+      "awardYear": 2007,
+      "author": "Roger B. Myerson",
+      "title": "Optimal Auction Design",
+      "publicationYear": 1981,
+      "venue": "Mathematics of Operations Research",
+      "type": "article",
+      "doi": "10.1287/moor.6.1.58",
+      "url": "https://doi.org/10.1287/moor.6.1.58",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.1287%2Fmoor.6.1.58",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "Roger B. Myerson"
+      ],
+      "volume": "6",
+      "issue": "1",
+      "pages": "58-73",
+      "publisherUrl": "https://pubsonline.informs.org/doi/10.1287/moor.6.1.58",
+      "doiCheck": {
+        "status": 403,
+        "finalUrl": "https://pubsonline.informs.org/doi/10.1287/moor.6.1.58",
+        "checkedAt": "2026-10-17",
+        "note": "출판사/서버 접근 제한 (HTTP 403). 원문 접근·구독 여부는 별도 확인."
+      }
+    },
+    {
+      "laureateId": "834",
+      "awardYear": 2008,
+      "author": "Paul R. Krugman",
+      "title": "Increasing returns, monopolistic competition, and international trade",
+      "publicationYear": 1979,
+      "venue": "Journal of International Economics",
+      "type": "article",
+      "doi": "10.1016/0022-1996(79)90017-5",
+      "url": "https://doi.org/10.1016/0022-1996(79)90017-5",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.1016%2F0022-1996(79)90017-5",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "Paul R. Krugman"
+      ],
+      "volume": "9",
+      "issue": "4",
+      "pages": "469-479",
+      "publisherUrl": "https://linkinghub.elsevier.com/retrieve/pii/0022199679900175",
+      "doiCheck": {
+        "status": 200,
+        "finalUrl": "https://linkinghub.elsevier.com/retrieve/pii/0022199679900175",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      }
+    },
+    {
+      "laureateId": "846",
+      "awardYear": 2009,
+      "author": "Elinor Ostrom",
+      "title": "Governing the Commons: The Evolution of Institutions for Collective Action",
+      "publicationYear": 1990,
+      "venue": "Cambridge University Press",
+      "type": "book",
+      "doi": "10.1017/CBO9780511807763",
+      "url": "https://doi.org/10.1017/CBO9780511807763",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://www.cambridge.org/core/books/governing-the-commons/7AB7AE11BADA84409C34815CC288CD79",
+        "note": "출판사 원판 페이지에서 인쇄1990년11월30일, 온라인2012년 및 DOI 확인. 2015년 재판 DOI10.1017/CBO9781316423936와 구분."
+      },
+      "linkCheck": {
+        "status": 200,
+        "finalUrl": "https://scholar.google.com/scholar?q=%22Governing%20the%20Commons%3A%20The%20Evolution%20of%20Institutions%20for%20Collective%20Action%22%20Elinor%20Ostrom",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      },
+      "authors": [
+        "Elinor Ostrom"
+      ],
+      "doiCheck": {
+        "status": 200,
+        "finalUrl": "https://www.cambridge.org/core/books/governing-the-commons/7AB7AE11BADA84409C34815CC288CD79",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      }
+    },
+    {
+      "laureateId": "847",
+      "awardYear": 2009,
+      "author": "Oliver E. Williamson",
+      "title": "Markets and Hierarchies: Analysis and Antitrust Implications: A Study in the Economics of Internal Organization",
+      "publicationYear": 1975,
+      "venue": "Free Press",
+      "type": "book",
+      "doi": null,
+      "url": "https://lawcat.berkeley.edu/record/41985?ln=en",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://lawcat.berkeley.edu/record/41985?ln=en",
+        "note": "저자 소속 Berkeley 대학도서관 Faculty authors 직접 소장서지에서1975년·전체 제목·출판사 확인. DOI 미확인."
+      },
+      "linkCheck": {
+        "status": 202,
+        "finalUrl": "https://lawcat.berkeley.edu/record/41985?ln=en",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 202)"
+      },
+      "authors": [
+        "Oliver E. Williamson"
+      ]
+    },
+    {
+      "laureateId": "858",
+      "awardYear": 2010,
+      "author": "D. T. Mortensen; C. A. Pissarides",
+      "title": "Job Creation and Job Destruction in the Theory of Unemployment",
+      "publicationYear": 1994,
+      "venue": "The Review of Economic Studies",
+      "type": "article",
+      "doi": "10.2307/2297896",
+      "url": "https://doi.org/10.2307/2297896",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.2307%2F2297896",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "D. T. Mortensen",
+        "C. A. Pissarides"
+      ],
+      "volume": "61",
+      "issue": "3",
+      "pages": "397-415",
+      "publisherUrl": "https://academic.oup.com/restud/article-lookup/doi/10.2307/2297896",
+      "doiCheck": {
+        "status": 403,
+        "finalUrl": "https://academic.oup.com/restud/article-lookup/doi/10.2307/2297896",
+        "checkedAt": "2026-10-17",
+        "note": "출판사/서버 접근 제한 (HTTP 403). 원문 접근·구독 여부는 별도 확인."
+      }
+    },
+    {
+      "laureateId": "857",
+      "awardYear": 2010,
+      "author": "D. T. Mortensen; C. A. Pissarides",
+      "title": "Job Creation and Job Destruction in the Theory of Unemployment",
+      "publicationYear": 1994,
+      "venue": "The Review of Economic Studies",
+      "type": "article",
+      "doi": "10.2307/2297896",
+      "url": "https://doi.org/10.2307/2297896",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.2307%2F2297896",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "D. T. Mortensen",
+        "C. A. Pissarides"
+      ],
+      "volume": "61",
+      "issue": "3",
+      "pages": "397-415",
+      "publisherUrl": "https://academic.oup.com/restud/article-lookup/doi/10.2307/2297896",
+      "doiCheck": {
+        "status": 403,
+        "finalUrl": "https://academic.oup.com/restud/article-lookup/doi/10.2307/2297896",
+        "checkedAt": "2026-10-17",
+        "note": "출판사/서버 접근 제한 (HTTP 403). 원문 접근·구독 여부는 별도 확인."
+      }
+    },
+    {
+      "laureateId": "856",
+      "awardYear": 2010,
+      "author": "Peter A Diamond",
+      "title": "A model of price adjustment",
+      "publicationYear": 1971,
+      "venue": "Journal of Economic Theory",
+      "type": "article",
+      "doi": "10.1016/0022-0531(71)90013-5",
+      "url": "https://doi.org/10.1016/0022-0531(71)90013-5",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.1016%2F0022-0531(71)90013-5",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "Peter A Diamond"
+      ],
+      "volume": "3",
+      "issue": "2",
+      "pages": "156-168",
+      "publisherUrl": "https://linkinghub.elsevier.com/retrieve/pii/0022053171900135",
+      "doiCheck": {
+        "status": 200,
+        "finalUrl": "https://linkinghub.elsevier.com/retrieve/pii/0022053171900135",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      }
+    },
+    {
+      "laureateId": "873",
+      "awardYear": 2011,
+      "author": "Christopher A. Sims",
+      "title": "Macroeconomics and Reality",
+      "publicationYear": 1980,
+      "venue": "Econometrica",
+      "type": "article",
+      "doi": "10.2307/1912017",
+      "url": "https://doi.org/10.2307/1912017",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.2307%2F1912017",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "Christopher A. Sims"
+      ],
+      "volume": "48",
+      "issue": "1",
+      "pages": "1",
+      "publisherUrl": "https://www.jstor.org/stable/1912017?origin=crossref",
+      "doiCheck": {
+        "status": 200,
+        "finalUrl": "https://www.jstor.org/stable/1912017?origin=crossref",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      }
+    },
+    {
+      "laureateId": "872",
+      "awardYear": 2011,
+      "author": "Thomas J. Sargent",
+      "title": "Rational Expectations, the Real Rate of Interest, and the Natural Rate of Unemployment",
+      "publicationYear": 1973,
+      "venue": "Brookings Papers on Economic Activity 1973(2)",
+      "type": "article",
+      "doi": null,
+      "url": "https://www.brookings.edu/articles/rational-expectations-the-real-rate-of-interest-and-the-natural-rate-of-unemployment/",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://www.brookings.edu/articles/rational-expectations-the-real-rate-of-interest-and-the-natural-rate-of-unemployment/",
+        "note": "출판사 원문 확인. 같은 해 정정문도 있음 https://www.brookings.edu/articles/rational-expectations-a-correction/ . DOI 미확인."
+      },
+      "authors": [
+        "Thomas J. Sargent"
+      ],
+      "volume": "1973",
+      "issue": "2",
+      "pages": "429",
+      "publisherUrl": "https://www.jstor.org/stable/2534097?origin=crossref",
+      "linkCheck": {
+        "status": 200,
+        "finalUrl": "https://www.brookings.edu/articles/rational-expectations-the-real-rate-of-interest-and-the-natural-rate-of-unemployment/",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      }
+    },
+    {
+      "laureateId": "882",
+      "awardYear": 2012,
+      "author": "Alvin E. Roth",
+      "title": "The Evolution of the Labor Market for Medical Interns and Residents: A Case Study in Game Theory",
+      "publicationYear": 1984,
+      "venue": "Journal of Political Economy 92(6), 991–1016",
+      "type": "article",
+      "doi": null,
+      "url": "https://dash.harvard.edu/entities/publication/73120378-fd37-6bd4-e053-0100007fdf3b",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://dash.harvard.edu/entities/publication/73120378-fd37-6bd4-e053-0100007fdf3b",
+        "note": "저자 기관 저장소 서지 및 원문 확인. DOI 추가 검토 필요."
+      },
+      "authors": [
+        "Alvin E. Roth"
+      ],
+      "volume": "92",
+      "issue": "6",
+      "pages": "991-1016",
+      "publisherUrl": "https://www.journals.uchicago.edu/doi/10.1086/261272",
+      "linkCheck": {
+        "status": 200,
+        "finalUrl": "https://dash.harvard.edu/entities/publication/73120378-fd37-6bd4-e053-0100007fdf3b",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      }
+    },
+    {
+      "laureateId": "883",
+      "awardYear": 2012,
+      "author": "D. Gale; L. S. Shapley",
+      "title": "College Admissions and the Stability of Marriage",
+      "publicationYear": 1962,
+      "venue": "The American Mathematical Monthly",
+      "type": "article",
+      "doi": "10.1080/00029890.1962.11989827",
+      "url": "https://doi.org/10.1080/00029890.1962.11989827",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.1080%2F00029890.1962.11989827",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "D. Gale",
+        "L. S. Shapley"
+      ],
+      "volume": "69",
+      "issue": "1",
+      "pages": "9-15",
+      "publisherUrl": "https://www.tandfonline.com/doi/full/10.1080/00029890.1962.11989827",
+      "doiCheck": {
+        "status": 403,
+        "finalUrl": "https://www.tandfonline.com/doi/full/10.1080/00029890.1962.11989827",
+        "checkedAt": "2026-10-17",
+        "note": "출판사/서버 접근 제한 (HTTP 403). 원문 접근·구독 여부는 별도 확인."
+      }
+    },
+    {
+      "laureateId": "894",
+      "awardYear": 2013,
+      "author": "Eugene F. Fama",
+      "title": "Efficient Capital Markets: A Review of Theory and Empirical Work",
+      "publicationYear": 1970,
+      "venue": "The Journal of Finance",
+      "type": "article",
+      "doi": "10.2307/2325486",
+      "url": "https://doi.org/10.2307/2325486",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.2307%2F2325486",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "Eugene F. Fama"
+      ],
+      "volume": "25",
+      "issue": "2",
+      "pages": "383",
+      "publisherUrl": "https://www.jstor.org/stable/2325486?origin=crossref",
+      "doiCheck": {
+        "status": 200,
+        "finalUrl": "https://www.jstor.org/stable/2325486?origin=crossref",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      }
+    },
+    {
+      "laureateId": "895",
+      "awardYear": 2013,
+      "author": "Lars Peter Hansen",
+      "title": "Large Sample Properties of Generalized Method of Moments Estimators",
+      "publicationYear": 1982,
+      "venue": "Econometrica",
+      "type": "article",
+      "doi": "10.2307/1912775",
+      "url": "https://doi.org/10.2307/1912775",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.2307%2F1912775",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "Lars Peter Hansen"
+      ],
+      "volume": "50",
+      "issue": "4",
+      "pages": "1029",
+      "publisherUrl": "https://www.jstor.org/stable/1912775?origin=crossref",
+      "doiCheck": {
+        "status": 200,
+        "finalUrl": "https://www.jstor.org/stable/1912775?origin=crossref",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      }
+    },
+    {
+      "laureateId": "896",
+      "awardYear": 2013,
+      "author": "Robert J. Shiller",
+      "title": "Do Stock Prices Move Too Much to Be Justified by Subsequent Changes in Dividends?",
+      "publicationYear": 1981,
+      "venue": "The American Economic Review 71(3), 421–436",
+      "type": "article",
+      "doi": null,
+      "url": "https://www.aeaweb.org/aer/top20/71.3.421-436.pdf",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://www.aeaweb.org/aer/top20/71.3.421-436.pdf",
+        "note": "AEA 공식원문 게재본 확인. NBER working paper0456은1980년 및 DOI10.3386/w0456로 별도 판본이며1981년 논문의 DOI로 혼합하지 않음."
+      },
+      "linkCheck": {
+        "status": 200,
+        "finalUrl": "https://www.aeaweb.org/aer/top20/71.3.421-436.pdf",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      },
+      "authors": [
+        "Robert J. Shiller"
+      ]
+    },
+    {
+      "laureateId": "915",
+      "awardYear": 2014,
+      "author": "Jean Tirole",
+      "title": "The Theory of Industrial Organization",
+      "publicationYear": 1988,
+      "venue": "MIT Press",
+      "type": "book",
+      "doi": null,
+      "url": "https://mitpress.mit.edu/9780262200714/the-theory-of-industrial-organization/",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://mitpress.mit.edu/9780262200714/the-theory-of-industrial-organization/",
+        "note": "출판사에서 1988년 8월 26일, ISBN 9780262200714 확인. DOI 미확인."
+      },
+      "authors": [
+        "Jean Tirole"
+      ],
+      "linkCheck": {
+        "status": 403,
+        "finalUrl": "https://mitpress.mit.edu/9780262200714/the-theory-of-industrial-organization/",
+        "checkedAt": "2026-10-17",
+        "note": "출판사/서버 접근 제한 (HTTP 403). 원문 접근·구독 여부는 별도 확인."
+      }
+    },
+    {
+      "laureateId": "926",
+      "awardYear": 2015,
+      "author": "Angus Deaton; John Muellbauer",
+      "title": "An Almost Ideal Demand System",
+      "publicationYear": 1980,
+      "venue": "American Economic Review 70(3), 312–326",
+      "type": "article",
+      "doi": null,
+      "url": "https://deaton.scholar.princeton.edu/publications/almost-ideal-demand-system",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://deaton.scholar.princeton.edu/publications/almost-ideal-demand-system",
+        "note": "저자 기관 서지 및 AEA 원문 확인. 공저자 Muellbauer 추가. DOI 미확인."
+      },
+      "authors": [
+        "Angus Deaton",
+        "John Muellbauer"
+      ],
+      "linkCheck": {
+        "status": 403,
+        "finalUrl": "https://deaton.scholar.princeton.edu/publications/almost-ideal-demand-system",
+        "checkedAt": "2026-10-17",
+        "note": "출판사/서버 접근 제한 (HTTP 403). 원문 접근·구독 여부는 별도 확인."
+      }
+    },
+    {
+      "laureateId": "936",
+      "awardYear": 2016,
+      "author": "Bengt Holmstrom",
+      "title": "Moral Hazard and Observability",
+      "publicationYear": 1979,
+      "venue": "The Bell Journal of Economics",
+      "type": "article",
+      "doi": "10.2307/3003320",
+      "url": "https://doi.org/10.2307/3003320",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.2307%2F3003320",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "Bengt Holmstrom"
+      ],
+      "volume": "10",
+      "issue": "1",
+      "pages": "74",
+      "publisherUrl": "https://www.jstor.org/stable/3003320?origin=crossref",
+      "doiCheck": {
+        "status": 200,
+        "finalUrl": "https://www.jstor.org/stable/3003320?origin=crossref",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      }
+    },
+    {
+      "laureateId": "935",
+      "awardYear": 2016,
+      "author": "Oliver Hart; John Moore",
+      "title": "Property Rights and the Nature of the Firm",
+      "publicationYear": 1990,
+      "venue": "Journal of Political Economy",
+      "type": "article",
+      "doi": "10.1086/261729",
+      "url": "https://doi.org/10.1086/261729",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.1086%2F261729",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "Oliver Hart",
+        "John Moore"
+      ],
+      "volume": "98",
+      "issue": "6",
+      "pages": "1119-1158",
+      "publisherUrl": "https://www.journals.uchicago.edu/doi/10.1086/261729",
+      "doiCheck": {
+        "status": 403,
+        "finalUrl": "https://www.journals.uchicago.edu/doi/10.1086/261729",
+        "checkedAt": "2026-10-17",
+        "note": "출판사/서버 접근 제한 (HTTP 403). 원문 접근·구독 여부는 별도 확인."
+      }
+    },
+    {
+      "laureateId": "949",
+      "awardYear": 2017,
+      "author": "Richard Thaler",
+      "title": "Toward a positive theory of consumer choice",
+      "publicationYear": 1980,
+      "venue": "Journal of Economic Behavior & Organization",
+      "type": "article",
+      "doi": "10.1016/0167-2681(80)90051-7",
+      "url": "https://doi.org/10.1016/0167-2681(80)90051-7",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.1016%2F0167-2681(80)90051-7",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "Richard Thaler"
+      ],
+      "volume": "1",
+      "issue": "1",
+      "pages": "39-60",
+      "publisherUrl": "https://linkinghub.elsevier.com/retrieve/pii/0167268180900517",
+      "doiCheck": {
+        "status": 200,
+        "finalUrl": "https://linkinghub.elsevier.com/retrieve/pii/0167268180900517",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      }
+    },
+    {
+      "laureateId": "969",
+      "awardYear": 2018,
+      "author": "Paul M. Romer",
+      "title": "Endogenous Technological Change",
+      "publicationYear": 1990,
+      "venue": "Journal of Political Economy",
+      "type": "article",
+      "doi": "10.1086/261725",
+      "url": "https://doi.org/10.1086/261725",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.1086%2F261725",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "Paul M. Romer"
+      ],
+      "volume": "98",
+      "issue": "5, Part 2",
+      "pages": "S71-S102",
+      "publisherUrl": "https://www.journals.uchicago.edu/doi/10.1086/261725",
+      "doiCheck": {
+        "status": 403,
+        "finalUrl": "https://www.journals.uchicago.edu/doi/10.1086/261725",
+        "checkedAt": "2026-10-17",
+        "note": "출판사/서버 접근 제한 (HTTP 403). 원문 접근·구독 여부는 별도 확인."
+      }
+    },
+    {
+      "laureateId": "968",
+      "awardYear": 2018,
+      "author": "William D. Nordhaus",
+      "title": "An Optimal Transition Path for Controlling Greenhouse Gases",
+      "publicationYear": 1992,
+      "venue": "Science",
+      "type": "article",
+      "doi": "10.1126/science.258.5086.1315",
+      "url": "https://doi.org/10.1126/science.258.5086.1315",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.1126%2Fscience.258.5086.1315",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "William D. Nordhaus"
+      ],
+      "volume": "258",
+      "issue": "5086",
+      "pages": "1315-1319",
+      "publisherUrl": "https://www.science.org/doi/10.1126/science.258.5086.1315",
+      "doiCheck": {
+        "status": 403,
+        "finalUrl": "https://www.science.org/doi/10.1126/science.258.5086.1315",
+        "checkedAt": "2026-10-17",
+        "note": "출판사/서버 접근 제한 (HTTP 403). 원문 접근·구독 여부는 별도 확인."
+      }
+    },
+    {
+      "laureateId": "982",
+      "awardYear": 2019,
+      "author": "Abhijit V. Banerjee; Esther Duflo",
+      "title": "The Experimental Approach to Development Economics",
+      "publicationYear": 2009,
+      "venue": "Annual Review of Economics",
+      "type": "article",
+      "doi": "10.1146/annurev.economics.050708.143235",
+      "url": "https://doi.org/10.1146/annurev.economics.050708.143235",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.1146%2Fannurev.economics.050708.143235",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "Abhijit V. Banerjee",
+        "Esther Duflo"
+      ],
+      "volume": "1",
+      "issue": "1",
+      "pages": "151-178",
+      "publisherUrl": "https://www.annualreviews.org/doi/10.1146/annurev.economics.050708.143235",
+      "doiCheck": {
+        "status": 403,
+        "finalUrl": "https://www.annualreviews.org/doi/10.1146/annurev.economics.050708.143235",
+        "checkedAt": "2026-10-17",
+        "note": "출판사/서버 접근 제한 (HTTP 403). 원문 접근·구독 여부는 별도 확인."
+      }
+    },
+    {
+      "laureateId": "983",
+      "awardYear": 2019,
+      "author": "Esther Duflo",
+      "title": "Schooling and Labor Market Consequences of School Construction in Indonesia: Evidence from an Unusual Policy Experiment",
+      "publicationYear": 2001,
+      "venue": "American Economic Review",
+      "type": "article",
+      "doi": "10.1257/aer.91.4.795",
+      "url": "https://doi.org/10.1257/aer.91.4.795",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.1257%2Faer.91.4.795",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "Esther Duflo"
+      ],
+      "volume": "91",
+      "issue": "4",
+      "pages": "795-813",
+      "publisherUrl": "https://pubs.aeaweb.org/doi/10.1257/aer.91.4.795",
+      "doiCheck": {
+        "status": 403,
+        "finalUrl": "https://pubs.aeaweb.org/doi/10.1257/aer.91.4.795",
+        "checkedAt": "2026-10-17",
+        "note": "출판사/서버 접근 제한 (HTTP 403). 원문 접근·구독 여부는 별도 확인."
+      }
+    },
+    {
+      "laureateId": "984",
+      "awardYear": 2019,
+      "author": "Michael Kremer",
+      "title": "Randomized Evaluations of Educational Programs in Developing Countries: Some Lessons",
+      "publicationYear": 2003,
+      "venue": "American Economic Review 93(2), 102–106",
+      "type": "article",
+      "doi": "10.1257/000282803321946886",
+      "url": "https://doi.org/10.1257/000282803321946886",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://benny.aeaweb.org/articles?id=10.1257%2F000282803321946886",
+        "note": "AEA 출판사 논문 정보 확인."
+      },
+      "authors": [
+        "Michael Kremer"
+      ],
+      "volume": "93",
+      "issue": "2",
+      "pages": "102-106",
+      "publisherUrl": "https://pubs.aeaweb.org/doi/10.1257/000282803321946886",
+      "doiCheck": {
+        "status": 403,
+        "finalUrl": "https://pubs.aeaweb.org/doi/10.1257/000282803321946886",
+        "checkedAt": "2026-10-17",
+        "note": "출판사/서버 접근 제한 (HTTP 403). 원문 접근·구독 여부는 별도 확인."
+      }
+    },
+    {
+      "laureateId": "995",
+      "awardYear": 2020,
+      "author": "Paul Milgrom",
+      "title": "Putting Auction Theory to Work",
+      "publicationYear": 2004,
+      "venue": "Cambridge University Press",
+      "type": "book",
+      "doi": "10.1017/CBO9780511813825",
+      "url": "https://doi.org/10.1017/CBO9780511813825",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://www.cambridge.org/core/books/putting-auction-theory-to-work/63FA2A2D332E9E3A3238B6D5B650F2A5",
+        "note": "인쇄본 2004년, 온라인 2012년 구분."
+      },
+      "authors": [
+        "Paul Milgrom"
+      ],
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisherUrl": "https://www.cambridge.org/core/product/identifier/9780511813825/type/book",
+      "doiCheck": {
+        "status": 200,
+        "finalUrl": "https://www.cambridge.org/core/books/putting-auction-theory-to-work/63FA2A2D332E9E3A3238B6D5B650F2A5",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      }
+    },
+    {
+      "laureateId": "996",
+      "awardYear": 2020,
+      "author": "Robert Wilson",
+      "title": "A Bidding Model of Perfect Competition",
+      "publicationYear": 1977,
+      "venue": "The Review of Economic Studies 44(3), 511–518",
+      "type": "article",
+      "doi": "10.2307/2296904",
+      "url": "https://doi.org/10.2307/2296904",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://academic.oup.com/restud/article-abstract/44/3/511/1546151",
+        "note": "출판사 제목·저자·연도·권호·쪽·DOI 확인."
+      },
+      "authors": [
+        "Robert Wilson"
+      ],
+      "volume": "44",
+      "issue": "3",
+      "pages": "511",
+      "publisherUrl": "https://academic.oup.com/restud/article-lookup/doi/10.2307/2296904",
+      "doiCheck": {
+        "status": 403,
+        "finalUrl": "https://academic.oup.com/restud/article-lookup/doi/10.2307/2296904",
+        "checkedAt": "2026-10-17",
+        "note": "출판사/서버 접근 제한 (HTTP 403). 원문 접근·구독 여부는 별도 확인."
+      }
+    },
+    {
+      "laureateId": "1007",
+      "awardYear": 2021,
+      "author": "David Card; Alan B. Krueger",
+      "title": "Minimum Wages and Employment: A Case Study of the Fast-Food Industry in New Jersey and Pennsylvania",
+      "publicationYear": 1994,
+      "venue": "The American Economic Review 84(4), 772–793",
+      "type": "article",
+      "doi": null,
+      "url": "https://eml.berkeley.edu/~card/data_sets.html",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://eml.berkeley.edu/~card/data_sets.html",
+        "note": "저자 기관 웹사이트에서 공동저자·제목·AER84·1994년9월 확인. 원문 JSTOR https://www.jstor.org/stable/2118030 . DOI 미확인.2000년 Reply와 구분."
+      },
+      "linkCheck": {
+        "status": 200,
+        "finalUrl": "https://eml.berkeley.edu/~card/data_sets.html",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      },
+      "authors": [
+        "David Card",
+        "Alan B. Krueger"
+      ]
+    },
+    {
+      "laureateId": "1009",
+      "awardYear": 2021,
+      "author": "Guido W. Imbens; Joshua D. Angrist",
+      "title": "Identification and Estimation of Local Average Treatment Effects",
+      "publicationYear": 1994,
+      "venue": "Econometrica",
+      "type": "article",
+      "doi": "10.2307/2951620",
+      "url": "https://doi.org/10.2307/2951620",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.2307%2F2951620",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "Guido W. Imbens",
+        "Joshua D. Angrist"
+      ],
+      "volume": "62",
+      "issue": "2",
+      "pages": "467",
+      "publisherUrl": "https://www.jstor.org/stable/2951620?origin=crossref",
+      "doiCheck": {
+        "status": 200,
+        "finalUrl": "https://www.jstor.org/stable/2951620?origin=crossref",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      }
+    },
+    {
+      "laureateId": "1008",
+      "awardYear": 2021,
+      "author": "Guido W. Imbens; Joshua D. Angrist",
+      "title": "Identification and Estimation of Local Average Treatment Effects",
+      "publicationYear": 1994,
+      "venue": "Econometrica",
+      "type": "article",
+      "doi": "10.2307/2951620",
+      "url": "https://doi.org/10.2307/2951620",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.2307%2F2951620",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "Guido W. Imbens",
+        "Joshua D. Angrist"
+      ],
+      "volume": "62",
+      "issue": "2",
+      "pages": "467",
+      "publisherUrl": "https://www.jstor.org/stable/2951620?origin=crossref",
+      "doiCheck": {
+        "status": 200,
+        "finalUrl": "https://www.jstor.org/stable/2951620?origin=crossref",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      }
+    },
+    {
+      "laureateId": "1021",
+      "awardYear": 2022,
+      "author": "Ben S. Bernanke; Mark Gertler; Simon Gilchrist",
+      "title": "The Financial Accelerator in a Quantitative Business Cycle Framework",
+      "publicationYear": 1999,
+      "venue": "Handbook of Macroeconomics, Volume 1, Part C, Chapter 21, pp. 1341–1393, Elsevier",
+      "type": "chapter",
+      "doi": "10.1016/S1574-0048(99)10034-X",
+      "url": "https://doi.org/10.1016/S1574-0048(99)10034-X",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://www.sciencedirect.com/science/article/abs/pii/S157400489910034X",
+        "note": "Elsevier ScienceDirect 원출판 페이지에서1999년·저자3명·장21·권1C·쪽·DOI 확인. 기존1999년 판본 유지. NBER Working Paper6455(1998), DOI10.3386/w6455는 선행판으로 구분."
+      },
+      "doiCheck": {
+        "status": 200,
+        "finalUrl": "https://linkinghub.elsevier.com/retrieve/pii/S157400489910034X",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      },
+      "authors": [
+        "Ben S. Bernanke",
+        "Mark Gertler",
+        "Simon Gilchrist"
+      ]
+    },
+    {
+      "laureateId": "1022",
+      "awardYear": 2022,
+      "author": "Douglas W. Diamond; Philip H. Dybvig",
+      "title": "Bank Runs, Deposit Insurance, and Liquidity",
+      "publicationYear": 1983,
+      "venue": "Journal of Political Economy",
+      "type": "article",
+      "doi": "10.1086/261155",
+      "url": "https://doi.org/10.1086/261155",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.1086%2F261155",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "Douglas W. Diamond",
+        "Philip H. Dybvig"
+      ],
+      "volume": "91",
+      "issue": "3",
+      "pages": "401-419",
+      "publisherUrl": "https://www.journals.uchicago.edu/doi/10.1086/261155",
+      "doiCheck": {
+        "status": 403,
+        "finalUrl": "https://www.journals.uchicago.edu/doi/10.1086/261155",
+        "checkedAt": "2026-10-17",
+        "note": "출판사/서버 접근 제한 (HTTP 403). 원문 접근·구독 여부는 별도 확인."
+      }
+    },
+    {
+      "laureateId": "1023",
+      "awardYear": 2022,
+      "author": "Douglas W. Diamond; Philip H. Dybvig",
+      "title": "Bank Runs, Deposit Insurance, and Liquidity",
+      "publicationYear": 1983,
+      "venue": "Journal of Political Economy",
+      "type": "article",
+      "doi": "10.1086/261155",
+      "url": "https://doi.org/10.1086/261155",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.1086%2F261155",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "Douglas W. Diamond",
+        "Philip H. Dybvig"
+      ],
+      "volume": "91",
+      "issue": "3",
+      "pages": "401-419",
+      "publisherUrl": "https://www.journals.uchicago.edu/doi/10.1086/261155",
+      "doiCheck": {
+        "status": 403,
+        "finalUrl": "https://www.journals.uchicago.edu/doi/10.1086/261155",
+        "checkedAt": "2026-10-17",
+        "note": "출판사/서버 접근 제한 (HTTP 403). 원문 접근·구독 여부는 별도 확인."
+      }
+    },
+    {
+      "laureateId": "1034",
+      "awardYear": 2023,
+      "author": "Claudia Goldin",
+      "title": "The U-Shaped Female Labor Force Function in Economic Development and Economic History",
+      "publicationYear": 1994,
+      "venue": "National Bureau of Economic Research",
+      "type": "working-paper",
+      "doi": "10.3386/w4707",
+      "url": "https://doi.org/10.3386/w4707",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.3386%2Fw4707",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "Claudia Goldin"
+      ],
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisherUrl": "http://www.nber.org/papers/w4707.pdf",
+      "doiCheck": {
+        "status": 200,
+        "finalUrl": "https://www.nber.org/system/files/working_papers/w4707/w4707.pdf",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      }
+    },
+    {
+      "laureateId": "1044",
+      "awardYear": 2024,
+      "author": "Daron Acemoglu; Simon Johnson; James A Robinson",
+      "title": "The Colonial Origins of Comparative Development: An Empirical Investigation",
+      "publicationYear": 2001,
+      "venue": "American Economic Review",
+      "type": "article",
+      "doi": "10.1257/aer.91.5.1369",
+      "url": "https://doi.org/10.1257/aer.91.5.1369",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.1257%2Faer.91.5.1369",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "Daron Acemoglu",
+        "Simon Johnson",
+        "James A Robinson"
+      ],
+      "volume": "91",
+      "issue": "5",
+      "pages": "1369-1401",
+      "publisherUrl": "https://pubs.aeaweb.org/doi/10.1257/aer.91.5.1369",
+      "doiCheck": {
+        "status": 403,
+        "finalUrl": "https://pubs.aeaweb.org/doi/10.1257/aer.91.5.1369",
+        "checkedAt": "2026-10-17",
+        "note": "출판사/서버 접근 제한 (HTTP 403). 원문 접근·구독 여부는 별도 확인."
+      }
+    },
+    {
+      "laureateId": "1046",
+      "awardYear": 2024,
+      "author": "Daron Acemoglu; Simon Johnson; James A Robinson",
+      "title": "The Colonial Origins of Comparative Development: An Empirical Investigation",
+      "publicationYear": 2001,
+      "venue": "American Economic Review",
+      "type": "article",
+      "doi": "10.1257/aer.91.5.1369",
+      "url": "https://doi.org/10.1257/aer.91.5.1369",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.1257%2Faer.91.5.1369",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "Daron Acemoglu",
+        "Simon Johnson",
+        "James A Robinson"
+      ],
+      "volume": "91",
+      "issue": "5",
+      "pages": "1369-1401",
+      "publisherUrl": "https://pubs.aeaweb.org/doi/10.1257/aer.91.5.1369",
+      "doiCheck": {
+        "status": 403,
+        "finalUrl": "https://pubs.aeaweb.org/doi/10.1257/aer.91.5.1369",
+        "checkedAt": "2026-10-17",
+        "note": "출판사/서버 접근 제한 (HTTP 403). 원문 접근·구독 여부는 별도 확인."
+      }
+    },
+    {
+      "laureateId": "1045",
+      "awardYear": 2024,
+      "author": "Daron Acemoglu; Simon Johnson; James A Robinson",
+      "title": "The Colonial Origins of Comparative Development: An Empirical Investigation",
+      "publicationYear": 2001,
+      "venue": "American Economic Review",
+      "type": "article",
+      "doi": "10.1257/aer.91.5.1369",
+      "url": "https://doi.org/10.1257/aer.91.5.1369",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.1257%2Faer.91.5.1369",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "Daron Acemoglu",
+        "Simon Johnson",
+        "James A Robinson"
+      ],
+      "volume": "91",
+      "issue": "5",
+      "pages": "1369-1401",
+      "publisherUrl": "https://pubs.aeaweb.org/doi/10.1257/aer.91.5.1369",
+      "doiCheck": {
+        "status": 403,
+        "finalUrl": "https://pubs.aeaweb.org/doi/10.1257/aer.91.5.1369",
+        "checkedAt": "2026-10-17",
+        "note": "출판사/서버 접근 제한 (HTTP 403). 원문 접근·구독 여부는 별도 확인."
+      }
+    },
+    {
+      "laureateId": "1058",
+      "awardYear": 2025,
+      "author": "Joel Mokyr",
+      "title": "The Lever of Riches: Technological Creativity and Economic Progress",
+      "publicationYear": 1990,
+      "venue": "Oxford University Press",
+      "type": "book",
+      "doi": "10.1093/acprof:oso/9780195074772.001.0001",
+      "url": "https://doi.org/10.1093/acprof:oso/9780195074772.001.0001",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://academic.oup.com/book/10218",
+        "note": "저작권 페이지에서 초판 1990년, 페이퍼백 1992년 확인 https://academic.oup.com/book/10218/chapter-abstract/157893715 . DOI는 1992년 판본."
+      },
+      "authors": [
+        "Joel Mokyr"
+      ],
+      "doiCheck": {
+        "status": 403,
+        "finalUrl": "https://academic.oup.com/book/10218",
+        "checkedAt": "2026-10-17",
+        "note": "출판사/서버 접근 제한 (HTTP 403). 원문 접근·구독 여부는 별도 확인."
+      }
+    },
+    {
+      "laureateId": "1060",
+      "awardYear": 2025,
+      "author": "Philippe Aghion; Peter Howitt",
+      "title": "A Model of Growth Through Creative Destruction",
+      "publicationYear": 1992,
+      "venue": "Econometrica",
+      "type": "article",
+      "doi": "10.2307/2951599",
+      "url": "https://doi.org/10.2307/2951599",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.2307%2F2951599",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "Philippe Aghion",
+        "Peter Howitt"
+      ],
+      "volume": "60",
+      "issue": "2",
+      "pages": "323",
+      "publisherUrl": "https://www.jstor.org/stable/2951599?origin=crossref",
+      "doiCheck": {
+        "status": 200,
+        "finalUrl": "https://www.jstor.org/stable/2951599?origin=crossref",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      }
+    },
+    {
+      "laureateId": "1059",
+      "awardYear": 2025,
+      "author": "Philippe Aghion; Peter Howitt",
+      "title": "A Model of Growth Through Creative Destruction",
+      "publicationYear": 1992,
+      "venue": "Econometrica",
+      "type": "article",
+      "doi": "10.2307/2951599",
+      "url": "https://doi.org/10.2307/2951599",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.2307%2F2951599",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "Philippe Aghion",
+        "Peter Howitt"
+      ],
+      "volume": "60",
+      "issue": "2",
+      "pages": "323",
+      "publisherUrl": "https://www.jstor.org/stable/2951599?origin=crossref",
+      "doiCheck": {
+        "status": 200,
+        "finalUrl": "https://www.jstor.org/stable/2951599?origin=crossref",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      }
+    },
+    {
+      "laureateId": "1070",
+      "awardYear": 2026,
+      "author": "Michael Woodford",
+      "title": "Interest and Prices: Foundations of a Theory of Monetary Policy",
+      "publicationYear": 2003,
+      "venue": "Princeton University Press",
+      "type": "book",
+      "doi": "10.2307/j.ctv30pnvmf",
+      "url": "https://doi.org/10.2307/j.ctv30pnvmf",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://www.jstor.org/stable/j.ctv30pnvmf",
+        "note": "Princeton University Press 제공 JSTOR 전자책에서 저작권 2003년 및 DOI 확인. 대체 전자판 DOI 10.1515/9781400830169는 판본 연도 불일치가 있어 사용하지 않음."
+      },
+      "authors": [
+        "Michael Woodford"
+      ],
+      "doiCheck": {
+        "status": 200,
+        "finalUrl": "https://chooser.crossref.org/?doi=10.2307%2Fj.ctv30pnvmf",
+        "checkedAt": "2026-10-17",
+        "note": "링크 응답 확인 (HTTP 200)"
+      }
+    },
+    {
+      "laureateId": "1069",
+      "awardYear": 2026,
+      "author": "Robert E. Hall",
+      "title": "Stochastic Implications of the Life Cycle-Permanent Income Hypothesis: Theory and Evidence",
+      "publicationYear": 1978,
+      "venue": "Journal of Political Economy",
+      "type": "article",
+      "doi": "10.1086/260724",
+      "url": "https://doi.org/10.1086/260724",
+      "selectionNote": "편집자가 선택한 읽을거리로, 노벨위원회의 공식 선정 목록이 아닙니다.",
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-10-17",
+        "sourceUrl": "https://api.crossref.org/works/10.1086%2F260724",
+        "note": "출판사가 Crossref에 등록한 제목·전체 저자·발행연도·간행물 대조. DOI 접속 결과는 별도 표시합니다."
+      },
+      "authors": [
+        "Robert E. Hall"
+      ],
+      "volume": "86",
+      "issue": "6",
+      "pages": "971-987",
+      "publisherUrl": "https://www.journals.uchicago.edu/doi/10.1086/260724",
+      "doiCheck": {
+        "status": 403,
+        "finalUrl": "https://www.journals.uchicago.edu/doi/10.1086/260724",
+        "checkedAt": "2026-10-17",
+        "note": "출판사/서버 접근 제한 (HTTP 403). 원문 접근·구독 여부는 별도 확인."
+      }
+    }
+  ]
+}

@@ -1,0 +1,5494 @@
+{
+  "checkedAt": "2026-10-17",
+  "records": [
+    {
+      "id": "678",
+      "name": "Jan Tinbergen",
+      "awardYear": 1969,
+      "birthDate": "1903-04-12",
+      "birthYear": 1903,
+      "birthPlaceCountry": "the Netherlands",
+      "birthCountryNow": "the Netherlands",
+      "awardDate": "1969-10-27",
+      "ageAtAward": 66,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "The Netherlands School of Economics",
+          "city": "Rotterdam",
+          "country": "the Netherlands"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "Leiden University",
+          "degree": "Doctor of Physics",
+          "year": 1929,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1969/tinbergen/biographical/",
+          "evidence": "1929년 Leyden University 물리학 박사",
+          "institutionOriginal": "Leiden University"
+        }
+      ],
+      "pastInstitutions": [
+        {
+          "institution": "Statistics Netherlands",
+          "role": "Statistician",
+          "from": 1929,
+          "to": 1945,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1969/tinbergen/biographical/",
+          "evidence": "Central Bureau of Statistics, 1929–1945",
+          "institutionOriginal": "Statistics Netherlands"
+        }
+      ],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/678",
+        "https://www.nobelprize.org/prizes/economic-sciences/1969/tinbergen/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 자서전 확인. 명시되지 않은 학위연도·경력기간은 null이며, 경력은 확인된 일부만 수록."
+      ]
+    },
+    {
+      "id": "677",
+      "name": "Ragnar Frisch",
+      "awardYear": 1969,
+      "birthDate": "1895-03-03",
+      "birthYear": 1895,
+      "birthPlaceCountry": "Norway",
+      "birthCountryNow": "Norway",
+      "awardDate": "1969-10-27",
+      "ageAtAward": 74,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "University of Oslo",
+          "city": "Oslo",
+          "country": "Norway"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "University of Oslo",
+          "degree": "PhD (Mathematical Statistics)",
+          "year": 1926,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1969/frisch/biographical/",
+          "evidence": "1926년 Oslo University 수리통계 박사",
+          "institutionOriginal": "University of Oslo"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/677",
+        "https://www.nobelprize.org/prizes/economic-sciences/1969/frisch/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 자서전 확인. 명시되지 않은 학위연도·경력기간은 null이며, 경력은 확인된 일부만 수록."
+      ]
+    },
+    {
+      "id": "679",
+      "name": "Paul A. Samuelson",
+      "awardYear": 1970,
+      "birthDate": "1915-05-15",
+      "birthYear": 1915,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "1970-10-26",
+      "ageAtAward": 55,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Massachusetts Institute of Technology (MIT)",
+          "city": "Cambridge, MA",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "University of Chicago",
+          "degree": "BA",
+          "year": 1935,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1970/samuelson/biographical/",
+          "evidence": "1935년 Chicago 학사",
+          "institutionOriginal": "University of Chicago"
+        },
+        {
+          "institution": "Harvard University",
+          "degree": "MA",
+          "year": 1936,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1970/samuelson/biographical/",
+          "evidence": "1936년 Harvard 석사",
+          "institutionOriginal": "Harvard University"
+        },
+        {
+          "institution": "Harvard University",
+          "degree": "PhD",
+          "year": 1941,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1970/samuelson/biographical/",
+          "evidence": "1941년 Harvard 박사",
+          "institutionOriginal": "Harvard University"
+        }
+      ],
+      "pastInstitutions": [
+        {
+          "institution": "Harvard University",
+          "role": "Society of Fellows member",
+          "from": 1937,
+          "to": 1940,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1970/samuelson/biographical/",
+          "evidence": "Society of Fellows, 1937–1940",
+          "institutionOriginal": "Harvard University"
+        }
+      ],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/679",
+        "https://www.nobelprize.org/prizes/economic-sciences/1970/samuelson/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 자서전 확인. 명시되지 않은 학위연도·경력기간은 null이며, 경력은 확인된 일부만 수록."
+      ]
+    },
+    {
+      "id": "680",
+      "name": "Simon Kuznets",
+      "awardYear": 1971,
+      "birthDate": "1901-04-30",
+      "birthYear": 1901,
+      "birthPlaceCountry": "Russian Empire",
+      "birthCountryNow": "Belarus",
+      "awardDate": "1971-10-15",
+      "ageAtAward": 70,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Harvard University",
+          "city": "Cambridge, MA",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "Columbia University",
+          "degree": "BSc",
+          "year": 1923,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1971/kuznets/biographical/",
+          "evidence": "1923년 BSc",
+          "institutionOriginal": "Columbia University"
+        },
+        {
+          "institution": "Columbia University",
+          "degree": "MA",
+          "year": 1924,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1971/kuznets/biographical/",
+          "evidence": "1924년 MA",
+          "institutionOriginal": "Columbia University"
+        },
+        {
+          "institution": "Columbia University",
+          "degree": "PhD",
+          "year": 1926,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1971/kuznets/biographical/",
+          "evidence": "1926년 PhD",
+          "institutionOriginal": "Columbia University"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/680",
+        "https://www.nobelprize.org/prizes/economic-sciences/1971/kuznets/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 자서전 확인. 명시되지 않은 학위연도·경력기간은 null이며, 경력은 확인된 일부만 수록."
+      ]
+    },
+    {
+      "id": "681",
+      "name": "John R. Hicks",
+      "awardYear": 1972,
+      "birthDate": "1904-04-08",
+      "birthYear": 1904,
+      "birthPlaceCountry": "United Kingdom",
+      "birthCountryNow": "United Kingdom",
+      "awardDate": "1972-10-25",
+      "ageAtAward": 68,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "All Souls College",
+          "city": "Oxford",
+          "country": "United Kingdom"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "University of Oxford",
+          "degree": "Bachelor degree in Philosophy, Politics and Economics",
+          "year": 1926,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1972/hicks/biographical/",
+          "evidence": "1922–1926년 Balliol College; PPE 2등급 학위",
+          "institutionOriginal": "University of Oxford"
+        }
+      ],
+      "pastInstitutions": [
+        {
+          "institution": "University of Cambridge",
+          "role": "University Lecturer",
+          "from": 1935,
+          "to": 1938,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1972/hicks/biographical/",
+          "evidence": "1935–1938년 Cambridge 강사",
+          "institutionOriginal": "University of Cambridge"
+        }
+      ],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/681",
+        "https://www.nobelprize.org/prizes/economic-sciences/1972/hicks/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 자서전 확인. 명시되지 않은 학위연도·경력기간은 null이며, 경력은 확인된 일부만 수록."
+      ]
+    },
+    {
+      "id": "682",
+      "name": "Kenneth J. Arrow",
+      "awardYear": 1972,
+      "birthDate": "1921-08-23",
+      "birthYear": 1921,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "1972-10-25",
+      "ageAtAward": 51,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Harvard University",
+          "city": "Cambridge, MA",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "City College of New York",
+          "degree": "BSc",
+          "year": 1940,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1972/arrow/biographical/",
+          "evidence": "1940년 수학 전공 사회과학 BSc",
+          "institutionOriginal": "City College of New York"
+        },
+        {
+          "institution": "Columbia University",
+          "degree": "MA in Mathematics",
+          "year": 1941,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1972/arrow/biographical/",
+          "evidence": "1941년 6월 수학 MA",
+          "institutionOriginal": "Columbia University"
+        }
+      ],
+      "pastInstitutions": [
+        {
+          "institution": "University of Chicago",
+          "role": "Assistant Professor of Economics",
+          "from": 1948,
+          "to": 1949,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1972/arrow/biographical/",
+          "evidence": "1948–1949년 조교수",
+          "institutionOriginal": "University of Chicago"
+        },
+        {
+          "institution": "Harvard University",
+          "role": "Professor of Economics",
+          "from": 1968,
+          "to": 1979,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1972/arrow/biographical/",
+          "evidence": "1968년 부임, 1979년 Stanford 복귀",
+          "institutionOriginal": "Harvard University"
+        }
+      ],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/682",
+        "https://www.nobelprize.org/prizes/economic-sciences/1972/arrow/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 자서전 확인. 명시되지 않은 학위연도·경력기간은 null이며, 경력은 확인된 일부만 수록."
+      ]
+    },
+    {
+      "id": "683",
+      "name": "Wassily Leontief",
+      "awardYear": 1973,
+      "birthDate": "1906-08-05",
+      "birthYear": 1906,
+      "birthPlaceCountry": "Russia",
+      "birthCountryNow": "Russia",
+      "awardDate": "1973-10-18",
+      "ageAtAward": 67,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Harvard University",
+          "city": "Cambridge, MA",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "University of Berlin",
+          "degree": "PhD",
+          "year": null,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1973/leontief/biographical/",
+          "evidence": "Berlin에서 Sombart·Bortiewicz 지도 아래 박사 학위 취득",
+          "institutionOriginal": "University of Berlin"
+        }
+      ],
+      "pastInstitutions": [
+        {
+          "institution": "Kiel Institute for the World Economy",
+          "role": "Research staff",
+          "from": 1927,
+          "to": 1930,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1973/leontief/biographical/",
+          "evidence": "Institute for World Economics at Kiel, 1927–1930",
+          "institutionOriginal": "Kiel Institute for the World Economy"
+        }
+      ],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/683",
+        "https://www.nobelprize.org/prizes/economic-sciences/1973/leontief/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 자서전 확인. 명시되지 않은 학위연도·경력기간은 null이며, 경력은 확인된 일부만 수록."
+      ]
+    },
+    {
+      "id": "685",
+      "name": "Friedrich von Hayek",
+      "awardYear": 1974,
+      "birthDate": "1899-05-08",
+      "birthYear": 1899,
+      "birthPlaceCountry": "Austria",
+      "birthCountryNow": "Austria",
+      "awardDate": "1974-10-09",
+      "ageAtAward": 75,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": null,
+          "city": null,
+          "country": null
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "University of Vienna",
+          "degree": "Dr. jur.",
+          "year": 1921,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1974/hayek/biographical/",
+          "evidence": "1921년 법학 박사",
+          "institutionOriginal": "University of Vienna"
+        },
+        {
+          "institution": "University of Vienna",
+          "degree": "Dr. rer. pol.",
+          "year": 1923,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1974/hayek/biographical/",
+          "evidence": "1923년 정치학 박사",
+          "institutionOriginal": "University of Vienna"
+        }
+      ],
+      "pastInstitutions": [
+        {
+          "institution": "Austrian Institute for Business Cycle Research",
+          "role": "Director",
+          "from": 1927,
+          "to": 1931,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1974/hayek/biographical/",
+          "evidence": "1927–1931년 소장",
+          "institutionOriginal": "Austrian Institute for Business Cycle Research"
+        },
+        {
+          "institution": "London School of Economics and Political Science",
+          "role": "Professor",
+          "from": 1931,
+          "to": 1950,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1974/hayek/biographical/",
+          "evidence": "1931–1950년 Tooke Professor",
+          "institutionOriginal": "London School of Economics and Political Science"
+        },
+        {
+          "institution": "University of Chicago",
+          "role": "Professor of Social and Moral Science",
+          "from": 1950,
+          "to": 1962,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1974/hayek/biographical/",
+          "evidence": "1950–1962년 교수",
+          "institutionOriginal": "University of Chicago"
+        }
+      ],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/685",
+        "https://www.nobelprize.org/prizes/economic-sciences/1974/hayek/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 자서전 확인. 명시되지 않은 학위연도·경력기간은 null이며, 경력은 확인된 일부만 수록."
+      ]
+    },
+    {
+      "id": "684",
+      "name": "Gunnar Myrdal",
+      "awardYear": 1974,
+      "birthDate": "1898-12-06",
+      "birthYear": 1898,
+      "birthPlaceCountry": "Sweden",
+      "birthCountryNow": "Sweden",
+      "awardDate": "1974-10-09",
+      "ageAtAward": 75,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": null,
+          "city": null,
+          "country": null
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "Stockholm University",
+          "degree": "Law degree",
+          "year": 1923,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1974/myrdal/biographical/",
+          "evidence": "1923년 Stockholm 법대 졸업",
+          "institutionOriginal": "Stockholm University"
+        },
+        {
+          "institution": "Stockholm University",
+          "degree": "Juris Doctor in Economics",
+          "year": 1927,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1974/myrdal/biographical/",
+          "evidence": "1927년 경제학 juris doctor",
+          "institutionOriginal": "Stockholm University"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/684",
+        "https://www.nobelprize.org/prizes/economic-sciences/1974/myrdal/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 자서전 확인. 명시되지 않은 학위연도·경력기간은 null이며, 경력은 확인된 일부만 수록."
+      ]
+    },
+    {
+      "id": "686",
+      "name": "Leonid Vitaliyevich Kantorovich",
+      "awardYear": 1975,
+      "birthDate": "1912-01-19",
+      "birthYear": 1912,
+      "birthPlaceCountry": "Russian Empire",
+      "birthCountryNow": "Russia",
+      "awardDate": "1975-10-14",
+      "ageAtAward": 63,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Academy of Sciences",
+          "city": "Moscow",
+          "country": "USSR"
+        }
+      ],
+      "citizenships": [],
+      "education": [],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/686",
+        "https://www.nobelprize.org/prizes/economic-sciences/1975/kantorovich/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다."
+      ]
+    },
+    {
+      "id": "687",
+      "name": "Tjalling C. Koopmans",
+      "awardYear": 1975,
+      "birthDate": "1910-08-28",
+      "birthYear": 1910,
+      "birthPlaceCountry": "the Netherlands",
+      "birthCountryNow": "the Netherlands",
+      "awardDate": "1975-10-14",
+      "ageAtAward": 65,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Yale University",
+          "city": "New Haven, CT",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "Leiden University",
+          "degree": "Doctorate in Mathematical Statistics",
+          "year": 1936,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1975/koopmans/biographical/",
+          "evidence": "1936년 11월 Leiden에서 박사 수여",
+          "institutionOriginal": "Leiden University"
+        }
+      ],
+      "pastInstitutions": [
+        {
+          "institution": "Cowles Commission for Research in Economics",
+          "role": "Research staff; later Research Director",
+          "from": 1944,
+          "to": 1955,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1975/koopmans/biographical/",
+          "evidence": "1944년 Chicago Cowles 합류; 1948년 연구소장",
+          "institutionOriginal": "Cowles Commission for Research in Economics"
+        }
+      ],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/687",
+        "https://www.nobelprize.org/prizes/economic-sciences/1975/koopmans/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 자서전 확인. 명시되지 않은 학위연도·경력기간은 null이며, 경력은 확인된 일부만 수록."
+      ]
+    },
+    {
+      "id": "688",
+      "name": "Milton Friedman",
+      "awardYear": 1976,
+      "birthDate": "1912-07-31",
+      "birthYear": 1912,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "1976-10-14",
+      "ageAtAward": 64,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "University of Chicago",
+          "city": "Chicago, IL",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "Rutgers University",
+          "degree": "BA",
+          "year": 1932,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1976/friedman/biographical/",
+          "evidence": "1932년 Rutgers 졸업",
+          "institutionOriginal": "Rutgers University"
+        },
+        {
+          "institution": "Columbia University",
+          "degree": "PhD",
+          "year": null,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1976/friedman/biographical/",
+          "evidence": "Columbia 박사논문은 Incomes from Independent Professional Practice",
+          "institutionOriginal": "Columbia University"
+        }
+      ],
+      "pastInstitutions": [
+        {
+          "institution": "University of Minnesota",
+          "role": "Faculty",
+          "from": 1945,
+          "to": 1946,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1976/friedman/biographical/",
+          "evidence": "1945년 Minnesota 부임 후 1년 뒤 Chicago 이직",
+          "institutionOriginal": "University of Minnesota"
+        },
+        {
+          "institution": "United States Department of the Treasury",
+          "role": "Economist",
+          "from": 1941,
+          "to": 1943,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1976/friedman/biographical/",
+          "evidence": "1941–1943년 전시 조세정책 업무",
+          "institutionOriginal": "United States Department of the Treasury"
+        }
+      ],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/688",
+        "https://www.nobelprize.org/prizes/economic-sciences/1976/friedman/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 자서전 확인. 명시되지 않은 학위연도·경력기간은 null이며, 경력은 확인된 일부만 수록."
+      ]
+    },
+    {
+      "id": "689",
+      "name": "Bertil Ohlin",
+      "awardYear": 1977,
+      "birthDate": "1899-04-23",
+      "birthYear": 1899,
+      "birthPlaceCountry": "Sweden",
+      "birthCountryNow": "Sweden",
+      "awardDate": "1977-10-14",
+      "ageAtAward": 78,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Stockholm School of Economics",
+          "city": "Stockholm",
+          "country": "Sweden"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "Lund University",
+          "degree": "Fil. kand.",
+          "year": null,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1977/ohlin/biographical/",
+          "evidence": "Lund 입학 2년 뒤 fil. kand. 취득",
+          "institutionOriginal": "Lund University"
+        },
+        {
+          "institution": "Stockholm University",
+          "degree": "Doctorate",
+          "year": 1924,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1977/ohlin/biographical/",
+          "evidence": "Stockholm 귀환 뒤 1924년 5월 박사학위 취득",
+          "institutionOriginal": "Stockholm University"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/689",
+        "https://www.nobelprize.org/prizes/economic-sciences/1977/ohlin/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 자서전 확인. 명시되지 않은 학위연도·경력기간은 null이며, 경력은 확인된 일부만 수록."
+      ]
+    },
+    {
+      "id": "690",
+      "name": "James E. Meade",
+      "awardYear": 1977,
+      "birthDate": "1907-06-23",
+      "birthYear": 1907,
+      "birthPlaceCountry": "United Kingdom",
+      "birthCountryNow": "United Kingdom",
+      "awardDate": "1977-10-14",
+      "ageAtAward": 70,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "University of Cambridge",
+          "city": "Cambridge",
+          "country": "United Kingdom"
+        }
+      ],
+      "citizenships": [],
+      "education": [],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/690",
+        "https://www.nobelprize.org/prizes/economic-sciences/1977/meade/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다."
+      ]
+    },
+    {
+      "id": "691",
+      "name": "Herbert Simon",
+      "awardYear": 1978,
+      "birthDate": "1916-06-15",
+      "birthYear": 1916,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "1978-10-16",
+      "ageAtAward": 62,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Carnegie Mellon University",
+          "city": "Pittsburgh, PA",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "University of Chicago",
+          "degree": "PhD",
+          "year": null,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1978/simon/biographical/",
+          "evidence": "Berkeley 재직 중 Chicago 박사시험과 행정 의사결정 논문 완료",
+          "institutionOriginal": "University of Chicago"
+        }
+      ],
+      "pastInstitutions": [
+        {
+          "institution": "University of California, Berkeley",
+          "role": "Research group director",
+          "from": null,
+          "to": 1942,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1978/simon/biographical/",
+          "evidence": "1939년 Berkeley 연구그룹 책임자 부임; 1942년 지원 종료",
+          "institutionOriginal": "University of California, Berkeley"
+        }
+      ],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/691",
+        "https://www.nobelprize.org/prizes/economic-sciences/1978/simon/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 자서전 확인. 명시되지 않은 학위연도·경력기간은 null이며, 경력은 확인된 일부만 수록."
+      ]
+    },
+    {
+      "id": "693",
+      "name": "Sir Arthur Lewis",
+      "awardYear": 1979,
+      "birthDate": "1915-01-23",
+      "birthYear": 1915,
+      "birthPlaceCountry": "British West Indies",
+      "birthCountryNow": "Saint Lucia",
+      "awardDate": "1979-10-16",
+      "ageAtAward": 64,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Princeton University",
+          "city": "Princeton, NJ",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "London School of Economics and Political Science",
+          "degree": "Bachelor degree",
+          "year": 1937,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1979/lewis/biographical/",
+          "evidence": "1937년 최우등 졸업",
+          "institutionOriginal": "London School of Economics and Political Science"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/693",
+        "https://www.nobelprize.org/prizes/economic-sciences/1979/lewis/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 자서전 확인. 명시되지 않은 학위연도·경력기간은 null이며, 경력은 확인된 일부만 수록."
+      ]
+    },
+    {
+      "id": "692",
+      "name": "Theodore W. Schultz",
+      "awardYear": 1979,
+      "birthDate": "1902-04-30",
+      "birthYear": 1902,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "1979-10-16",
+      "ageAtAward": 77,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "University of Chicago",
+          "city": "Chicago, IL",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/692",
+        "https://www.nobelprize.org/prizes/economic-sciences/1979/schultz/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다."
+      ]
+    },
+    {
+      "id": "694",
+      "name": "Lawrence R. Klein",
+      "awardYear": 1980,
+      "birthDate": "1920-09-14",
+      "birthYear": 1920,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "1980-10-15",
+      "ageAtAward": 60,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "University of Pennsylvania",
+          "city": "Philadelphia, PA",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "University of California, Berkeley",
+          "degree": "Bachelor degree",
+          "year": null,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1980/klein/biographical/",
+          "evidence": "Berkeley에서 undergraduate training 완료",
+          "institutionOriginal": "University of California, Berkeley"
+        },
+        {
+          "institution": "Massachusetts Institute of Technology",
+          "degree": "PhD",
+          "year": null,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1980/klein/biographical/",
+          "evidence": "MIT Samuelson 지도 아래 dissertation 완료",
+          "institutionOriginal": "Massachusetts Institute of Technology"
+        }
+      ],
+      "pastInstitutions": [
+        {
+          "institution": "National Bureau of Economic Research",
+          "role": "Research staff",
+          "from": 1948,
+          "to": null,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1980/klein/biographical/",
+          "evidence": "1948년 가을 NBER staff 합류",
+          "institutionOriginal": "National Bureau of Economic Research"
+        },
+        {
+          "institution": "University of Michigan",
+          "role": "Survey Research Center staff",
+          "from": null,
+          "to": null,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1980/klein/biographical/",
+          "evidence": "Survey Research Center에서 4년 근무",
+          "institutionOriginal": "University of Michigan"
+        },
+        {
+          "institution": "University of Oxford",
+          "role": "Researcher, Institute of Statistics",
+          "from": null,
+          "to": 1958,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1980/klein/biographical/",
+          "evidence": "Oxford에서 4년 뒤 1958년 Pennsylvania 이직",
+          "institutionOriginal": "University of Oxford"
+        }
+      ],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/694",
+        "https://www.nobelprize.org/prizes/economic-sciences/1980/klein/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 자서전 확인. 명시되지 않은 학위연도·경력기간은 null이며, 경력은 확인된 일부만 수록."
+      ]
+    },
+    {
+      "id": "695",
+      "name": "James Tobin",
+      "awardYear": 1981,
+      "birthDate": "1918-03-05",
+      "birthYear": 1918,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "1981-10-13",
+      "ageAtAward": 63,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Yale University",
+          "city": "New Haven, CT",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "Harvard University",
+          "degree": "PhD",
+          "year": 1947,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1981/tobin/biographical/",
+          "evidence": "1946–1947년 Harvard 복귀하여 박사 완료",
+          "institutionOriginal": "Harvard University"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/695",
+        "https://www.nobelprize.org/prizes/economic-sciences/1981/tobin/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 자서전 확인. 명시되지 않은 학위연도·경력기간은 null이며, 경력은 확인된 일부만 수록."
+      ]
+    },
+    {
+      "id": "696",
+      "name": "George J. Stigler",
+      "awardYear": 1982,
+      "birthDate": "1911-01-17",
+      "birthYear": 1911,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "1982-10-20",
+      "ageAtAward": 71,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "University of Chicago",
+          "city": "Chicago, IL",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "University of Chicago",
+          "degree": "PhD",
+          "year": 1938,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1982/stigler/biographical/",
+          "evidence": "1938년 Chicago PhD",
+          "institutionOriginal": "University of Chicago"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/696",
+        "https://www.nobelprize.org/prizes/economic-sciences/1982/stigler/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 자서전 확인. 명시되지 않은 학위연도·경력기간은 null이며, 경력은 확인된 일부만 수록."
+      ]
+    },
+    {
+      "id": "697",
+      "name": "Gerard Debreu",
+      "awardYear": 1983,
+      "birthDate": "1921-07-04",
+      "birthYear": 1921,
+      "birthPlaceCountry": "France",
+      "birthCountryNow": "France",
+      "awardDate": "1983-10-17",
+      "ageAtAward": 62,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "University of California",
+          "city": "Berkeley, CA",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/697",
+        "https://www.nobelprize.org/prizes/economic-sciences/1983/debreu/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다."
+      ]
+    },
+    {
+      "id": "698",
+      "name": "Richard Stone",
+      "awardYear": 1984,
+      "birthDate": "1913-08-30",
+      "birthYear": 1913,
+      "birthPlaceCountry": "United Kingdom",
+      "birthCountryNow": "United Kingdom",
+      "awardDate": "1984-10-18",
+      "ageAtAward": 71,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "University of Cambridge",
+          "city": "Cambridge",
+          "country": "United Kingdom"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "University of Cambridge",
+          "degree": "Bachelor degree",
+          "year": 1935,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1984/stone/biographical/",
+          "evidence": "1935년 Cambridge 학위 취득; Gonville and Caius College",
+          "institutionOriginal": "University of Cambridge"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/698",
+        "https://www.nobelprize.org/prizes/economic-sciences/1984/stone/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 자서전 확인. 명시되지 않은 학위연도·경력기간은 null이며, 경력은 확인된 일부만 수록."
+      ]
+    },
+    {
+      "id": "699",
+      "name": "Franco Modigliani",
+      "awardYear": 1985,
+      "birthDate": "1918-06-18",
+      "birthYear": 1918,
+      "birthPlaceCountry": "Italy",
+      "birthCountryNow": "Italy",
+      "awardDate": "1985-10-15",
+      "ageAtAward": 67,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Massachusetts Institute of Technology (MIT)",
+          "city": "Cambridge, MA",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "Sapienza University of Rome",
+          "degree": "Doctor Juris",
+          "year": 1939,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1985/modigliani/biographical/",
+          "evidence": "1939년 6월 University of Rome 법학 박사",
+          "institutionOriginal": "Sapienza University of Rome"
+        }
+      ],
+      "pastInstitutions": [
+        {
+          "institution": "The New School",
+          "role": "Lecturer; Research Associate",
+          "from": 1944,
+          "to": null,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1985/modigliani/biographical/",
+          "evidence": "1944년 New School 강사·연구원으로 복귀",
+          "institutionOriginal": "The New School"
+        }
+      ],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/699",
+        "https://www.nobelprize.org/prizes/economic-sciences/1985/modigliani/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 자서전 확인. 명시되지 않은 학위연도·경력기간은 null이며, 경력은 확인된 일부만 수록."
+      ]
+    },
+    {
+      "id": "700",
+      "name": "James M. Buchanan Jr.",
+      "awardYear": 1986,
+      "birthDate": "1919-10-03",
+      "birthYear": 1919,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "1986-10-16",
+      "ageAtAward": 67,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Center for Study of Public Choice",
+          "city": "Fairfax, VA",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "Middle Tennessee State University",
+          "degree": "BA",
+          "year": 1940,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1986/buchanan/biographical/",
+          "evidence": "1940년 Middle Tennessee State College BA",
+          "institutionOriginal": "Middle Tennessee State University"
+        },
+        {
+          "institution": "University of Tennessee",
+          "degree": "MS",
+          "year": 1941,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1986/buchanan/biographical/",
+          "evidence": "1941년 MS",
+          "institutionOriginal": "University of Tennessee"
+        },
+        {
+          "institution": "University of Chicago",
+          "degree": "PhD",
+          "year": 1948,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1986/buchanan/biographical/",
+          "evidence": "1948년 Chicago PhD",
+          "institutionOriginal": "University of Chicago"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/700",
+        "https://www.nobelprize.org/prizes/economic-sciences/1986/buchanan/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 자서전 확인. 명시되지 않은 학위연도·경력기간은 null이며, 경력은 확인된 일부만 수록."
+      ]
+    },
+    {
+      "id": "701",
+      "name": "Robert M. Solow",
+      "awardYear": 1987,
+      "birthDate": "1924-08-23",
+      "birthYear": 1924,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "1987-10-21",
+      "ageAtAward": 63,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Massachusetts Institute of Technology (MIT)",
+          "city": "Cambridge, MA",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/701",
+        "https://www.nobelprize.org/prizes/economic-sciences/1987/solow/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다."
+      ]
+    },
+    {
+      "id": "702",
+      "name": "Maurice Allais",
+      "awardYear": 1988,
+      "birthDate": "1911-05-31",
+      "birthYear": 1911,
+      "birthPlaceCountry": "France",
+      "birthCountryNow": "France",
+      "awardDate": "1988-10-18",
+      "ageAtAward": 77,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "École Nationale Supérieur des Mines de Paris",
+          "city": "Paris",
+          "country": "France"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "École Polytechnique",
+          "degree": "Graduate diploma",
+          "year": 1933,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1988/allais/biographical/",
+          "evidence": "1931년 입학; 1933년 수석 졸업",
+          "institutionOriginal": "École Polytechnique"
+        }
+      ],
+      "pastInstitutions": [
+        {
+          "institution": "Mines Paris",
+          "role": "Professor of Economic Analysis",
+          "from": 1944,
+          "to": null,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1988/allais/biographical/",
+          "evidence": "1944년부터 Ecole Nationale Superieure des Mines 경제분석 교수",
+          "institutionOriginal": "Mines Paris"
+        },
+        {
+          "institution": "French National Centre for Scientific Research",
+          "role": "Research Unit Director",
+          "from": 1946,
+          "to": null,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1988/allais/biographical/",
+          "evidence": "1946년부터 CNRS 연구단위 책임자",
+          "institutionOriginal": "French National Centre for Scientific Research"
+        }
+      ],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/702",
+        "https://www.nobelprize.org/prizes/economic-sciences/1988/allais/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 자서전 확인. 명시되지 않은 학위연도·경력기간은 null이며, 경력은 확인된 일부만 수록."
+      ]
+    },
+    {
+      "id": "703",
+      "name": "Trygve Haavelmo",
+      "awardYear": 1989,
+      "birthDate": "1911-12-13",
+      "birthYear": 1911,
+      "birthPlaceCountry": "Norway",
+      "birthCountryNow": "Norway",
+      "awardDate": "1989-10-11",
+      "ageAtAward": 77,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "University of Oslo",
+          "city": "Oslo",
+          "country": "Norway"
+        }
+      ],
+      "citizenships": [],
+      "education": [],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/703",
+        "https://www.nobelprize.org/prizes/economic-sciences/1989/haavelmo/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다."
+      ]
+    },
+    {
+      "id": "704",
+      "name": "Harry M. Markowitz",
+      "awardYear": 1990,
+      "birthDate": "1927-08-24",
+      "birthYear": 1927,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "1990-10-16",
+      "ageAtAward": 63,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "City University of New York",
+          "city": "New York, NY",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "University of Chicago",
+          "degree": "Bachelor degree",
+          "year": null,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1990/markowitz/biographical/",
+          "evidence": "University of Chicago에서 학사 완료 후 Economics 선택",
+          "institutionOriginal": "University of Chicago"
+        }
+      ],
+      "pastInstitutions": [
+        {
+          "institution": "RAND Corporation",
+          "role": "Researcher",
+          "from": 1952,
+          "to": null,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1990/markowitz/biographical/",
+          "evidence": "1952년 Chicago를 떠나 RAND 합류",
+          "institutionOriginal": "RAND Corporation"
+        }
+      ],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/704",
+        "https://www.nobelprize.org/prizes/economic-sciences/1990/markowitz/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 자서전 확인. 명시되지 않은 학위연도·경력기간은 null이며, 경력은 확인된 일부만 수록."
+      ]
+    },
+    {
+      "id": "705",
+      "name": "Merton H. Miller",
+      "awardYear": 1990,
+      "birthDate": "1923-05-16",
+      "birthYear": 1923,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "1990-10-16",
+      "ageAtAward": 67,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "University of Chicago",
+          "city": "Chicago, IL",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "Johns Hopkins University",
+          "degree": "PhD",
+          "year": 1952,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1990/miller/biographical/",
+          "evidence": "1952년 Hopkins 박사 취득",
+          "institutionOriginal": "Johns Hopkins University"
+        }
+      ],
+      "pastInstitutions": [
+        {
+          "institution": "London School of Economics and Political Science",
+          "role": "Visiting Assistant Lecturer",
+          "from": 1952,
+          "to": 1953,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1990/miller/biographical/",
+          "evidence": "1952–1953년 방문 조강사",
+          "institutionOriginal": "London School of Economics and Political Science"
+        },
+        {
+          "institution": "Carnegie Mellon University",
+          "role": "Faculty",
+          "from": 1953,
+          "to": null,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1990/miller/biographical/",
+          "evidence": "LSE 이후 Carnegie Institute of Technology 부임",
+          "institutionOriginal": "Carnegie Mellon University"
+        }
+      ],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/705",
+        "https://www.nobelprize.org/prizes/economic-sciences/1990/miller/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 자서전 확인. 명시되지 않은 학위연도·경력기간은 null이며, 경력은 확인된 일부만 수록."
+      ]
+    },
+    {
+      "id": "706",
+      "name": "William F. Sharpe",
+      "awardYear": 1990,
+      "birthDate": "1934-06-16",
+      "birthYear": 1934,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "1990-10-16",
+      "ageAtAward": 56,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Stanford University",
+          "city": "Stanford, CA",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "University of California, Los Angeles",
+          "degree": "PhD in Economics",
+          "year": 1961,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1990/sharpe/biographical/",
+          "evidence": "1961년 UCLA 경제학 박사",
+          "institutionOriginal": "University of California, Los Angeles"
+        }
+      ],
+      "pastInstitutions": [
+        {
+          "institution": "RAND Corporation",
+          "role": "Economist",
+          "from": 1956,
+          "to": null,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1990/sharpe/biographical/",
+          "evidence": "1956년 RAND Economist 합류",
+          "institutionOriginal": "RAND Corporation"
+        }
+      ],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/706",
+        "https://www.nobelprize.org/prizes/economic-sciences/1990/sharpe/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 자서전 확인. 명시되지 않은 학위연도·경력기간은 null이며, 경력은 확인된 일부만 수록."
+      ]
+    },
+    {
+      "id": "707",
+      "name": "Ronald H. Coase",
+      "awardYear": 1991,
+      "birthDate": "1910-12-29",
+      "birthYear": 1910,
+      "birthPlaceCountry": "United Kingdom",
+      "birthCountryNow": "United Kingdom",
+      "awardDate": "1991-10-15",
+      "ageAtAward": 80,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "University of Chicago",
+          "city": "Chicago, IL",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "London School of Economics and Political Science",
+          "degree": "Bachelor of Commerce",
+          "year": null,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1991/coase/biographical/",
+          "evidence": "1929년 LSE 진학; 3년 재학 요건 및 1932년 첫 강의직",
+          "institutionOriginal": "London School of Economics and Political Science"
+        }
+      ],
+      "pastInstitutions": [
+        {
+          "institution": "Dundee School of Economics and Commerce",
+          "role": "Teaching position",
+          "from": 1932,
+          "to": 1934,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1991/coase/biographical/",
+          "evidence": "1932–1934년 teaching position",
+          "institutionOriginal": "Dundee School of Economics and Commerce"
+        },
+        {
+          "institution": "University of Liverpool",
+          "role": "Teaching position",
+          "from": 1934,
+          "to": 1935,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1991/coase/biographical/",
+          "evidence": "1934–1935년 teaching position",
+          "institutionOriginal": "University of Liverpool"
+        },
+        {
+          "institution": "London School of Economics and Political Science",
+          "role": "Teaching position",
+          "from": 1935,
+          "to": null,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1991/coase/biographical/",
+          "evidence": "1935년부터 LSE 강의",
+          "institutionOriginal": "London School of Economics and Political Science"
+        }
+      ],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/707",
+        "https://www.nobelprize.org/prizes/economic-sciences/1991/coase/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 자서전 확인. 명시되지 않은 학위연도·경력기간은 null이며, 경력은 확인된 일부만 수록."
+      ]
+    },
+    {
+      "id": "708",
+      "name": "Gary Becker",
+      "awardYear": 1992,
+      "birthDate": "1930-12-02",
+      "birthYear": 1930,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "1992-10-13",
+      "ageAtAward": 61,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "University of Chicago",
+          "city": "Chicago, IL",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/708",
+        "https://www.nobelprize.org/prizes/economic-sciences/1992/becker/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다."
+      ]
+    },
+    {
+      "id": "710",
+      "name": "Douglass C. North",
+      "awardYear": 1993,
+      "birthDate": "1920-11-05",
+      "birthYear": 1920,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "1993-10-12",
+      "ageAtAward": 72,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Washington University",
+          "city": "St. Louis, MO",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "University of California, Berkeley",
+          "degree": "Bachelor degree",
+          "year": null,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1993/north/biographical/",
+          "evidence": "Berkeley 졸업 뒤 Merchant Marine 입대; 정치·철학·경제 삼중전공",
+          "institutionOriginal": "University of California, Berkeley"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/710",
+        "https://www.nobelprize.org/prizes/economic-sciences/1993/north/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 자서전 확인. 명시되지 않은 학위연도·경력기간은 null이며, 경력은 확인된 일부만 수록."
+      ]
+    },
+    {
+      "id": "709",
+      "name": "Robert W. Fogel",
+      "awardYear": 1993,
+      "birthDate": "1927-07-01",
+      "birthYear": 1927,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "1993-10-12",
+      "ageAtAward": 66,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "University of Chicago",
+          "city": "Chicago, IL",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "Cornell University",
+          "degree": "BA",
+          "year": 1948,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1993/fogel/biographical/",
+          "evidence": "1948년 Cornell BA",
+          "institutionOriginal": "Cornell University"
+        },
+        {
+          "institution": "Columbia University",
+          "degree": "MA",
+          "year": 1960,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1993/fogel/biographical/",
+          "evidence": "1960년 Columbia MA",
+          "institutionOriginal": "Columbia University"
+        },
+        {
+          "institution": "Johns Hopkins University",
+          "degree": "PhD",
+          "year": 1963,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1993/fogel/biographical/",
+          "evidence": "1963년 Johns Hopkins PhD",
+          "institutionOriginal": "Johns Hopkins University"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/709",
+        "https://www.nobelprize.org/prizes/economic-sciences/1993/fogel/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 자서전 확인. 명시되지 않은 학위연도·경력기간은 null이며, 경력은 확인된 일부만 수록."
+      ]
+    },
+    {
+      "id": "711",
+      "name": "John C. Harsanyi",
+      "awardYear": 1994,
+      "birthDate": "1920-05-29",
+      "birthYear": 1920,
+      "birthPlaceCountry": "Hungary",
+      "birthCountryNow": "Hungary",
+      "awardDate": "1994-10-11",
+      "ageAtAward": 74,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "University of California",
+          "city": "Berkeley, CA",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "University of Budapest",
+          "degree": "PhD in Philosophy",
+          "year": 1947,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1994/harsanyi/biographical/",
+          "evidence": "1947년 6월 철학 박사",
+          "institutionOriginal": "University of Budapest"
+        },
+        {
+          "institution": "Stanford University",
+          "degree": "PhD in Economics",
+          "year": null,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1994/harsanyi/biographical/",
+          "evidence": "1956년 Rockefeller Fellowship으로 Stanford에서 경제학 박사",
+          "institutionOriginal": "Stanford University"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/711",
+        "https://www.nobelprize.org/prizes/economic-sciences/1994/harsanyi/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 자서전 확인. 명시되지 않은 학위연도·경력기간은 null이며, 경력은 확인된 일부만 수록."
+      ]
+    },
+    {
+      "id": "712",
+      "name": "John F. Nash Jr.",
+      "awardYear": 1994,
+      "birthDate": "1928-06-13",
+      "birthYear": 1928,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "1994-10-11",
+      "ageAtAward": 66,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Princeton University",
+          "city": "Princeton, NJ",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "Princeton University",
+          "degree": "PhD in Mathematics",
+          "year": 1950,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1994/nash/biographical/",
+          "evidence": "1950년 Princeton 수학 박사",
+          "institutionOriginal": "Princeton University"
+        }
+      ],
+      "pastInstitutions": [
+        {
+          "institution": "Massachusetts Institute of Technology",
+          "role": "Mathematics Faculty",
+          "from": 1951,
+          "to": 1959,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1994/nash/biographical/",
+          "evidence": "1951년 여름부터 1959년 봄 사직까지 MIT 수학과",
+          "institutionOriginal": "Massachusetts Institute of Technology"
+        }
+      ],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/712",
+        "https://www.nobelprize.org/prizes/economic-sciences/1994/nash/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 자서전 확인. 명시되지 않은 학위연도·경력기간은 null이며, 경력은 확인된 일부만 수록."
+      ]
+    },
+    {
+      "id": "713",
+      "name": "Reinhard Selten",
+      "awardYear": 1994,
+      "birthDate": "1930-10-05",
+      "birthYear": 1930,
+      "birthPlaceCountry": "Germany",
+      "birthCountryNow": "Poland",
+      "awardDate": "1994-10-11",
+      "ageAtAward": 64,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Rheinische Friedrich-Wilhelms-Universität",
+          "city": "Bonn",
+          "country": "Germany"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "Goethe University Frankfurt",
+          "degree": "PhD in Mathematics",
+          "year": 1961,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1994/selten/biographical/",
+          "evidence": "1961년 Frankfurt am Main 수학 박사",
+          "institutionOriginal": "Goethe University Frankfurt"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/713",
+        "https://www.nobelprize.org/prizes/economic-sciences/1994/selten/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 자서전 확인. 명시되지 않은 학위연도·경력기간은 null이며, 경력은 확인된 일부만 수록."
+      ]
+    },
+    {
+      "id": "714",
+      "name": "Robert E. Lucas Jr.",
+      "awardYear": 1995,
+      "birthDate": "1937-09-15",
+      "birthYear": 1937,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "1995-10-10",
+      "ageAtAward": 58,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "University of Chicago",
+          "city": "Chicago, IL",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/714",
+        "https://www.nobelprize.org/prizes/economic-sciences/1995/lucas/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다."
+      ]
+    },
+    {
+      "id": "715",
+      "name": "James A. Mirrlees",
+      "awardYear": 1996,
+      "birthDate": "1936-07-05",
+      "birthYear": 1936,
+      "birthPlaceCountry": "Scotland",
+      "birthCountryNow": "Scotland",
+      "awardDate": "1996-10-08",
+      "ageAtAward": 60,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "University of Cambridge",
+          "city": "Cambridge",
+          "country": "United Kingdom"
+        }
+      ],
+      "citizenships": [],
+      "education": [],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/715",
+        "https://www.nobelprize.org/prizes/economic-sciences/1996/mirrlees/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다."
+      ]
+    },
+    {
+      "id": "716",
+      "name": "William Vickrey",
+      "awardYear": 1996,
+      "birthDate": "1914-06-21",
+      "birthYear": 1914,
+      "birthPlaceCountry": "Canada",
+      "birthCountryNow": "Canada",
+      "awardDate": "1996-10-08",
+      "ageAtAward": 82,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Columbia University",
+          "city": "New York, NY",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "Columbia University",
+          "degree": "PhD in Economics",
+          "year": 1948,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1996/vickrey/biographical/",
+          "evidence": "1948년 Columbia 경제학 박사",
+          "institutionOriginal": "Columbia University"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/716",
+        "https://www.nobelprize.org/prizes/economic-sciences/1996/vickrey/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 자서전 확인. 명시되지 않은 학위연도·경력기간은 null이며, 경력은 확인된 일부만 수록."
+      ]
+    },
+    {
+      "id": "718",
+      "name": "Myron Scholes",
+      "awardYear": 1997,
+      "birthDate": "1941-07-01",
+      "birthYear": 1941,
+      "birthPlaceCountry": "Canada",
+      "birthCountryNow": "Canada",
+      "awardDate": "1997-10-14",
+      "ageAtAward": 56,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Long Term Capital Management",
+          "city": "Greenwich, CT",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "McMaster University",
+          "degree": "Bachelor degree in Economics",
+          "year": 1962,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1997/scholes/biographical/",
+          "evidence": "McMaster 경제학 전공 후 1962년 졸업",
+          "institutionOriginal": "McMaster University"
+        },
+        {
+          "institution": "University of Chicago",
+          "degree": "PhD",
+          "year": null,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1997/scholes/biographical/",
+          "evidence": "Chicago 박사논문을 1968년 가을 사실상 마무리",
+          "institutionOriginal": "University of Chicago"
+        }
+      ],
+      "pastInstitutions": [
+        {
+          "institution": "Massachusetts Institute of Technology",
+          "role": "Assistant Professor of Finance",
+          "from": 1968,
+          "to": 1973,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1997/scholes/biographical/",
+          "evidence": "1968년 가을 MIT Sloan 부임; 1973–1974년 Chicago 방문 후 이직",
+          "institutionOriginal": "Massachusetts Institute of Technology"
+        }
+      ],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/718",
+        "https://www.nobelprize.org/prizes/economic-sciences/1997/scholes/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 자서전 확인. 명시되지 않은 학위연도·경력기간은 null이며, 경력은 확인된 일부만 수록."
+      ]
+    },
+    {
+      "id": "717",
+      "name": "Robert C. Merton",
+      "awardYear": 1997,
+      "birthDate": "1944-07-31",
+      "birthYear": 1944,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "1997-10-14",
+      "ageAtAward": 53,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Harvard University",
+          "city": "Cambridge, MA",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "Columbia University",
+          "degree": "BS in Engineering Mathematics",
+          "year": 1966,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1997/merton/biographical/",
+          "evidence": "1966년 Columbia BS",
+          "institutionOriginal": "Columbia University"
+        },
+        {
+          "institution": "California Institute of Technology",
+          "degree": "MS in Applied Mathematics",
+          "year": 1967,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1997/merton/biographical/",
+          "evidence": "1967년 Caltech MS",
+          "institutionOriginal": "California Institute of Technology"
+        },
+        {
+          "institution": "Massachusetts Institute of Technology",
+          "degree": "PhD in Economics",
+          "year": 1970,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1997/merton/biographical/",
+          "evidence": "1970년 MIT 경제학 PhD",
+          "institutionOriginal": "Massachusetts Institute of Technology"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/717",
+        "https://www.nobelprize.org/prizes/economic-sciences/1997/merton/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 자서전 확인. 명시되지 않은 학위연도·경력기간은 null이며, 경력은 확인된 일부만 수록."
+      ]
+    },
+    {
+      "id": "719",
+      "name": "Amartya Sen",
+      "awardYear": 1998,
+      "birthDate": "1933-11-03",
+      "birthYear": 1933,
+      "birthPlaceCountry": "India",
+      "birthCountryNow": "India",
+      "awardDate": "1998-10-14",
+      "ageAtAward": 64,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Trinity College",
+          "city": "Cambridge",
+          "country": "United Kingdom"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "University of Calcutta",
+          "degree": "BA",
+          "year": 1953,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1998/sen/biographical/",
+          "evidence": "1953년 Cambridge 이동 당시 Calcutta BA 취득 완료",
+          "institutionOriginal": "University of Calcutta"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/719",
+        "https://www.nobelprize.org/prizes/economic-sciences/1998/sen/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 자서전 확인. 명시되지 않은 학위연도·경력기간은 null이며, 경력은 확인된 일부만 수록."
+      ]
+    },
+    {
+      "id": "720",
+      "name": "Robert Mundell",
+      "awardYear": 1999,
+      "birthDate": "1932-10-24",
+      "birthYear": 1932,
+      "birthPlaceCountry": "Canada",
+      "birthCountryNow": "Canada",
+      "awardDate": "1999-10-13",
+      "ageAtAward": 66,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Columbia University",
+          "city": "New York, NY",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "Massachusetts Institute of Technology",
+          "degree": "PhD",
+          "year": 1956,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1999/mundell/biographical/",
+          "evidence": "1956년 MIT PhD",
+          "institutionOriginal": "Massachusetts Institute of Technology"
+        }
+      ],
+      "pastInstitutions": [
+        {
+          "institution": "International Monetary Fund",
+          "role": "Staff Economist",
+          "from": 1961,
+          "to": null,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1999/mundell/biographical/",
+          "evidence": "1961년 IMF 합류",
+          "institutionOriginal": "International Monetary Fund"
+        },
+        {
+          "institution": "University of Chicago",
+          "role": "Professor of Economics",
+          "from": 1966,
+          "to": 1971,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/1999/mundell/biographical/",
+          "evidence": "1966–1971년 Chicago 경제학 교수",
+          "institutionOriginal": "University of Chicago"
+        }
+      ],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/720",
+        "https://www.nobelprize.org/prizes/economic-sciences/1999/mundell/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 자서전 확인. 명시되지 않은 학위연도·경력기간은 null이며, 경력은 확인된 일부만 수록."
+      ]
+    },
+    {
+      "id": "733",
+      "name": "Daniel L. McFadden",
+      "awardYear": 2000,
+      "birthDate": "1937-07-29",
+      "birthYear": 1937,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "2000-10-11",
+      "ageAtAward": 63,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "University of California",
+          "city": "Berkeley, CA",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [
+        {
+          "country": "United States",
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2000/press-release/",
+          "evidence": "공식 보도자료에 US citizen 명시.",
+          "sourcePeriod": "수상 발표 당시 공식 자료",
+          "additionalSources": [
+            "https://www.nobelprize.org/prizes/economic-sciences/2000/press-release/"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "institution": "University of Minnesota",
+          "degree": "BS",
+          "year": 1957,
+          "sourceUrl": "https://eml.berkeley.edu/~mcfadden/dlmcv10.html",
+          "evidence": "본인 Berkeley CV에 Physics BS 1957 명시.",
+          "institutionOriginal": "University of Minnesota"
+        },
+        {
+          "institution": "University of Minnesota",
+          "degree": "PhD",
+          "year": 1962,
+          "sourceUrl": "https://eml.berkeley.edu/~mcfadden/dlmcv10.html",
+          "evidence": "본인 Berkeley CV에 Behavioral Science (Economics) PhD 1962 명시.",
+          "institutionOriginal": "University of Minnesota"
+        }
+      ],
+      "pastInstitutions": [
+        {
+          "institution": "University of Pittsburgh",
+          "role": "Assistant Professor of Economics",
+          "from": 1962,
+          "to": 1963,
+          "sourceUrl": "https://eml.berkeley.edu/~mcfadden/dlmcv10.html",
+          "evidence": "본인 CV의 academic appointments 항목.",
+          "institutionOriginal": "University of Pittsburgh"
+        }
+      ],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/733",
+        "https://www.nobelprize.org/prizes/economic-sciences/2000/mcfadden/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "본인 Berkeley CV에서 비명예 학위와 첫 교수직 확인."
+      ]
+    },
+    {
+      "id": "732",
+      "name": "James J. Heckman",
+      "awardYear": 2000,
+      "birthDate": "1944-04-19",
+      "birthYear": 1944,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "2000-10-11",
+      "ageAtAward": 56,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "University of Chicago",
+          "city": "Chicago, IL",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [
+        {
+          "country": "United States",
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2000/press-release/",
+          "evidence": "공식 보도자료에 US citizen 명시.",
+          "sourcePeriod": "수상 발표 당시 공식 자료",
+          "additionalSources": [
+            "https://www.nobelprize.org/prizes/economic-sciences/2000/press-release/"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "institution": "Colorado College",
+          "degree": "BA",
+          "year": 1965,
+          "sourceUrl": "https://cehd.uchicago.edu/?page_id=71",
+          "evidence": "Chicago 공식 연구센터 약력의 수학 BA.",
+          "institutionOriginal": "Colorado College"
+        },
+        {
+          "institution": "Princeton University",
+          "degree": "MA",
+          "year": 1968,
+          "sourceUrl": "https://cehd.uchicago.edu/?page_id=71",
+          "evidence": "Chicago 공식 연구센터 약력의 경제학 MA.",
+          "institutionOriginal": "Princeton University"
+        },
+        {
+          "institution": "Princeton University",
+          "degree": "PhD",
+          "year": 1971,
+          "sourceUrl": "https://cehd.uchicago.edu/?page_id=71",
+          "evidence": "Chicago 공식 연구센터 약력의 경제학 PhD.",
+          "institutionOriginal": "Princeton University"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/732",
+        "https://www.nobelprize.org/prizes/economic-sciences/2000/heckman/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "Chicago 공식 연구센터 학력 약력 확인. 명예학위 제외."
+      ]
+    },
+    {
+      "id": "745",
+      "name": "A. Michael Spence",
+      "awardYear": 2001,
+      "birthDate": "1943-11-07",
+      "birthYear": 1943,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "2001-10-10",
+      "ageAtAward": 57,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Stanford University",
+          "city": "Stanford, CA",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [
+        {
+          "country": "United States",
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2001/press-release/",
+          "evidence": "노벨 공식 보도자료에 citizen으로 명시. 수상 발표 당시 자료이며 현재 시민권을 뜻하지 않음.",
+          "sourcePeriod": "수상 발표 당시 공식 자료",
+          "additionalSources": [
+            "https://www.nobelprize.org/prizes/economic-sciences/2001/press-release/"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "institution": "Harvard University",
+          "degree": "PhD",
+          "year": 1972,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2001/press-release/",
+          "evidence": "노벨위원회 2001년 공식 보도자료의 수상자 약력에 1972년 박사학위와 기관 명시.",
+          "institutionOriginal": "Harvard University"
+        }
+      ],
+      "pastInstitutions": [
+        {
+          "institution": "Harvard University",
+          "role": "Professor",
+          "from": null,
+          "to": null,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2001/press-release/",
+          "evidence": "2001년 노벨 공식 보도자료에 과거 교수직 또는 World Bank 수석경제학자 재직 명시. 연도 미기재.",
+          "institutionOriginal": "Harvard University"
+        },
+        {
+          "institution": "Stanford University",
+          "role": "Professor",
+          "from": null,
+          "to": null,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2001/press-release/",
+          "evidence": "2001년 노벨 공식 보도자료에 과거 교수직 또는 World Bank 수석경제학자 재직 명시. 연도 미기재.",
+          "institutionOriginal": "Stanford University"
+        }
+      ],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/745",
+        "https://www.nobelprize.org/prizes/economic-sciences/2001/spence/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "744",
+      "name": "George A. Akerlof",
+      "awardYear": 2001,
+      "birthDate": "1940-06-17",
+      "birthYear": 1940,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "2001-10-10",
+      "ageAtAward": 61,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "University of California",
+          "city": "Berkeley, CA",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [
+        {
+          "country": "United States",
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2001/press-release/",
+          "evidence": "노벨 공식 보도자료에 citizen으로 명시. 수상 발표 당시 자료이며 현재 시민권을 뜻하지 않음.",
+          "sourcePeriod": "수상 발표 당시 공식 자료",
+          "additionalSources": [
+            "https://www.nobelprize.org/prizes/economic-sciences/2001/press-release/"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "institution": "Massachusetts Institute of Technology",
+          "degree": "PhD",
+          "year": 1966,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2001/press-release/",
+          "evidence": "노벨위원회 2001년 공식 보도자료의 수상자 약력에 1966년 박사학위와 기관 명시.",
+          "institutionOriginal": "Massachusetts Institute of Technology"
+        }
+      ],
+      "pastInstitutions": [
+        {
+          "institution": "Indian Statistical Institute",
+          "role": "Professor",
+          "from": null,
+          "to": null,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2001/press-release/",
+          "evidence": "2001년 노벨 공식 보도자료에 과거 교수직 또는 World Bank 수석경제학자 재직 명시. 연도 미기재.",
+          "institutionOriginal": "Indian Statistical Institute"
+        },
+        {
+          "institution": "London School of Economics and Political Science",
+          "role": "Professor",
+          "from": null,
+          "to": null,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2001/press-release/",
+          "evidence": "2001년 노벨 공식 보도자료에 과거 교수직 또는 World Bank 수석경제학자 재직 명시. 연도 미기재.",
+          "institutionOriginal": "London School of Economics and Political Science"
+        }
+      ],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/744",
+        "https://www.nobelprize.org/prizes/economic-sciences/2001/akerlof/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "746",
+      "name": "Joseph E. Stiglitz",
+      "awardYear": 2001,
+      "birthDate": "1943-02-09",
+      "birthYear": 1943,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "2001-10-10",
+      "ageAtAward": 58,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Columbia University",
+          "city": "New York, NY",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [
+        {
+          "country": "United States",
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2001/press-release/",
+          "evidence": "노벨 공식 보도자료에 citizen으로 명시. 수상 발표 당시 자료이며 현재 시민권을 뜻하지 않음.",
+          "sourcePeriod": "수상 발표 당시 공식 자료",
+          "additionalSources": [
+            "https://www.nobelprize.org/prizes/economic-sciences/2001/press-release/"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "institution": "Massachusetts Institute of Technology",
+          "degree": "PhD",
+          "year": 1967,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2001/press-release/",
+          "evidence": "노벨위원회 2001년 공식 보도자료의 수상자 약력에 1967년 박사학위와 기관 명시.",
+          "institutionOriginal": "Massachusetts Institute of Technology"
+        }
+      ],
+      "pastInstitutions": [
+        {
+          "institution": "Yale University",
+          "role": "Professor",
+          "from": null,
+          "to": null,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2001/press-release/",
+          "evidence": "2001년 노벨 공식 보도자료에 과거 교수직 또는 World Bank 수석경제학자 재직 명시. 연도 미기재.",
+          "institutionOriginal": "Yale University"
+        },
+        {
+          "institution": "Princeton University",
+          "role": "Professor",
+          "from": null,
+          "to": null,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2001/press-release/",
+          "evidence": "2001년 노벨 공식 보도자료에 과거 교수직 또는 World Bank 수석경제학자 재직 명시. 연도 미기재.",
+          "institutionOriginal": "Princeton University"
+        },
+        {
+          "institution": "University of Oxford",
+          "role": "Professor",
+          "from": null,
+          "to": null,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2001/press-release/",
+          "evidence": "2001년 노벨 공식 보도자료에 과거 교수직 또는 World Bank 수석경제학자 재직 명시. 연도 미기재.",
+          "institutionOriginal": "University of Oxford"
+        },
+        {
+          "institution": "Stanford University",
+          "role": "Professor",
+          "from": null,
+          "to": null,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2001/press-release/",
+          "evidence": "2001년 노벨 공식 보도자료에 과거 교수직 또는 World Bank 수석경제학자 재직 명시. 연도 미기재.",
+          "institutionOriginal": "Stanford University"
+        },
+        {
+          "institution": "World Bank",
+          "role": "Chief Economist",
+          "from": null,
+          "to": null,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2001/press-release/",
+          "evidence": "2001년 노벨 공식 보도자료에 과거 교수직 또는 World Bank 수석경제학자 재직 명시. 연도 미기재.",
+          "institutionOriginal": "World Bank"
+        }
+      ],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/746",
+        "https://www.nobelprize.org/prizes/economic-sciences/2001/stiglitz/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "759",
+      "name": "Daniel Kahneman",
+      "awardYear": 2002,
+      "birthDate": "1934-03-05",
+      "birthYear": 1934,
+      "birthPlaceCountry": "British Mandate of Palestine",
+      "birthCountryNow": "Israel",
+      "awardDate": "2002-10-09",
+      "ageAtAward": 68,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Princeton University",
+          "city": "Princeton, NJ",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [
+        {
+          "country": "United States",
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2002/press-release/",
+          "evidence": "노벨 공식 보도자료에 citizen으로 명시. 수상 발표 당시 자료이며 현재 시민권을 뜻하지 않음.",
+          "sourcePeriod": "수상 발표 당시 공식 자료",
+          "additionalSources": [
+            "https://www.nobelprize.org/prizes/economic-sciences/2002/press-release/"
+          ]
+        },
+        {
+          "country": "Israel",
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2002/press-release/",
+          "evidence": "노벨 공식 보도자료에 citizen으로 명시. 수상 발표 당시 자료이며 현재 시민권을 뜻하지 않음.",
+          "sourcePeriod": "수상 발표 당시 공식 자료",
+          "additionalSources": [
+            "https://www.nobelprize.org/prizes/economic-sciences/2002/press-release/"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "institution": "University of California, Berkeley",
+          "degree": "PhD",
+          "year": 1961,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2002/press-release/",
+          "evidence": "노벨위원회 2002년 공식 보도자료의 수상자 약력에 1961년 박사학위와 기관 명시.",
+          "institutionOriginal": "University of California, Berkeley"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/759",
+        "https://www.nobelprize.org/prizes/economic-sciences/2002/kahneman/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "760",
+      "name": "Vernon L. Smith",
+      "awardYear": 2002,
+      "birthDate": "1927-01-01",
+      "birthYear": 1927,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "2002-10-09",
+      "ageAtAward": 75,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "George Mason University",
+          "city": "Fairfax, VA",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [
+        {
+          "country": "United States",
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2002/press-release/",
+          "evidence": "노벨 공식 보도자료에 citizen으로 명시. 수상 발표 당시 자료이며 현재 시민권을 뜻하지 않음.",
+          "sourcePeriod": "수상 발표 당시 공식 자료",
+          "additionalSources": [
+            "https://www.nobelprize.org/prizes/economic-sciences/2002/press-release/"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "institution": "Harvard University",
+          "degree": "PhD",
+          "year": 1955,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2002/press-release/",
+          "evidence": "노벨위원회 2002년 공식 보도자료의 수상자 약력에 1955년 박사학위와 기관 명시.",
+          "institutionOriginal": "Harvard University"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/760",
+        "https://www.nobelprize.org/prizes/economic-sciences/2002/smith/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "772",
+      "name": "Clive W.J. Granger",
+      "awardYear": 2003,
+      "birthDate": "1934-09-04",
+      "birthYear": 1934,
+      "birthPlaceCountry": "United Kingdom",
+      "birthCountryNow": "United Kingdom",
+      "awardDate": "2003-10-08",
+      "ageAtAward": 69,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "University of California",
+          "city": "San Diego, CA",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [
+        {
+          "country": "United Kingdom",
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2003/press-release/",
+          "evidence": "노벨 공식 보도자료에 citizen으로 명시. 수상 발표 당시 자료이며 현재 시민권을 뜻하지 않음.",
+          "sourcePeriod": "수상 발표 당시 공식 자료",
+          "additionalSources": [
+            "https://www.nobelprize.org/prizes/economic-sciences/2003/press-release/"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "institution": "University of Nottingham",
+          "degree": "PhD",
+          "year": 1959,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2003/press-release/",
+          "evidence": "노벨위원회 2003년 공식 보도자료의 수상자 약력에 1959년 박사학위와 기관 명시.",
+          "institutionOriginal": "University of Nottingham"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/772",
+        "https://www.nobelprize.org/prizes/economic-sciences/2003/granger/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "771",
+      "name": "Robert F. Engle III",
+      "awardYear": 2003,
+      "birthDate": "1942-11-10",
+      "birthYear": 1942,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "2003-10-08",
+      "ageAtAward": 60,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "New York University",
+          "city": "New York, NY",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [
+        {
+          "country": "United States",
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2003/press-release/",
+          "evidence": "노벨 공식 보도자료에 citizen으로 명시. 수상 발표 당시 자료이며 현재 시민권을 뜻하지 않음.",
+          "sourcePeriod": "수상 발표 당시 공식 자료",
+          "additionalSources": [
+            "https://www.nobelprize.org/prizes/economic-sciences/2003/press-release/"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "institution": "Cornell University",
+          "degree": "PhD",
+          "year": 1969,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2003/press-release/",
+          "evidence": "노벨위원회 2003년 공식 보도자료의 수상자 약력에 1969년 박사학위와 기관 명시.",
+          "institutionOriginal": "Cornell University"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/771",
+        "https://www.nobelprize.org/prizes/economic-sciences/2003/engle/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "787",
+      "name": "Edward C. Prescott",
+      "awardYear": 2004,
+      "birthDate": "1940-12-26",
+      "birthYear": 1940,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "2004-10-11",
+      "ageAtAward": 63,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Arizona State University",
+          "city": "Tempe, AZ",
+          "country": "USA"
+        },
+        {
+          "name": "Federal Reserve Bank of Minneapolis",
+          "city": "Minneapolis, MN",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [
+        {
+          "country": "United States",
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2004/press-release/",
+          "evidence": "노벨 공식 보도자료에 citizen으로 명시. 수상 발표 당시 자료이며 현재 시민권을 뜻하지 않음.",
+          "sourcePeriod": "수상 발표 당시 공식 자료",
+          "additionalSources": [
+            "https://www.nobelprize.org/prizes/economic-sciences/2004/press-release/"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "institution": "Carnegie Mellon University",
+          "degree": "PhD",
+          "year": 1967,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2004/press-release/",
+          "evidence": "노벨위원회 2004년 공식 보도자료의 수상자 약력에 1967년 박사학위와 기관 명시.",
+          "institutionOriginal": "Carnegie Mellon University"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/787",
+        "https://www.nobelprize.org/prizes/economic-sciences/2004/prescott/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "786",
+      "name": "Finn E. Kydland",
+      "awardYear": 2004,
+      "birthDate": "1943-12-01",
+      "birthYear": 1943,
+      "birthPlaceCountry": "Norway",
+      "birthCountryNow": "Norway",
+      "awardDate": "2004-10-11",
+      "ageAtAward": 60,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Carnegie Mellon University",
+          "city": "Pittsburgh, PA",
+          "country": "USA"
+        },
+        {
+          "name": "University of California",
+          "city": "Santa Barbara, CA",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [
+        {
+          "country": "Norway",
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2004/press-release/",
+          "evidence": "노벨 공식 보도자료에 citizen으로 명시. 수상 발표 당시 자료이며 현재 시민권을 뜻하지 않음.",
+          "sourcePeriod": "수상 발표 당시 공식 자료",
+          "additionalSources": [
+            "https://www.nobelprize.org/prizes/economic-sciences/2004/press-release/"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "institution": "Carnegie Mellon University",
+          "degree": "PhD",
+          "year": 1973,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2004/press-release/",
+          "evidence": "노벨위원회 2004년 공식 보도자료의 수상자 약력에 1973년 박사학위와 기관 명시.",
+          "institutionOriginal": "Carnegie Mellon University"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/786",
+        "https://www.nobelprize.org/prizes/economic-sciences/2004/kydland/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "799",
+      "name": "Robert J. Aumann",
+      "awardYear": 2005,
+      "birthDate": "1930-06-08",
+      "birthYear": 1930,
+      "birthPlaceCountry": "Germany",
+      "birthCountryNow": "Germany",
+      "awardDate": "2005-10-10",
+      "ageAtAward": 75,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "University of Jerusalem, Center for RationalityHebrew",
+          "city": "Jerusalem",
+          "country": "Israel"
+        }
+      ],
+      "citizenships": [
+        {
+          "country": "Israel",
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2005/press-release/",
+          "evidence": "노벨 공식 보도자료에 citizen으로 명시. 수상 발표 당시 자료이며 현재 시민권을 뜻하지 않음.",
+          "sourcePeriod": "수상 발표 당시 공식 자료",
+          "additionalSources": [
+            "https://www.nobelprize.org/prizes/economic-sciences/2005/press-release/"
+          ]
+        },
+        {
+          "country": "United States",
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2005/press-release/",
+          "evidence": "노벨 공식 보도자료에 citizen으로 명시. 수상 발표 당시 자료이며 현재 시민권을 뜻하지 않음.",
+          "sourcePeriod": "수상 발표 당시 공식 자료",
+          "additionalSources": [
+            "https://www.nobelprize.org/prizes/economic-sciences/2005/press-release/"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "institution": "Massachusetts Institute of Technology",
+          "degree": "PhD",
+          "year": 1955,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2005/press-release/",
+          "evidence": "노벨위원회 2005년 공식 보도자료의 수상자 약력에 1955년 박사학위와 기관 명시.",
+          "institutionOriginal": "Massachusetts Institute of Technology"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/799",
+        "https://www.nobelprize.org/prizes/economic-sciences/2005/aumann/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "800",
+      "name": "Thomas C. Schelling",
+      "awardYear": 2005,
+      "birthDate": "1921-04-14",
+      "birthYear": 1921,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "2005-10-10",
+      "ageAtAward": 84,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "University of Maryland, Department of Economics and School of Public Policy",
+          "city": "College Park, MD",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [
+        {
+          "country": "United States",
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2005/press-release/",
+          "evidence": "노벨 공식 보도자료에 citizen으로 명시. 수상 발표 당시 자료이며 현재 시민권을 뜻하지 않음.",
+          "sourcePeriod": "수상 발표 당시 공식 자료",
+          "additionalSources": [
+            "https://www.nobelprize.org/prizes/economic-sciences/2005/press-release/"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "institution": "Harvard University",
+          "degree": "PhD",
+          "year": 1951,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2005/press-release/",
+          "evidence": "노벨위원회 2005년 공식 보도자료의 수상자 약력에 1951년 박사학위와 기관 명시.",
+          "institutionOriginal": "Harvard University"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/800",
+        "https://www.nobelprize.org/prizes/economic-sciences/2005/schelling/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "807",
+      "name": "Edmund S. Phelps",
+      "awardYear": 2006,
+      "birthDate": "1933-07-26",
+      "birthYear": 1933,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "2006-10-09",
+      "ageAtAward": 73,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Columbia University",
+          "city": "New York, NY",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [
+        {
+          "country": "United States",
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2006/press-release/",
+          "evidence": "노벨 공식 보도자료에 citizen으로 명시. 수상 발표 당시 자료이며 현재 시민권을 뜻하지 않음.",
+          "sourcePeriod": "수상 발표 당시 공식 자료",
+          "additionalSources": [
+            "https://www.nobelprize.org/prizes/economic-sciences/2006/press-release/"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "institution": "Yale University",
+          "degree": "PhD",
+          "year": 1959,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2006/press-release/",
+          "evidence": "노벨위원회 2006년 공식 보도자료의 수상자 약력에 1959년 박사학위와 기관 명시.",
+          "institutionOriginal": "Yale University"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/807",
+        "https://www.nobelprize.org/prizes/economic-sciences/2006/phelps/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "821",
+      "name": "Eric S. Maskin",
+      "awardYear": 2007,
+      "birthDate": "1950-12-12",
+      "birthYear": 1950,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "2007-10-15",
+      "ageAtAward": 56,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Institute for Advanced Study",
+          "city": "Princeton, NJ",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [
+        {
+          "country": "United States",
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2007/press-release/",
+          "evidence": "노벨 공식 보도자료에 citizen으로 명시. 수상 발표 당시 자료이며 현재 시민권을 뜻하지 않음.",
+          "sourcePeriod": "수상 발표 당시 공식 자료",
+          "additionalSources": [
+            "https://www.nobelprize.org/prizes/economic-sciences/2007/press-release/"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "institution": "Harvard University",
+          "degree": "PhD",
+          "year": 1976,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2007/press-release/",
+          "evidence": "노벨위원회 2007년 공식 보도자료의 수상자 약력에 1976년 박사학위와 기관 명시.",
+          "institutionOriginal": "Harvard University"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/821",
+        "https://www.nobelprize.org/prizes/economic-sciences/2007/maskin/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "820",
+      "name": "Leonid Hurwicz",
+      "awardYear": 2007,
+      "birthDate": "1917-08-21",
+      "birthYear": 1917,
+      "birthPlaceCountry": "Russia",
+      "birthCountryNow": "Russia",
+      "awardDate": "2007-10-15",
+      "ageAtAward": 90,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "University of Minnesota",
+          "city": "Minneapolis, MN",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [
+        {
+          "country": "United States",
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2007/press-release/",
+          "evidence": "공식 보도자료에 US citizen 명시.",
+          "sourcePeriod": "수상 발표 당시 공식 자료",
+          "additionalSources": [
+            "https://www.nobelprize.org/prizes/economic-sciences/2007/press-release/"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "institution": "University of Warsaw",
+          "degree": "Law degree",
+          "year": 1938,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2007/hurwicz/biographical/",
+          "evidence": "노벨 공식 약력에 1938년 Warsaw University 법학 학위 명시. 학위 단계는 이 자료만으로 확정하지 않음.",
+          "institutionOriginal": "University of Warsaw"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/820",
+        "https://www.nobelprize.org/prizes/economic-sciences/2007/hurwicz/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "법학학위 확인. 노벨 약력에 없는 박사학위를 추정하여 추가하지 않음. Law degree는 박사 통계에 포함하지 말 것."
+      ]
+    },
+    {
+      "id": "822",
+      "name": "Roger B. Myerson",
+      "awardYear": 2007,
+      "birthDate": "1951-03-29",
+      "birthYear": 1951,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "2007-10-15",
+      "ageAtAward": 56,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "University of Chicago",
+          "city": "Chicago, IL",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [
+        {
+          "country": "United States",
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2007/press-release/",
+          "evidence": "노벨 공식 보도자료에 citizen으로 명시. 수상 발표 당시 자료이며 현재 시민권을 뜻하지 않음.",
+          "sourcePeriod": "수상 발표 당시 공식 자료",
+          "additionalSources": [
+            "https://www.nobelprize.org/prizes/economic-sciences/2007/press-release/"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "institution": "Harvard University",
+          "degree": "PhD",
+          "year": 1976,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2007/press-release/",
+          "evidence": "노벨위원회 2007년 공식 보도자료의 수상자 약력에 1976년 박사학위와 기관 명시.",
+          "institutionOriginal": "Harvard University"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/822",
+        "https://www.nobelprize.org/prizes/economic-sciences/2007/myerson/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "834",
+      "name": "Paul Krugman",
+      "awardYear": 2008,
+      "birthDate": "1953-02-28",
+      "birthYear": 1953,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "2008-10-13",
+      "ageAtAward": 55,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Princeton University",
+          "city": "Princeton, NJ",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [
+        {
+          "country": "United States",
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2008/press-release/",
+          "evidence": "노벨 공식 보도자료에 citizen으로 명시. 수상 발표 당시 자료이며 현재 시민권을 뜻하지 않음.",
+          "sourcePeriod": "수상 발표 당시 공식 자료",
+          "additionalSources": [
+            "https://www.nobelprize.org/prizes/economic-sciences/2008/press-release/"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "institution": "Massachusetts Institute of Technology",
+          "degree": "PhD",
+          "year": 1977,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2008/press-release/",
+          "evidence": "노벨위원회 2008년 공식 보도자료의 수상자 약력에 1977년 박사학위와 기관 명시.",
+          "institutionOriginal": "Massachusetts Institute of Technology"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/834",
+        "https://www.nobelprize.org/prizes/economic-sciences/2008/krugman/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "846",
+      "name": "Elinor Ostrom",
+      "awardYear": 2009,
+      "birthDate": "1933-08-07",
+      "birthYear": 1933,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "2009-10-12",
+      "ageAtAward": 76,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Indiana University",
+          "city": "Bloomington, IN",
+          "country": "USA"
+        },
+        {
+          "name": "Arizona State University",
+          "city": "Tempe, AZ",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [
+        {
+          "country": "United States",
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2009/press-release/",
+          "evidence": "노벨 공식 보도자료에 citizen으로 명시. 수상 발표 당시 자료이며 현재 시민권을 뜻하지 않음.",
+          "sourcePeriod": "수상 발표 당시 공식 자료",
+          "additionalSources": [
+            "https://www.nobelprize.org/prizes/economic-sciences/2009/press-release/"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "institution": "University of California, Los Angeles",
+          "degree": "PhD",
+          "year": 1965,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2009/press-release/",
+          "evidence": "노벨위원회 2009년 공식 보도자료의 수상자 약력에 1965년 박사학위와 기관 명시.",
+          "institutionOriginal": "University of California, Los Angeles"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/846",
+        "https://www.nobelprize.org/prizes/economic-sciences/2009/ostrom/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "847",
+      "name": "Oliver E. Williamson",
+      "awardYear": 2009,
+      "birthDate": "1932-09-27",
+      "birthYear": 1932,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "2009-10-12",
+      "ageAtAward": 77,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "University of California",
+          "city": "Berkeley, CA",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [
+        {
+          "country": "United States",
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2009/press-release/",
+          "evidence": "노벨 공식 보도자료에 citizen으로 명시. 수상 발표 당시 자료이며 현재 시민권을 뜻하지 않음.",
+          "sourcePeriod": "수상 발표 당시 공식 자료",
+          "additionalSources": [
+            "https://www.nobelprize.org/prizes/economic-sciences/2009/press-release/"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "institution": "Carnegie Mellon University",
+          "degree": "PhD",
+          "year": 1963,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2009/press-release/",
+          "evidence": "노벨위원회 2009년 공식 보도자료의 수상자 약력에 1963년 박사학위와 기관 명시.",
+          "institutionOriginal": "Carnegie Mellon University"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/847",
+        "https://www.nobelprize.org/prizes/economic-sciences/2009/williamson/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "858",
+      "name": "Christopher A. Pissarides",
+      "awardYear": 2010,
+      "birthDate": "1948-02-20",
+      "birthYear": 1948,
+      "birthPlaceCountry": "Cyprus",
+      "birthCountryNow": "Cyprus",
+      "awardDate": "2010-10-11",
+      "ageAtAward": 62,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "London School of Economics and Political Science",
+          "city": "London",
+          "country": "United Kingdom"
+        }
+      ],
+      "citizenships": [
+        {
+          "country": "United Kingdom",
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2010/press-release/",
+          "evidence": "노벨 공식 보도자료에 citizen으로 명시. 수상 발표 당시 자료이며 현재 시민권을 뜻하지 않음.",
+          "sourcePeriod": "수상 발표 당시 공식 자료",
+          "additionalSources": [
+            "https://www.nobelprize.org/prizes/economic-sciences/2010/press-release/"
+          ]
+        },
+        {
+          "country": "Cyprus",
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2010/press-release/",
+          "evidence": "노벨 공식 보도자료에 citizen으로 명시. 수상 발표 당시 자료이며 현재 시민권을 뜻하지 않음.",
+          "sourcePeriod": "수상 발표 당시 공식 자료",
+          "additionalSources": [
+            "https://www.nobelprize.org/prizes/economic-sciences/2010/press-release/"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "institution": "London School of Economics and Political Science",
+          "degree": "PhD",
+          "year": 1973,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2010/press-release/",
+          "evidence": "노벨위원회 2010년 공식 보도자료의 수상자 약력에 1973년 박사학위와 기관 명시.",
+          "institutionOriginal": "London School of Economics and Political Science"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/858",
+        "https://www.nobelprize.org/prizes/economic-sciences/2010/pissarides/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "857",
+      "name": "Dale T. Mortensen",
+      "awardYear": 2010,
+      "birthDate": "1939-02-02",
+      "birthYear": 1939,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "2010-10-11",
+      "ageAtAward": 71,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Northwestern University",
+          "city": "Evanston, IL",
+          "country": "USA"
+        },
+        {
+          "name": "Aarhus University",
+          "city": "Aarhus",
+          "country": "Denmark"
+        }
+      ],
+      "citizenships": [
+        {
+          "country": "United States",
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2010/press-release/",
+          "evidence": "노벨 공식 보도자료에 citizen으로 명시. 수상 발표 당시 자료이며 현재 시민권을 뜻하지 않음.",
+          "sourcePeriod": "수상 발표 당시 공식 자료",
+          "additionalSources": [
+            "https://www.nobelprize.org/prizes/economic-sciences/2010/press-release/"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "institution": "Carnegie Mellon University",
+          "degree": "PhD",
+          "year": 1967,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2010/press-release/",
+          "evidence": "노벨위원회 2010년 공식 보도자료의 수상자 약력에 1967년 박사학위와 기관 명시.",
+          "institutionOriginal": "Carnegie Mellon University"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/857",
+        "https://www.nobelprize.org/prizes/economic-sciences/2010/mortensen/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "856",
+      "name": "Peter A. Diamond",
+      "awardYear": 2010,
+      "birthDate": "1940-04-29",
+      "birthYear": 1940,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "2010-10-11",
+      "ageAtAward": 70,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Massachusetts Institute of Technology (MIT)",
+          "city": "Cambridge, MA",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [
+        {
+          "country": "United States",
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2010/press-release/",
+          "evidence": "노벨 공식 보도자료에 citizen으로 명시. 수상 발표 당시 자료이며 현재 시민권을 뜻하지 않음.",
+          "sourcePeriod": "수상 발표 당시 공식 자료",
+          "additionalSources": [
+            "https://www.nobelprize.org/prizes/economic-sciences/2010/press-release/"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "institution": "Massachusetts Institute of Technology",
+          "degree": "PhD",
+          "year": 1963,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2010/press-release/",
+          "evidence": "노벨위원회 2010년 공식 보도자료의 수상자 약력에 1963년 박사학위와 기관 명시.",
+          "institutionOriginal": "Massachusetts Institute of Technology"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/856",
+        "https://www.nobelprize.org/prizes/economic-sciences/2010/diamond/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "873",
+      "name": "Christopher A. Sims",
+      "awardYear": 2011,
+      "birthDate": "1942-10-21",
+      "birthYear": 1942,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "2011-10-10",
+      "ageAtAward": 68,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Princeton University",
+          "city": "Princeton, NJ",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [
+        {
+          "country": "United States",
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2011/press-release/",
+          "evidence": "노벨 공식 보도자료에 citizen으로 명시. 수상 발표 당시 자료이며 현재 시민권을 뜻하지 않음.",
+          "sourcePeriod": "수상 발표 당시 공식 자료",
+          "additionalSources": [
+            "https://www.nobelprize.org/prizes/economic-sciences/2011/press-release/"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "institution": "Harvard University",
+          "degree": "PhD",
+          "year": 1968,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2011/press-release/",
+          "evidence": "노벨위원회 2011년 공식 보도자료의 수상자 약력에 1968년 박사학위와 기관 명시.",
+          "institutionOriginal": "Harvard University"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/873",
+        "https://www.nobelprize.org/prizes/economic-sciences/2011/sims/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "872",
+      "name": "Thomas J. Sargent",
+      "awardYear": 2011,
+      "birthDate": "1943-07-19",
+      "birthYear": 1943,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "2011-10-10",
+      "ageAtAward": 68,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "New York University",
+          "city": "New York, NY",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [
+        {
+          "country": "United States",
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2011/press-release/",
+          "evidence": "노벨 공식 보도자료에 citizen으로 명시. 수상 발표 당시 자료이며 현재 시민권을 뜻하지 않음.",
+          "sourcePeriod": "수상 발표 당시 공식 자료",
+          "additionalSources": [
+            "https://www.nobelprize.org/prizes/economic-sciences/2011/press-release/"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "institution": "Harvard University",
+          "degree": "PhD",
+          "year": 1968,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2011/press-release/",
+          "evidence": "노벨위원회 2011년 공식 보도자료의 수상자 약력에 1968년 박사학위와 기관 명시.",
+          "institutionOriginal": "Harvard University"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/872",
+        "https://www.nobelprize.org/prizes/economic-sciences/2011/sargent/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "882",
+      "name": "Alvin E. Roth",
+      "awardYear": 2012,
+      "birthDate": "1951-12-18",
+      "birthYear": 1951,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "2012-10-15",
+      "ageAtAward": 60,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Harvard University",
+          "city": "Cambridge, MA",
+          "country": "USA"
+        },
+        {
+          "name": "Harvard Business School",
+          "city": "Boston, MA",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [
+        {
+          "country": "United States",
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2012/press-release/",
+          "evidence": "노벨 공식 보도자료에 citizen으로 명시. 수상 발표 당시 자료이며 현재 시민권을 뜻하지 않음.",
+          "sourcePeriod": "수상 발표 당시 공식 자료",
+          "additionalSources": [
+            "https://www.nobelprize.org/prizes/economic-sciences/2012/press-release/"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "institution": "Stanford University",
+          "degree": "PhD",
+          "year": 1974,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2012/press-release/",
+          "evidence": "노벨위원회 2012년 공식 보도자료의 수상자 약력에 1974년 박사학위와 기관 명시.",
+          "institutionOriginal": "Stanford University"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/882",
+        "https://www.nobelprize.org/prizes/economic-sciences/2012/roth/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "883",
+      "name": "Lloyd S. Shapley",
+      "awardYear": 2012,
+      "birthDate": "1923-06-02",
+      "birthYear": 1923,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "2012-10-15",
+      "ageAtAward": 89,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "University of California",
+          "city": "Los Angeles, CA",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [
+        {
+          "country": "United States",
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2012/press-release/",
+          "evidence": "노벨 공식 보도자료에 citizen으로 명시. 수상 발표 당시 자료이며 현재 시민권을 뜻하지 않음.",
+          "sourcePeriod": "수상 발표 당시 공식 자료",
+          "additionalSources": [
+            "https://www.nobelprize.org/prizes/economic-sciences/2012/press-release/"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "institution": "Princeton University",
+          "degree": "PhD",
+          "year": 1953,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2012/press-release/",
+          "evidence": "노벨위원회 2012년 공식 보도자료의 수상자 약력에 1953년 박사학위와 기관 명시.",
+          "institutionOriginal": "Princeton University"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/883",
+        "https://www.nobelprize.org/prizes/economic-sciences/2012/shapley/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "894",
+      "name": "Eugene F. Fama",
+      "awardYear": 2013,
+      "birthDate": "1939-02-14",
+      "birthYear": 1939,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "2013-10-14",
+      "ageAtAward": 74,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "University of Chicago",
+          "city": "Chicago, IL",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [
+        {
+          "country": "United States",
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2013/press-release/",
+          "evidence": "노벨 공식 보도자료에 citizen으로 명시. 수상 발표 당시 자료이며 현재 시민권을 뜻하지 않음.",
+          "sourcePeriod": "수상 발표 당시 공식 자료",
+          "additionalSources": [
+            "https://www.nobelprize.org/prizes/economic-sciences/2013/press-release/"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "institution": "University of Chicago",
+          "degree": "PhD",
+          "year": 1964,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2013/press-release/",
+          "evidence": "노벨위원회 2013년 공식 보도자료의 수상자 약력에 1964년 박사학위와 기관 명시.",
+          "institutionOriginal": "University of Chicago"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/894",
+        "https://www.nobelprize.org/prizes/economic-sciences/2013/fama/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "895",
+      "name": "Lars Peter Hansen",
+      "awardYear": 2013,
+      "birthDate": "1952-10-26",
+      "birthYear": 1952,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "2013-10-14",
+      "ageAtAward": 60,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "University of Chicago",
+          "city": "Chicago, IL",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [
+        {
+          "country": "United States",
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2013/press-release/",
+          "evidence": "노벨 공식 보도자료에 citizen으로 명시. 수상 발표 당시 자료이며 현재 시민권을 뜻하지 않음.",
+          "sourcePeriod": "수상 발표 당시 공식 자료",
+          "additionalSources": [
+            "https://www.nobelprize.org/prizes/economic-sciences/2013/press-release/"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "institution": "University of Minnesota",
+          "degree": "PhD",
+          "year": 1978,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2013/press-release/",
+          "evidence": "노벨위원회 2013년 공식 보도자료의 수상자 약력에 1978년 박사학위와 기관 명시.",
+          "institutionOriginal": "University of Minnesota"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/895",
+        "https://www.nobelprize.org/prizes/economic-sciences/2013/hansen/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "896",
+      "name": "Robert J. Shiller",
+      "awardYear": 2013,
+      "birthDate": "1946-03-29",
+      "birthYear": 1946,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "2013-10-14",
+      "ageAtAward": 67,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Yale University",
+          "city": "New Haven, CT",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [
+        {
+          "country": "United States",
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2013/press-release/",
+          "evidence": "노벨 공식 보도자료에 citizen으로 명시. 수상 발표 당시 자료이며 현재 시민권을 뜻하지 않음.",
+          "sourcePeriod": "수상 발표 당시 공식 자료",
+          "additionalSources": [
+            "https://www.nobelprize.org/prizes/economic-sciences/2013/press-release/"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "institution": "Massachusetts Institute of Technology",
+          "degree": "PhD",
+          "year": 1972,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2013/press-release/",
+          "evidence": "노벨위원회 2013년 공식 보도자료의 수상자 약력에 1972년 박사학위와 기관 명시.",
+          "institutionOriginal": "Massachusetts Institute of Technology"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/896",
+        "https://www.nobelprize.org/prizes/economic-sciences/2013/shiller/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "915",
+      "name": "Jean Tirole",
+      "awardYear": 2014,
+      "birthDate": "1953-08-09",
+      "birthYear": 1953,
+      "birthPlaceCountry": "France",
+      "birthCountryNow": "France",
+      "awardDate": "2014-10-13",
+      "ageAtAward": 61,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Toulouse School of Economics (TSE)",
+          "city": "Toulouse",
+          "country": "France"
+        }
+      ],
+      "citizenships": [
+        {
+          "country": "France",
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2014/press-release/",
+          "evidence": "노벨 공식 보도자료에 citizen으로 명시. 수상 발표 당시 자료이며 현재 시민권을 뜻하지 않음.",
+          "sourcePeriod": "수상 발표 당시 공식 자료",
+          "additionalSources": [
+            "https://www.nobelprize.org/prizes/economic-sciences/2014/press-release/"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "institution": "Massachusetts Institute of Technology",
+          "degree": "PhD",
+          "year": 1981,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2014/press-release/",
+          "evidence": "노벨위원회 2014년 공식 보도자료의 수상자 약력에 1981년 박사학위와 기관 명시.",
+          "institutionOriginal": "Massachusetts Institute of Technology"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/915",
+        "https://www.nobelprize.org/prizes/economic-sciences/2014/tirole/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "926",
+      "name": "Angus Deaton",
+      "awardYear": 2015,
+      "birthDate": "1945-10-19",
+      "birthYear": 1945,
+      "birthPlaceCountry": "Scotland",
+      "birthCountryNow": "Scotland",
+      "awardDate": "2015-10-12",
+      "ageAtAward": 69,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Princeton University",
+          "city": "Princeton, NJ",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [
+        {
+          "country": "United Kingdom",
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2015/press-release/",
+          "evidence": "노벨 공식 보도자료에 citizen으로 명시. 수상 발표 당시 자료이며 현재 시민권을 뜻하지 않음.",
+          "sourcePeriod": "수상 발표 당시 공식 자료",
+          "additionalSources": [
+            "https://www.nobelprize.org/prizes/economic-sciences/2015/press-release/"
+          ]
+        },
+        {
+          "country": "United States",
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2015/press-release/",
+          "evidence": "노벨 공식 보도자료에 citizen으로 명시. 수상 발표 당시 자료이며 현재 시민권을 뜻하지 않음.",
+          "sourcePeriod": "수상 발표 당시 공식 자료",
+          "additionalSources": [
+            "https://www.nobelprize.org/prizes/economic-sciences/2015/press-release/"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "institution": "University of Cambridge",
+          "degree": "PhD",
+          "year": 1974,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2015/press-release/",
+          "evidence": "노벨위원회 2015년 공식 보도자료의 수상자 약력에 1974년 박사학위와 기관 명시.",
+          "institutionOriginal": "University of Cambridge"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/926",
+        "https://www.nobelprize.org/prizes/economic-sciences/2015/deaton/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "936",
+      "name": "Bengt Holmström",
+      "awardYear": 2016,
+      "birthDate": "1949-04-18",
+      "birthYear": 1949,
+      "birthPlaceCountry": "Finland",
+      "birthCountryNow": "Finland",
+      "awardDate": "2016-10-10",
+      "ageAtAward": 67,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Massachusetts Institute of Technology (MIT)",
+          "city": "Cambridge, MA",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "Stanford University",
+          "degree": "PhD",
+          "year": 1978,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2016/press-release/",
+          "evidence": "노벨위원회 2016년 공식 보도자료의 수상자 약력에 1978년 박사학위와 기관 명시.",
+          "institutionOriginal": "Stanford University"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/936",
+        "https://www.nobelprize.org/prizes/economic-sciences/2016/holmstrom/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "935",
+      "name": "Oliver Hart",
+      "awardYear": 2016,
+      "birthDate": "1948-10-09",
+      "birthYear": 1948,
+      "birthPlaceCountry": "United Kingdom",
+      "birthCountryNow": "United Kingdom",
+      "awardDate": "2016-10-10",
+      "ageAtAward": 68,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Harvard University",
+          "city": "Cambridge, MA",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "Princeton University",
+          "degree": "PhD",
+          "year": 1974,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2016/press-release/",
+          "evidence": "노벨위원회 2016년 공식 보도자료의 수상자 약력에 1974년 박사학위와 기관 명시.",
+          "institutionOriginal": "Princeton University"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/935",
+        "https://www.nobelprize.org/prizes/economic-sciences/2016/hart/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "949",
+      "name": "Richard H. Thaler",
+      "awardYear": 2017,
+      "birthDate": "1945-09-12",
+      "birthYear": 1945,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "2017-10-09",
+      "ageAtAward": 72,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "University of Chicago",
+          "city": "Chicago, IL",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "University of Rochester",
+          "degree": "PhD",
+          "year": 1974,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2017/press-release/",
+          "evidence": "노벨위원회 2017년 공식 보도자료의 수상자 약력에 1974년 박사학위와 기관 명시.",
+          "institutionOriginal": "University of Rochester"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/949",
+        "https://www.nobelprize.org/prizes/economic-sciences/2017/thaler/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "969",
+      "name": "Paul M. Romer",
+      "awardYear": 2018,
+      "birthDate": "1955-00-00",
+      "birthYear": 1955,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "2018-10-01",
+      "ageAtAward": null,
+      "ageAtAwardRange": [
+        62,
+        63
+      ],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "NYU Stern School of Business",
+          "city": "New York, NY",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "University of Chicago",
+          "degree": "PhD",
+          "year": 1983,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2018/press-release/",
+          "evidence": "노벨위원회 2018년 공식 보도자료의 수상자 약력에 1983년 박사학위와 기관 명시.",
+          "institutionOriginal": "University of Chicago"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/969",
+        "https://www.nobelprize.org/prizes/economic-sciences/2018/romer/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "공식 API가 출생 연도만 제공하므로 정확한 발표 당시 만 나이는 미확인입니다. 나이 범위는 가능한 만 나이의 최솟값·최댓값입니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "968",
+      "name": "William D. Nordhaus",
+      "awardYear": 2018,
+      "birthDate": "1941-05-31",
+      "birthYear": 1941,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "2018-10-01",
+      "ageAtAward": 77,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Yale University",
+          "city": "New Haven, CT",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "Massachusetts Institute of Technology",
+          "degree": "PhD",
+          "year": 1967,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2018/press-release/",
+          "evidence": "노벨위원회 2018년 공식 보도자료의 수상자 약력에 1967년 박사학위와 기관 명시.",
+          "institutionOriginal": "Massachusetts Institute of Technology"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/968",
+        "https://www.nobelprize.org/prizes/economic-sciences/2018/nordhaus/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "982",
+      "name": "Abhijit Banerjee",
+      "awardYear": 2019,
+      "birthDate": "1961-02-21",
+      "birthYear": 1961,
+      "birthPlaceCountry": "India",
+      "birthCountryNow": "India",
+      "awardDate": "2019-10-14",
+      "ageAtAward": 58,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Massachusetts Institute of Technology (MIT)",
+          "city": "Cambridge, MA",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "Harvard University",
+          "degree": "PhD",
+          "year": 1988,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2019/press-release/",
+          "evidence": "노벨위원회 2019년 공식 보도자료의 수상자 약력에 1988년 박사학위와 기관 명시.",
+          "institutionOriginal": "Harvard University"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/982",
+        "https://www.nobelprize.org/prizes/economic-sciences/2019/banerjee/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "983",
+      "name": "Esther Duflo",
+      "awardYear": 2019,
+      "birthDate": "1972-10-25",
+      "birthYear": 1972,
+      "birthPlaceCountry": "France",
+      "birthCountryNow": "France",
+      "awardDate": "2019-10-14",
+      "ageAtAward": 46,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Massachusetts Institute of Technology (MIT)",
+          "city": "Cambridge, MA",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "Massachusetts Institute of Technology",
+          "degree": "PhD",
+          "year": 1999,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2019/press-release/",
+          "evidence": "노벨위원회 2019년 공식 보도자료의 수상자 약력에 1999년 박사학위와 기관 명시.",
+          "institutionOriginal": "Massachusetts Institute of Technology"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/983",
+        "https://www.nobelprize.org/prizes/economic-sciences/2019/duflo/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "984",
+      "name": "Michael Kremer",
+      "awardYear": 2019,
+      "birthDate": "1964-11-12",
+      "birthYear": 1964,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "2019-10-14",
+      "ageAtAward": 54,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Harvard University",
+          "city": "Cambridge, MA",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "Harvard University",
+          "degree": "PhD",
+          "year": 1992,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2019/press-release/",
+          "evidence": "노벨위원회 2019년 공식 보도자료의 수상자 약력에 1992년 박사학위와 기관 명시.",
+          "institutionOriginal": "Harvard University"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/984",
+        "https://www.nobelprize.org/prizes/economic-sciences/2019/kremer/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "995",
+      "name": "Paul R. Milgrom",
+      "awardYear": 2020,
+      "birthDate": "1948-04-20",
+      "birthYear": 1948,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "2020-10-12",
+      "ageAtAward": 72,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Stanford University",
+          "city": "Stanford, CA",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "Stanford University",
+          "degree": "PhD",
+          "year": 1979,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2020/press-release/",
+          "evidence": "노벨위원회 2020년 공식 보도자료의 수상자 약력에 1979년 박사학위와 기관 명시.",
+          "institutionOriginal": "Stanford University"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/995",
+        "https://www.nobelprize.org/prizes/economic-sciences/2020/milgrom/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "996",
+      "name": "Robert B. Wilson",
+      "awardYear": 2020,
+      "birthDate": "1937-05-16",
+      "birthYear": 1937,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "2020-10-12",
+      "ageAtAward": 83,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Stanford University",
+          "city": "Stanford, CA",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "Harvard University",
+          "degree": "DBA",
+          "year": 1963,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2020/press-release/",
+          "evidence": "노벨위원회 2020년 공식 보도자료의 수상자 약력에 1963년 박사학위와 기관 명시.",
+          "institutionOriginal": "Harvard University"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/996",
+        "https://www.nobelprize.org/prizes/economic-sciences/2020/wilson/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "1007",
+      "name": "David Card",
+      "awardYear": 2021,
+      "birthDate": "1956-00-00",
+      "birthYear": 1956,
+      "birthPlaceCountry": "Canada",
+      "birthCountryNow": "Canada",
+      "awardDate": "2021-10-11",
+      "ageAtAward": null,
+      "ageAtAwardRange": [
+        64,
+        65
+      ],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "University of California",
+          "city": "Berkeley, CA",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "Princeton University",
+          "degree": "PhD",
+          "year": 1983,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2021/press-release/",
+          "evidence": "노벨위원회 2021년 공식 보도자료의 수상자 약력에 1983년 박사학위와 기관 명시.",
+          "institutionOriginal": "Princeton University"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/1007",
+        "https://www.nobelprize.org/prizes/economic-sciences/2021/card/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "공식 API가 출생 연도만 제공하므로 정확한 발표 당시 만 나이는 미확인입니다. 나이 범위는 가능한 만 나이의 최솟값·최댓값입니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "1009",
+      "name": "Guido W. Imbens",
+      "awardYear": 2021,
+      "birthDate": "1963-09-03",
+      "birthYear": 1963,
+      "birthPlaceCountry": "the Netherlands",
+      "birthCountryNow": "the Netherlands",
+      "awardDate": "2021-10-11",
+      "ageAtAward": 58,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Stanford University",
+          "city": "Stanford, CA",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "Brown University",
+          "degree": "PhD",
+          "year": 1991,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2021/press-release/",
+          "evidence": "노벨위원회 2021년 공식 보도자료의 수상자 약력에 1991년 박사학위와 기관 명시.",
+          "institutionOriginal": "Brown University"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/1009",
+        "https://www.nobelprize.org/prizes/economic-sciences/2021/imbens/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "1008",
+      "name": "Joshua D. Angrist",
+      "awardYear": 2021,
+      "birthDate": "1960-09-18",
+      "birthYear": 1960,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "2021-10-11",
+      "ageAtAward": 61,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Massachusetts Institute of Technology (MIT)",
+          "city": "Cambridge, MA",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "Princeton University",
+          "degree": "PhD",
+          "year": 1989,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2021/press-release/",
+          "evidence": "노벨위원회 2021년 공식 보도자료의 수상자 약력에 1989년 박사학위와 기관 명시.",
+          "institutionOriginal": "Princeton University"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/1008",
+        "https://www.nobelprize.org/prizes/economic-sciences/2021/angrist/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "1021",
+      "name": "Ben Bernanke",
+      "awardYear": 2022,
+      "birthDate": "1953-12-13",
+      "birthYear": 1953,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "2011-10-10",
+      "ageAtAward": 57,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "The Brookings Institution",
+          "city": "Washington, D.C.",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "Massachusetts Institute of Technology",
+          "degree": "PhD",
+          "year": 1979,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2022/press-release/",
+          "evidence": "노벨위원회 2022년 공식 보도자료의 수상자 약력에 1979년 박사학위와 기관 명시.",
+          "institutionOriginal": "Massachusetts Institute of Technology"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/1021",
+        "https://www.nobelprize.org/prizes/economic-sciences/2022/bernanke/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "1022",
+      "name": "Douglas Diamond",
+      "awardYear": 2022,
+      "birthDate": "1953-10-25",
+      "birthYear": 1953,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "2011-10-10",
+      "ageAtAward": 57,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "University of Chicago",
+          "city": "Chicago, IL",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "Yale University",
+          "degree": "PhD",
+          "year": 1980,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2022/press-release/",
+          "evidence": "노벨위원회 2022년 공식 보도자료의 수상자 약력에 1980년 박사학위와 기관 명시.",
+          "institutionOriginal": "Yale University"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/1022",
+        "https://www.nobelprize.org/prizes/economic-sciences/2022/diamond/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "1023",
+      "name": "Philip Dybvig",
+      "awardYear": 2022,
+      "birthDate": "1955-05-22",
+      "birthYear": 1955,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "2011-10-10",
+      "ageAtAward": 56,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Washington University",
+          "city": "St. Louis, MO",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "Yale University",
+          "degree": "PhD",
+          "year": 1979,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2022/press-release/",
+          "evidence": "노벨위원회 2022년 공식 보도자료의 수상자 약력에 1979년 박사학위와 기관 명시.",
+          "institutionOriginal": "Yale University"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/1023",
+        "https://www.nobelprize.org/prizes/economic-sciences/2022/dybvig/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "1034",
+      "name": "Claudia Goldin",
+      "awardYear": 2023,
+      "birthDate": "1946-05-14",
+      "birthYear": 1946,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "2023-10-09",
+      "ageAtAward": 77,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Harvard University",
+          "city": "Cambridge, MA",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "University of Chicago",
+          "degree": "PhD",
+          "year": 1972,
+          "sourceUrl": "https://www.nobelprize.org/prizes/economic-sciences/2023/press-release/",
+          "evidence": "노벨위원회 2023년 공식 보도자료의 수상자 약력에 1972년 박사학위와 기관 명시.",
+          "institutionOriginal": "University of Chicago"
+        }
+      ],
+      "pastInstitutions": [],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/1034",
+        "https://www.nobelprize.org/prizes/economic-sciences/2023/goldin/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "노벨 공식 보도자료에서 확인한 박사학위. 학사·석사·전체 경력은 이번 기록에 포함하지 않음."
+      ]
+    },
+    {
+      "id": "1044",
+      "name": "Daron Acemoglu",
+      "awardYear": 2024,
+      "birthDate": "1967-09-03",
+      "birthYear": 1967,
+      "birthPlaceCountry": "Turkey",
+      "birthCountryNow": "Turkey",
+      "awardDate": "2024-10-14",
+      "ageAtAward": 57,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Massachusetts Institute of Technology (MIT)",
+          "city": "Cambridge, MA",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [
+        {
+          "sourceUrl": "https://economics.mit.edu/sites/default/files/2026-10/CV%20September%202026.pdf",
+          "country": "United States"
+        },
+        {
+          "sourceUrl": "https://economics.mit.edu/sites/default/files/2026-10/CV%20September%202026.pdf",
+          "country": "Türkiye"
+        }
+      ],
+      "education": [
+        {
+          "institution": "University of York",
+          "degree": "BA",
+          "sourceUrl": "https://economics.mit.edu/sites/default/files/2026-10/CV%20September%202026.pdf",
+          "year": 1989,
+          "institutionOriginal": "University of York"
+        },
+        {
+          "institution": "London School of Economics and Political Science",
+          "degree": "MSc",
+          "sourceUrl": "https://economics.mit.edu/sites/default/files/2026-10/CV%20September%202026.pdf",
+          "year": 1990,
+          "institutionOriginal": "London School of Economics and Political Science"
+        },
+        {
+          "institution": "London School of Economics and Political Science",
+          "degree": "PhD",
+          "sourceUrl": "https://economics.mit.edu/sites/default/files/2026-10/CV%20September%202026.pdf",
+          "year": 1992,
+          "institutionOriginal": "London School of Economics and Political Science"
+        }
+      ],
+      "pastInstitutions": [
+        {
+          "institution": "London School of Economics and Political Science",
+          "role": "Lecturer in Economics",
+          "sourceUrl": "https://economics.mit.edu/sites/default/files/2026-10/CV%20September%202026.pdf",
+          "to": 1993,
+          "from": 1992,
+          "institutionOriginal": "London School of Economics and Political Science"
+        }
+      ],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/1044",
+        "https://www.nobelprize.org/prizes/economic-sciences/2024/acemoglu/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "2026년 9월 본인 CV의 NATIONALITY 명시. 국적 취득일과 수상 당시 국적 전체 이력은 미검증. MIT의 1993년 이후 재직은 현 소속 이력으로 별도 집계해야 하며 여기서는 전 소속 LSE만 기록."
+      ]
+    },
+    {
+      "id": "1046",
+      "name": "James A. Robinson",
+      "awardYear": 2024,
+      "birthDate": "1960-00-00",
+      "birthYear": 1960,
+      "birthPlaceCountry": null,
+      "birthCountryNow": null,
+      "awardDate": "2024-10-14",
+      "ageAtAward": null,
+      "ageAtAwardRange": [
+        63,
+        64
+      ],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "University of Chicago",
+          "city": "Chicago, IL",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [
+        {
+          "sourceUrl": "https://harris.uchicago.edu/sites/default/files/2020-01/robinsoncv2020.pdf",
+          "country": "United Kingdom"
+        },
+        {
+          "sourceUrl": "https://harris.uchicago.edu/sites/default/files/2020-01/robinsoncv2020.pdf",
+          "country": "United States"
+        }
+      ],
+      "education": [
+        {
+          "institution": "London School of Economics and Political Science",
+          "degree": "BSc (Econ)",
+          "sourceUrl": "https://harris.uchicago.edu/sites/default/files/2020-01/robinsoncv2020.pdf",
+          "year": 1982,
+          "institutionOriginal": "London School of Economics and Political Science"
+        },
+        {
+          "institution": "University of Warwick",
+          "degree": "MA",
+          "sourceUrl": "https://harris.uchicago.edu/sites/default/files/2020-01/robinsoncv2020.pdf",
+          "year": 1986,
+          "institutionOriginal": "University of Warwick"
+        },
+        {
+          "institution": "Yale University",
+          "degree": "PhD",
+          "sourceUrl": "https://harris.uchicago.edu/sites/default/files/2020-01/robinsoncv2020.pdf",
+          "year": 1993,
+          "institutionOriginal": "Yale University"
+        }
+      ],
+      "pastInstitutions": [
+        {
+          "institution": "University of Melbourne",
+          "role": "Lecturer in Economics",
+          "sourceUrl": "https://harris.uchicago.edu/sites/default/files/2020-01/robinsoncv2020.pdf",
+          "to": 1995,
+          "from": 1992,
+          "institutionOriginal": "University of Melbourne"
+        },
+        {
+          "institution": "University of Southern California",
+          "role": "Assistant Professor of Economics",
+          "sourceUrl": "https://harris.uchicago.edu/sites/default/files/2020-01/robinsoncv2020.pdf",
+          "to": 1999,
+          "from": 1995,
+          "institutionOriginal": "University of Southern California"
+        },
+        {
+          "institution": "University of California, Berkeley",
+          "role": "Assistant Professor of Political Science",
+          "sourceUrl": "https://harris.uchicago.edu/sites/default/files/2020-01/robinsoncv2020.pdf",
+          "to": 2001,
+          "from": 1999,
+          "institutionOriginal": "University of California, Berkeley"
+        },
+        {
+          "institution": "University of California, Berkeley",
+          "role": "Associate Professor of Political Science and Economics",
+          "sourceUrl": "https://harris.uchicago.edu/sites/default/files/2020-01/robinsoncv2020.pdf",
+          "to": 2004,
+          "from": 2001,
+          "institutionOriginal": "University of California, Berkeley"
+        },
+        {
+          "institution": "Harvard University",
+          "role": "Professor of Government; subsequently endowed professorships",
+          "sourceUrl": "https://harris.uchicago.edu/sites/default/files/2020-01/robinsoncv2020.pdf",
+          "to": 2015,
+          "from": 2004,
+          "institutionOriginal": "Harvard University"
+        }
+      ],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/1046",
+        "https://www.nobelprize.org/prizes/economic-sciences/2024/robinson/facts/",
+        "https://harris.uchicago.edu/sites/default/files/2020-01/robinsoncv2020.pdf"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "공식 API가 출생 연도만 제공하므로 정확한 발표 당시 만 나이는 미확인입니다. 나이 범위는 가능한 만 나이의 최솟값·최댓값입니다.",
+        "공식 API에 출생국이 없습니다.",
+        "2020년 Chicago 공식 CV의 Nationality: British, USA를 확인. 수상 당시 국적의 별도 법적 증명은 아니며 CV 기재 국적입니다.",
+        "2020년 본인 CV에 Nationality: British, USA 명시. MA·BSc는 CV 수학기간의 끝 연도를 기재했으며 졸업증명서를 별도 확인한 것은 아님. 2015년 이후 Chicago 현 소속은 과거 소속 목록에서 제외."
+      ]
+    },
+    {
+      "id": "1045",
+      "name": "Simon Johnson",
+      "awardYear": 2024,
+      "birthDate": "1963-00-00",
+      "birthYear": 1963,
+      "birthPlaceCountry": "United Kingdom",
+      "birthCountryNow": "United Kingdom",
+      "awardDate": "2024-10-14",
+      "ageAtAward": null,
+      "ageAtAwardRange": [
+        60,
+        61
+      ],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Massachusetts Institute of Technology (MIT)",
+          "city": "Cambridge, MA",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [
+        {
+          "country": "United States",
+          "sourceUrl": "https://mitsloan.mit.edu/faculty/directory/simon-johnson"
+        }
+      ],
+      "education": [
+        {
+          "institution": "University of Oxford",
+          "degree": "BA",
+          "sourceUrl": "https://mitsloan.mit.edu/sites/default/files/faculty-cv/2022/11/29/cv-document-5847.pdf",
+          "year": 1984,
+          "institutionOriginal": "University of Oxford"
+        },
+        {
+          "institution": "University of Manchester",
+          "degree": "MA",
+          "sourceUrl": "https://mitsloan.mit.edu/sites/default/files/faculty-cv/2022/11/29/cv-document-5847.pdf",
+          "year": 1986,
+          "institutionOriginal": "University of Manchester"
+        },
+        {
+          "institution": "Massachusetts Institute of Technology",
+          "degree": "PhD",
+          "sourceUrl": "https://mitsloan.mit.edu/sites/default/files/faculty-cv/2022/11/29/cv-document-5847.pdf",
+          "year": 1989,
+          "institutionOriginal": "Massachusetts Institute of Technology"
+        }
+      ],
+      "pastInstitutions": [
+        {
+          "institution": "Harvard University",
+          "role": "Junior Scholar and Fellow",
+          "sourceUrl": "https://mitsloan.mit.edu/sites/default/files/faculty-cv/2022/11/29/cv-document-5847.pdf",
+          "to": 1991,
+          "from": 1989,
+          "institutionOriginal": "Harvard University"
+        },
+        {
+          "institution": "Duke University",
+          "role": "Assistant Professor",
+          "sourceUrl": "https://mitsloan.mit.edu/sites/default/files/faculty-cv/2022/11/29/cv-document-5847.pdf",
+          "to": 1995,
+          "from": 1991,
+          "institutionOriginal": "Duke University"
+        },
+        {
+          "institution": "Duke University",
+          "role": "Associate Professor",
+          "sourceUrl": "https://mitsloan.mit.edu/sites/default/files/faculty-cv/2022/11/29/cv-document-5847.pdf",
+          "to": 1997,
+          "from": 1995,
+          "institutionOriginal": "Duke University"
+        },
+        {
+          "institution": "International Monetary Fund",
+          "role": "Assistant Director, Research Department",
+          "sourceUrl": "https://mitsloan.mit.edu/sites/default/files/faculty-cv/2022/11/29/cv-document-5847.pdf",
+          "to": 2006,
+          "from": 2004,
+          "institutionOriginal": "International Monetary Fund"
+        },
+        {
+          "institution": "International Monetary Fund",
+          "role": "Economic Counsellor and Director, Research Department",
+          "sourceUrl": "https://mitsloan.mit.edu/sites/default/files/faculty-cv/2022/11/29/cv-document-5847.pdf",
+          "to": 2008,
+          "from": 2007,
+          "institutionOriginal": "International Monetary Fund"
+        }
+      ],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/1045",
+        "https://www.nobelprize.org/prizes/economic-sciences/2024/johnson/facts/",
+        "https://mitsloan.mit.edu/faculty/directory/simon-johnson"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "공식 API가 출생 연도만 제공하므로 정확한 발표 당시 만 나이는 미확인입니다. 나이 범위는 가능한 만 나이의 최솟값·최댓값입니다.",
+        "MIT 공식 소개가2025년 Carnegie Great Immigrants 수상자를 naturalized American citizens로 명시하며 Johnson을 포함합니다.2024년 수상 시점 국적이라고 소급하지 않습니다. 다른 시민권 유무는 미확인입니다.",
+        "학위와 경력은 본인 MIT CV 기준. Manchester 대학 잡지는 MA 수학기간을 1984–85로 서술하나 CV 학위연도는 1986이므로 학위연도는 CV 사용. 영국·미국계라는 대학 소개는 확인했으나 명시적인 법적 시민권 자료를 확보하지 않아 시민권은 검토 필요. MIT 현 재직과 과거 방문·상근은 중복 집계하지 말 것."
+      ]
+    },
+    {
+      "id": "1058",
+      "name": "Joel Mokyr",
+      "awardYear": 2025,
+      "birthDate": "1946-07-26",
+      "birthYear": 1946,
+      "birthPlaceCountry": "the Netherlands",
+      "birthCountryNow": "the Netherlands",
+      "awardDate": "2025-10-13",
+      "ageAtAward": 79,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Northwestern University",
+          "city": "Evanston, IL",
+          "country": "USA"
+        },
+        {
+          "name": "Eitan Berglas School of Economics, Tel Aviv University",
+          "city": "Tel Aviv",
+          "country": "Israel"
+        }
+      ],
+      "citizenships": [
+        {
+          "sourceUrl": "https://history.northwestern.edu/documents/people/faculty/cvs/cv-mokyr.pdf",
+          "country": "United States"
+        }
+      ],
+      "education": [
+        {
+          "institution": "Hebrew University of Jerusalem",
+          "degree": "BA",
+          "sourceUrl": "https://history.northwestern.edu/documents/people/faculty/cvs/cv-mokyr.pdf",
+          "year": 1968,
+          "institutionOriginal": "Hebrew University of Jerusalem"
+        },
+        {
+          "institution": "Yale University",
+          "degree": "MPhil",
+          "sourceUrl": "https://history.northwestern.edu/documents/people/faculty/cvs/cv-mokyr.pdf",
+          "year": 1972,
+          "institutionOriginal": "Yale University"
+        },
+        {
+          "institution": "Yale University",
+          "degree": "PhD",
+          "sourceUrl": "https://history.northwestern.edu/documents/people/faculty/cvs/cv-mokyr.pdf",
+          "year": 1974,
+          "institutionOriginal": "Yale University"
+        }
+      ],
+      "pastInstitutions": [
+        {
+          "institution": "Yale University",
+          "role": "Acting Instructor",
+          "sourceUrl": "https://history.northwestern.edu/documents/people/faculty/cvs/cv-mokyr.pdf",
+          "to": 1973,
+          "from": 1972,
+          "institutionOriginal": "Yale University"
+        },
+        {
+          "institution": "Stanford University",
+          "role": "Visiting Associate Professor of Economics",
+          "sourceUrl": "https://history.northwestern.edu/documents/people/faculty/cvs/cv-mokyr.pdf",
+          "to": 1980,
+          "from": 1979,
+          "institutionOriginal": "Stanford University"
+        },
+        {
+          "institution": "University of Chicago",
+          "role": "Visiting Associate Professor, Graduate School of Business",
+          "sourceUrl": "https://history.northwestern.edu/documents/people/faculty/cvs/cv-mokyr.pdf",
+          "to": 1981,
+          "from": 1981,
+          "institutionOriginal": "University of Chicago"
+        }
+      ],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/1058",
+        "https://www.nobelprize.org/prizes/economic-sciences/2025/mokyr/facts/",
+        "https://history.northwestern.edu/documents/people/faculty/cvs/cv-mokyr.pdf"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "2019년2월 Northwestern 공식 CV의 Citizenship: U.S.를 확인. 2025년 수상 당시 시민권 전수 조사나 모든 복수국적의 부존재를 뜻하지 않습니다.",
+        "2019년 본인 CV에 Citizenship: U.S. 명시. Tel Aviv 대학의 2026년 기사에서는 Israeli-American으로 소개하지만 출신·정체성과 시민권을 동일시하지 않기 위해 이스라엘 법적 시민권은 추가 확인 필요로 남김. Northwestern 1974년 이후 재직 및 수상 당시 Tel Aviv 소속은 Nobel 공식 수상시 소속과 별도 유지. 방문직은 role에 명시."
+      ]
+    },
+    {
+      "id": "1060",
+      "name": "Peter Howitt",
+      "awardYear": 2025,
+      "birthDate": "1946-05-31",
+      "birthYear": 1946,
+      "birthPlaceCountry": "Canada",
+      "birthCountryNow": "Canada",
+      "awardDate": "2025-10-13",
+      "ageAtAward": 79,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Brown University",
+          "city": "Providence, RI",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "McGill University",
+          "degree": "BA",
+          "sourceUrl": "https://vivo.brown.edu/display/phowitt",
+          "year": 1968,
+          "institutionOriginal": "McGill University"
+        },
+        {
+          "institution": "University of Western Ontario",
+          "degree": "MA",
+          "sourceUrl": "https://vivo.brown.edu/display/phowitt",
+          "year": 1969,
+          "institutionOriginal": "University of Western Ontario"
+        },
+        {
+          "institution": "Northwestern University",
+          "degree": "PhD",
+          "sourceUrl": "https://vivo.brown.edu/display/phowitt",
+          "year": 1973,
+          "institutionOriginal": "Northwestern University"
+        }
+      ],
+      "pastInstitutions": [
+        {
+          "institution": "University of Western Ontario",
+          "role": "Faculty",
+          "sourceUrl": "https://vivo.brown.edu/display/phowitt",
+          "to": 1996,
+          "from": 1972,
+          "institutionOriginal": "University of Western Ontario"
+        },
+        {
+          "institution": "Ohio State University",
+          "role": "Faculty",
+          "sourceUrl": "https://vivo.brown.edu/display/phowitt",
+          "to": 2000,
+          "from": 1996,
+          "institutionOriginal": "Ohio State University"
+        }
+      ],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/1060",
+        "https://www.nobelprize.org/prizes/economic-sciences/2025/howitt/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "Brown 공식 프로필의 Education and Training 표 및 재직기간에 근거. 현재 Brown의 명예교수와 수상시 Brown 소속은 별도 구분. Western 대학은 Canadian economist로 소개하지만 시민권 취득·보유의 직접 명시는 확보하지 않아 법적 시민권 검토 필요."
+      ]
+    },
+    {
+      "id": "1059",
+      "name": "Philippe Aghion",
+      "awardYear": 2025,
+      "birthDate": "1956-08-17",
+      "birthYear": 1956,
+      "birthPlaceCountry": "France",
+      "birthCountryNow": "France",
+      "awardDate": "2025-10-13",
+      "ageAtAward": 69,
+      "ageAtAwardRange": [],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Collège de France",
+          "city": "Paris",
+          "country": "France"
+        },
+        {
+          "name": "INSEAD",
+          "city": "Paris",
+          "country": "France"
+        },
+        {
+          "name": "London School of Economics and Political Science",
+          "city": "London",
+          "country": "United Kingdom"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "Université Paris 1 Panthéon-Sorbonne",
+          "degree": "DEA in Mathematical Economics",
+          "sourceUrl": "https://scholar.harvard.edu/files/aghion/files/cv_may2022.pdf",
+          "year": 1981,
+          "institutionOriginal": "Université Paris 1 Panthéon-Sorbonne"
+        },
+        {
+          "institution": "Université Paris 1 Panthéon-Sorbonne",
+          "degree": "Doctorat de troisième cycle in Mathematical Economics",
+          "sourceUrl": "https://scholar.harvard.edu/files/aghion/files/cv_may2022.pdf",
+          "year": 1983,
+          "institutionOriginal": "Université Paris 1 Panthéon-Sorbonne"
+        },
+        {
+          "institution": "Harvard University",
+          "degree": "PhD",
+          "sourceUrl": "https://scholar.harvard.edu/files/aghion/files/cv_may2022.pdf",
+          "year": 1987,
+          "institutionOriginal": "Harvard University"
+        }
+      ],
+      "pastInstitutions": [
+        {
+          "institution": "Massachusetts Institute of Technology",
+          "role": "Assistant Professor",
+          "sourceUrl": "https://scholar.harvard.edu/files/aghion/files/cv_may2022.pdf",
+          "to": 1989,
+          "from": 1987,
+          "institutionOriginal": "Massachusetts Institute of Technology"
+        },
+        {
+          "institution": "European Bank for Reconstruction and Development",
+          "role": "Deputy Chief Economist",
+          "sourceUrl": "https://scholar.harvard.edu/files/aghion/files/cv_may2022.pdf",
+          "to": 1992,
+          "from": 1990,
+          "institutionOriginal": "European Bank for Reconstruction and Development"
+        },
+        {
+          "institution": "University of Oxford",
+          "role": "Official Fellow, Nuffield College",
+          "sourceUrl": "https://scholar.harvard.edu/files/aghion/files/cv_may2022.pdf",
+          "to": 1996,
+          "from": 1992,
+          "institutionOriginal": "University of Oxford"
+        },
+        {
+          "institution": "University College London",
+          "role": "Professor of Economics",
+          "sourceUrl": "https://scholar.harvard.edu/files/aghion/files/cv_may2022.pdf",
+          "to": 2002,
+          "from": 1996,
+          "institutionOriginal": "University College London"
+        },
+        {
+          "institution": "Harvard University",
+          "role": "Professor of Economics; Robert C. Waggoner Professor from 2002",
+          "sourceUrl": "https://scholar.harvard.edu/files/aghion/files/cv_may2022.pdf",
+          "to": 2015,
+          "from": 2000,
+          "institutionOriginal": "Harvard University"
+        }
+      ],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/1059",
+        "https://www.nobelprize.org/prizes/economic-sciences/2025/aghion/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "1976–80 ENS Cachan Mathematics Section 수학은 CV에 있으나 학위명을 명시하지 않아 학위 통계에서 제외. 파리 박사와 Harvard PhD 두 학위를 모두 기록했으므로 최종 박사기관 통계는 1987 Harvard로 선택해야 함. 법적 시민권 직접 근거 미확보. Collège de France·INSEAD·LSE 수상시 소속과 전 소속은 별도."
+      ]
+    },
+    {
+      "id": "1070",
+      "name": "Michael Woodford",
+      "awardYear": 2026,
+      "birthDate": "1955-00-00",
+      "birthYear": 1955,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "2026-10-12",
+      "ageAtAward": null,
+      "ageAtAwardRange": [
+        70,
+        71
+      ],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Columbia University",
+          "city": "New York, NY",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "University of Chicago",
+          "degree": "AB",
+          "sourceUrl": "https://sites.asit.columbia.edu/econdept/wp-content/uploads/sites/18/2017/10/WebCV12-22.pdf",
+          "year": 1977,
+          "institutionOriginal": "University of Chicago"
+        },
+        {
+          "institution": "Yale University",
+          "degree": "JD",
+          "sourceUrl": "https://sites.asit.columbia.edu/econdept/wp-content/uploads/sites/18/2017/10/WebCV12-22.pdf",
+          "year": 1980,
+          "institutionOriginal": "Yale University"
+        },
+        {
+          "institution": "Massachusetts Institute of Technology",
+          "degree": "PhD in Economics",
+          "sourceUrl": "https://sites.asit.columbia.edu/econdept/wp-content/uploads/sites/18/2017/10/WebCV12-22.pdf",
+          "year": 1983,
+          "institutionOriginal": "Massachusetts Institute of Technology"
+        }
+      ],
+      "pastInstitutions": [
+        {
+          "institution": "Columbia University",
+          "role": "Assistant Professor of Economics",
+          "sourceUrl": "https://sites.asit.columbia.edu/econdept/wp-content/uploads/sites/18/2017/10/WebCV12-22.pdf",
+          "to": 1986,
+          "from": 1984,
+          "institutionOriginal": "Columbia University"
+        },
+        {
+          "institution": "University of Chicago",
+          "role": "Assistant Professor of Business Economics",
+          "sourceUrl": "https://sites.asit.columbia.edu/econdept/wp-content/uploads/sites/18/2017/10/WebCV12-22.pdf",
+          "to": 1989,
+          "from": 1986,
+          "institutionOriginal": "University of Chicago"
+        },
+        {
+          "institution": "University of Chicago",
+          "role": "Associate Professor of Economics",
+          "sourceUrl": "https://sites.asit.columbia.edu/econdept/wp-content/uploads/sites/18/2017/10/WebCV12-22.pdf",
+          "to": 1992,
+          "from": 1989,
+          "institutionOriginal": "University of Chicago"
+        },
+        {
+          "institution": "University of Chicago",
+          "role": "Professor of Economics",
+          "sourceUrl": "https://sites.asit.columbia.edu/econdept/wp-content/uploads/sites/18/2017/10/WebCV12-22.pdf",
+          "to": 1995,
+          "from": 1992,
+          "institutionOriginal": "University of Chicago"
+        },
+        {
+          "institution": "Princeton University",
+          "role": "Professor of Economics; endowed professorship from 1998",
+          "sourceUrl": "https://sites.asit.columbia.edu/econdept/wp-content/uploads/sites/18/2017/10/WebCV12-22.pdf",
+          "to": 2004,
+          "from": 1995,
+          "institutionOriginal": "Princeton University"
+        }
+      ],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/1070",
+        "https://www.nobelprize.org/prizes/economic-sciences/2026/woodford/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "공식 API가 출생 연도만 제공하므로 정확한 발표 당시 만 나이는 미확인입니다. 나이 범위는 가능한 만 나이의 최솟값·최댓값입니다.",
+        "2022년 본인 Columbia CV에서 학위와 주요 상근 경력을 확인. Columbia는 1984–86 전 소속이면서 2004년 이후 현 소속이므로 대학별 사람 수 집계에서 중복 제거 필요. 단기 방문직은 이번 목록에서 제외. 법적 시민권 직접 명시 미확보."
+      ]
+    },
+    {
+      "id": "1069",
+      "name": "Robert E. Hall",
+      "awardYear": 2026,
+      "birthDate": "1943-00-00",
+      "birthYear": 1943,
+      "birthPlaceCountry": "USA",
+      "birthCountryNow": "USA",
+      "awardDate": "2026-10-12",
+      "ageAtAward": null,
+      "ageAtAwardRange": [
+        82,
+        83
+      ],
+      "ageReference": "노벨 API dateAwarded(수상 발표일) 기준 만 나이",
+      "affiliations": [
+        {
+          "name": "Stanford University",
+          "city": "Stanford, CA",
+          "country": "USA"
+        }
+      ],
+      "citizenships": [],
+      "education": [
+        {
+          "institution": "University of California, Berkeley",
+          "degree": "BA",
+          "sourceUrl": "https://profiles.stanford.edu/robert-hall",
+          "year": null,
+          "institutionOriginal": "University of California, Berkeley"
+        },
+        {
+          "institution": "Massachusetts Institute of Technology",
+          "degree": "PhD",
+          "sourceUrl": "https://news.mit.edu/index.php/2026/robert-hall-michael-woodford-share-nobel-prize-economics-1012",
+          "year": 1967,
+          "institutionOriginal": "Massachusetts Institute of Technology"
+        }
+      ],
+      "pastInstitutions": [
+        {
+          "institution": "University of California, Berkeley",
+          "role": "Faculty; exact title and dates not verified",
+          "sourceUrl": "https://profiles.stanford.edu/robert-hall",
+          "to": null,
+          "from": null,
+          "institutionOriginal": "University of California, Berkeley"
+        },
+        {
+          "institution": "Massachusetts Institute of Technology",
+          "role": "Faculty; before joining Stanford in 1978; exact start not verified",
+          "sourceUrl": "https://profiles.stanford.edu/robert-hall",
+          "to": 1978,
+          "from": null,
+          "institutionOriginal": "Massachusetts Institute of Technology"
+        }
+      ],
+      "sources": [
+        "https://api.nobelprize.org/2.1/laureate/1069",
+        "https://www.nobelprize.org/prizes/economic-sciences/2026/hall/facts/"
+      ],
+      "coverageNotes": [
+        "출생국과 현재 국경 기준 출생국은 국적·시민권이 아닙니다.",
+        "소속기관은 노벨 공식 API의 수상 당시 소속이며 전체 경력을 뜻하지 않습니다.",
+        "학력·과거 기관은 별도 1차 자료 확인 범위만 수록합니다.",
+        "공식 API가 출생 연도만 제공하므로 정확한 발표 당시 만 나이는 미확인입니다. 나이 범위는 가능한 만 나이의 최솟값·최댓값입니다.",
+        "Stanford 본인 프로필에서 학사·박사와 전 소속 확인. MIT 2026년 공식 기사에서 PhD 1967 확인. Berkeley 학사 졸업연도와 전 소속의 정확한 재직기간은 이번 검토에서 미확인하므로 null. 미국 출생이나 Stanford 재직으로 시민권을 추정하지 않음. 현재 프로필은 Emeritus Faculty; 수상 당시 소속은 Nobel 기록 유지."
+      ]
+    }
+  ],
+  "note": "노벨 공식 API 경제학상 수상자101명 전수 대조. awardDate와 ageAtAward는 수상 발표일 기준이며 12월10일 시상식 기준이 아닙니다. birthDate의00은 공식 API의 월일 미상 표기를 보존한 값입니다. 출생국·소속국을 국적으로 추론하지 않습니다. citizenships, education, pastInstitutions가 비어 있으면 해당 정보가 없다는 뜻이 아니라 아직 검증하지 못했다는 뜻입니다. 국적·시민권은 원자료의 기재 시점 기준 일부 확인치이며 수상 당시 국적 전수통계가 아닙니다.",
+  "collectionNote": "학력은 명시된 정규 학위 및 원문이 설명하는 동등 학위만 기록하며 명예박사를 최종 연구박사로 간주하지 않습니다. 경력은 출처에서 확인된 이력이며 전체 경력의 완전한 목록은 아닙니다. 각 항목에 원문과 근거를 보존합니다."
+}

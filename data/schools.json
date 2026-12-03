@@ -1,0 +1,1760 @@
+{
+  "note": "학교 소속과 지적 학파는 별개입니다. 역사적 학파·연구 전통·방법론을 구분합니다. 넓은 연구 분류는 공식 수상 업적을 근거로 한 편집자 연결이며 특정 정치·정책 입장이나 학파 회원 자격을 뜻하지 않습니다.",
+  "categories": [
+    {
+      "kind": "school",
+      "id": "keynesian",
+      "label": "케인스주의·신고전파 종합",
+      "description": "유효수요와 거시 안정화를 중시한 전통. 뉴케인지언과 구분하며 연구 기여를 기준으로 분류합니다."
+    },
+    {
+      "kind": "school",
+      "id": "new-keynesian",
+      "label": "뉴케인지언",
+      "description": "가격·임금 경직성, 불완전정보 등 미시적 기초로 거시 변동과 안정화 정책을 설명하는 흐름."
+    },
+    {
+      "kind": "school",
+      "id": "chicago",
+      "label": "시카고학파",
+      "description": "가격이론과 시장의 작동을 강조한 지적 전통. 시카고대 소속 자체를 가입 근거로 쓰지 않습니다."
+    },
+    {
+      "kind": "school",
+      "id": "austrian",
+      "label": "오스트리아학파",
+      "description": "분산된 지식, 시장 과정과 자본·경기 이론의 전통."
+    },
+    {
+      "kind": "school",
+      "id": "stockholm",
+      "label": "스톡홀름학파",
+      "description": "저축·투자의 사전 기대와 거시 동학을 연구한 스웨덴의 역사적 전통."
+    },
+    {
+      "kind": "tradition",
+      "id": "rational-expectations",
+      "label": "새고전학파·합리적 기대",
+      "description": "합리적 기대 혁명과 정책체제 변화의 분석. 특정 정책적 입장까지 뜻하지 않습니다."
+    },
+    {
+      "kind": "tradition",
+      "id": "rbc",
+      "label": "실물경기변동(RBC)",
+      "description": "실물 충격과 동태적 일반균형으로 경기를 설명한 연구 전통."
+    },
+    {
+      "kind": "tradition",
+      "id": "institutional",
+      "label": "신제도주의·제도 분석",
+      "description": "거래비용·재산권·조직·공유자원 거버넌스의 연구 전통. 전통적 제도학파와 동일하지 않습니다."
+    },
+    {
+      "kind": "tradition",
+      "id": "behavioral",
+      "label": "행동경제학",
+      "description": "심리·제한된 합리성과 경제적 의사결정을 연결하는 연구 흐름. 거시 학파와 다른 분류 축입니다."
+    },
+    {
+      "kind": "method",
+      "id": "experimental",
+      "label": "실험경제학",
+      "description": "실험을 연구 설계로 사용하는 방법론. 학파나 정치적 입장을 의미하지 않습니다."
+    },
+    {
+      "kind": "tradition",
+      "id": "schumpeterian",
+      "label": "슘페터적 성장",
+      "description": "창조적 파괴와 혁신 경쟁을 통한 성장 이론. 모든 성장 연구자에게 붙이지 않습니다."
+    },
+    {
+      "id": "econometric-models",
+      "kind": "method",
+      "label": "계량경제 모형",
+      "description": "경제과정의 동태·거시 계량모형을 구축하는 방법론."
+    },
+    {
+      "id": "general-equilibrium",
+      "kind": "tradition",
+      "label": "일반균형·후생이론",
+      "description": "여러 시장의 동시균형, 효율성과 후생을 분석하는 이론 전통."
+    },
+    {
+      "id": "growth-history",
+      "kind": "tradition",
+      "label": "장기성장·경제사",
+      "description": "경제성장과 구조변화를 장기 역사자료로 연구하는 흐름."
+    },
+    {
+      "id": "input-output",
+      "kind": "method",
+      "label": "산업연관분석",
+      "description": "산업 간 투입·산출 관계를 계량화하는 분석 방법."
+    },
+    {
+      "id": "resource-allocation",
+      "kind": "method",
+      "label": "최적화·자원배분",
+      "description": "희소 자원의 최적 배분을 수리적으로 분석하는 방법론."
+    },
+    {
+      "id": "monetary-analysis",
+      "kind": "tradition",
+      "label": "화폐·안정화 분석",
+      "description": "화폐와 소비, 경기 및 안정화 정책을 연구하는 전통."
+    },
+    {
+      "id": "trade-theory",
+      "kind": "tradition",
+      "label": "국제무역·자본이동 이론",
+      "description": "교역과 국제 자본이동을 설명하는 이론 전통."
+    },
+    {
+      "id": "development",
+      "kind": "tradition",
+      "label": "개발·구조변환",
+      "description": "개발도상국의 생산구조, 빈곤과 성장을 연구하는 전통."
+    },
+    {
+      "id": "financial-macro",
+      "kind": "tradition",
+      "label": "금융·거시 연계",
+      "description": "금융시장과 총수요·생산·고용의 상호작용을 분석하는 흐름."
+    },
+    {
+      "id": "industrial-organization",
+      "kind": "tradition",
+      "label": "산업조직·규제이론",
+      "description": "시장구조, 시장지배력과 규제를 연구하는 전통."
+    },
+    {
+      "id": "national-accounts",
+      "kind": "method",
+      "label": "국민계정·경제측정",
+      "description": "국민소득과 지출의 일관된 통계체계를 구축하는 방법론."
+    },
+    {
+      "id": "life-cycle",
+      "kind": "tradition",
+      "label": "생애주기·저축이론",
+      "description": "소득과 소비·저축을 생애에 걸쳐 분석하는 전통."
+    },
+    {
+      "id": "public-choice",
+      "kind": "tradition",
+      "label": "공공선택·헌법경제학",
+      "description": "정치적 의사결정과 제도의 계약적·헌법적 기초를 연구하는 흐름."
+    },
+    {
+      "id": "neoclassical-growth",
+      "kind": "tradition",
+      "label": "신고전파 성장모형",
+      "description": "자본축적과 기술진보를 성장모형으로 분석하는 전통. 이념적 학파 소속을 뜻하지 않습니다."
+    },
+    {
+      "id": "probabilistic-econometrics",
+      "kind": "method",
+      "label": "확률적 계량경제학",
+      "description": "확률모형과 통계적 추론으로 경제관계를 식별하는 방법론."
+    },
+    {
+      "id": "financial-economics",
+      "kind": "tradition",
+      "label": "금융경제학·자산가격",
+      "description": "위험·수익·투자·기업재무를 분석하는 연구 전통."
+    },
+    {
+      "id": "human-capital",
+      "kind": "tradition",
+      "label": "인적자본·노동 분석",
+      "description": "교육·훈련·비시장 행동을 경제적 선택과 연결하는 흐름."
+    },
+    {
+      "id": "cliometrics",
+      "kind": "method",
+      "label": "계량경제사",
+      "description": "경제이론과 정량자료로 역사적 경제변화를 분석하는 방법론."
+    },
+    {
+      "id": "game-theory",
+      "kind": "tradition",
+      "label": "게임이론",
+      "description": "상호의존적 전략 선택, 균형과 협력을 분석하는 이론 전통."
+    },
+    {
+      "id": "information-economics",
+      "kind": "tradition",
+      "label": "정보경제학·유인",
+      "description": "비대칭정보와 유인·선별·신호를 분석하는 전통."
+    },
+    {
+      "id": "derivatives",
+      "kind": "method",
+      "label": "파생상품 가격결정",
+      "description": "위험을 복제·헤지하여 파생상품을 평가하는 방법론."
+    },
+    {
+      "id": "social-choice",
+      "kind": "tradition",
+      "label": "사회선택·후생경제학",
+      "description": "개인의 선호와 사회적 평가, 복지 및 배분을 연구하는 전통."
+    },
+    {
+      "id": "open-economy-macro",
+      "kind": "tradition",
+      "label": "개방경제 거시·통화지역",
+      "description": "환율제도와 통화·재정정책 및 최적통화지역을 분석하는 흐름."
+    },
+    {
+      "id": "microeconometrics",
+      "kind": "method",
+      "label": "미시계량·개별선택",
+      "description": "개별 자료의 표본선택과 이산선택을 분석하는 계량 방법론."
+    },
+    {
+      "id": "time-series",
+      "kind": "method",
+      "label": "경제시계열 분석",
+      "description": "변동성·공적분과 동태적 통계관계를 분석하는 방법론."
+    },
+    {
+      "id": "mechanism-design",
+      "kind": "tradition",
+      "label": "메커니즘 설계",
+      "description": "개인의 정보와 유인을 고려해 규칙과 제도를 설계하는 이론 전통."
+    },
+    {
+      "id": "new-trade",
+      "kind": "tradition",
+      "label": "신무역·경제지리",
+      "description": "규모의 경제와 입지·집적을 연결해 무역패턴을 분석하는 전통."
+    },
+    {
+      "id": "search-matching",
+      "kind": "tradition",
+      "label": "탐색·매칭이론",
+      "description": "탐색마찰과 일자리·거래 상대방의 연결을 분석하는 전통."
+    },
+    {
+      "id": "macro-identification",
+      "kind": "method",
+      "label": "거시 인과식별",
+      "description": "거시 자료에서 충격과 정책의 인과효과를 식별하는 방법론."
+    },
+    {
+      "id": "market-design",
+      "kind": "tradition",
+      "label": "시장설계·안정매칭",
+      "description": "안정적 배분과 실제 매칭·시장 제도를 설계하는 전통."
+    },
+    {
+      "id": "contract-theory",
+      "kind": "tradition",
+      "label": "계약이론",
+      "description": "관찰·계약 가능성과 유인, 소유권·통제를 분석하는 전통."
+    },
+    {
+      "id": "endogenous-growth",
+      "kind": "tradition",
+      "label": "내생적 성장",
+      "description": "지식·기술혁신의 생성을 경제모형 안에서 설명하는 전통."
+    },
+    {
+      "id": "climate-economics",
+      "kind": "tradition",
+      "label": "기후·통합평가",
+      "description": "기후변화와 경제성장을 연결하여 장기 정책을 분석하는 흐름."
+    },
+    {
+      "id": "causal-inference",
+      "kind": "method",
+      "label": "자연실험·인과추론",
+      "description": "자연실험과 준실험으로 인과효과를 식별하는 방법론."
+    },
+    {
+      "id": "banking-crises",
+      "kind": "tradition",
+      "label": "은행·금융위기 이론",
+      "description": "은행의 중개 역할·유동성·뱅크런·금융위기를 분석하는 전통."
+    },
+    {
+      "id": "gender-labor-history",
+      "kind": "tradition",
+      "label": "젠더·노동경제사",
+      "description": "여성의 고용과 임금 및 역사적 노동시장 변화를 연구하는 흐름."
+    },
+    {
+      "id": "consumption-welfare",
+      "kind": "tradition",
+      "label": "소비·빈곤·후생",
+      "description": "가계소비와 생활수준·빈곤을 측정·분석하는 연구 흐름."
+    },
+    {
+      "id": "intertemporal-macro",
+      "kind": "tradition",
+      "label": "거시정책·기간 간 선택",
+      "description": "기대·동태적 선택과 거시경제 안정화의 미시적 기초를 연구하는 흐름."
+    }
+  ],
+  "assignments": {
+    "677": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 계량경제 모형. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/1969/summary/",
+        "https://www.nobelprize.org/laureate/677"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "econometric-models"
+      ],
+      "fields": [
+        "계량경제학·동태모형"
+      ]
+    },
+    "678": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 계량경제 모형. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/1969/summary/",
+        "https://www.nobelprize.org/laureate/678"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "econometric-models"
+      ],
+      "fields": [
+        "계량경제학·동태모형"
+      ]
+    },
+    "679": {
+      "rationale": "Woodford·Goodfriend의 원 논문은 Samuelson의 신고전파 종합을 케인스적 단기 거시분석과 경쟁균형 미시분석의 결합으로 명시합니다. 공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 일반균형·후생이론. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/1970/summary/",
+        "https://www.nobelprize.org/laureate/679",
+        "https://www.richmondfed.org/publications/research/goodfriend/woodford"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "general-equilibrium",
+        "keynesian"
+      ],
+      "fields": [
+        "경제이론·정태와 동태"
+      ]
+    },
+    "680": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 장기성장·경제사. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/1971/summary/",
+        "https://www.nobelprize.org/laureate/680"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "growth-history"
+      ],
+      "fields": [
+        "경제성장·경제사"
+      ]
+    },
+    "681": {
+      "rationale": "Hicks 본인과의 AEA 학술 인터뷰는 자신의 IS–LM 정식화와 케인스 경제학의 연결을 설명합니다. 이후 견해 변화를 고려해 초기 기여의 연결로 표시합니다. 공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 일반균형·후생이론, 사회선택·후생경제학. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/1972/summary/",
+        "https://www.nobelprize.org/laureate/681",
+        "https://www.aeaweb.org/articles?id=10.1257/jep.3.4.167"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "general-equilibrium",
+        "social-choice",
+        "keynesian"
+      ],
+      "fields": [
+        "일반균형·후생경제학"
+      ]
+    },
+    "682": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 일반균형·후생이론, 사회선택·후생경제학. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/1972/summary/",
+        "https://www.nobelprize.org/laureate/682"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "general-equilibrium",
+        "social-choice"
+      ],
+      "fields": [
+        "일반균형·후생경제학"
+      ]
+    },
+    "683": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 산업연관분석. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/1973/summary/",
+        "https://www.nobelprize.org/laureate/683"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "input-output"
+      ],
+      "fields": [
+        "산업연관분석"
+      ]
+    },
+    "684": {
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/uncategorized/the-sveriges-riksbank-prize-in-economic-sciences-in-memory-of-alfred-nobel-1969-2007/",
+        "https://www.nobelprize.org/prizes/economic-sciences/1974/summary/",
+        "https://www.nobelprize.org/laureate/684"
+      ],
+      "schools": [
+        "stockholm",
+        "monetary-analysis"
+      ],
+      "fields": [
+        "화폐·경기·제도"
+      ],
+      "rationale": "노벨 공식 역사 해설이 Myrdal의 초기 거시·화폐 연구를 스톡홀름학파로 명시합니다. 공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 화폐·안정화 분석. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다."
+    },
+    "685": {
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/uncategorized/the-sveriges-riksbank-prize-in-economic-sciences-in-memory-of-alfred-nobel-1969-2007/",
+        "https://www.nobelprize.org/prizes/economic-sciences/1974/summary/",
+        "https://www.nobelprize.org/laureate/685"
+      ],
+      "schools": [
+        "austrian",
+        "monetary-analysis"
+      ],
+      "fields": [
+        "화폐·경기·제도"
+      ],
+      "rationale": "노벨 공식 역사 해설이 Hayek의 1930년대 연구를 오스트리아학파로 명시합니다. 그의 모든 연구나 정치적 입장을 단일 학파로 환원하지 않습니다. 공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 화폐·안정화 분석. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다."
+    },
+    "686": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 최적화·자원배분. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/1975/summary/",
+        "https://www.nobelprize.org/laureate/686"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "resource-allocation"
+      ],
+      "fields": [
+        "최적 자원배분"
+      ]
+    },
+    "687": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 최적화·자원배분. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/1975/summary/",
+        "https://www.nobelprize.org/laureate/687"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "resource-allocation"
+      ],
+      "fields": [
+        "최적 자원배분"
+      ]
+    },
+    "688": {
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "sourceUrls": [
+        "https://magazine.uchicago.edu/0910/features/chicago_schooled.shtml",
+        "https://www.nobelprize.org/prizes/economic-sciences/1976/summary/",
+        "https://www.nobelprize.org/laureate/688"
+      ],
+      "schools": [
+        "chicago",
+        "monetary-analysis"
+      ],
+      "fields": [
+        "소비·화폐·안정화"
+      ],
+      "rationale": "시카고대 자체 역사 해설에서 시카고학파의 중심 인물로 명시됩니다. 공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 화폐·안정화 분석. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다."
+    },
+    "689": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 국제무역·자본이동 이론. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/1977/summary/",
+        "https://www.nobelprize.org/laureate/689"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "trade-theory"
+      ],
+      "fields": [
+        "국제무역·자본이동"
+      ]
+    },
+    "690": {
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/1977/meade/lecture/",
+        "https://www.nobelprize.org/prizes/economic-sciences/1977/summary/",
+        "https://www.nobelprize.org/laureate/690"
+      ],
+      "schools": [
+        "keynesian",
+        "trade-theory"
+      ],
+      "fields": [
+        "국제무역·자본이동"
+      ],
+      "rationale": "본인의 노벨 강연이 케인스의 수요·단기 균형 분석을 자신의 국제경제 분석에 연결합니다. 연구 기여의 연결로 표시합니다. 공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 국제무역·자본이동 이론. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다."
+    },
+    "691": {
+      "status": "출처 근거 편집 분류",
+      "sourceUrls": [
+        "https://www.nobelprize.org/uploads/2018/06/simon-lecture.pdf"
+      ],
+      "schools": [
+        "behavioral"
+      ],
+      "fields": [
+        "조직·의사결정"
+      ],
+      "rationale": "본인의 노벨 강연은 행동적 기업이론과 제한된 합리성을 설명합니다. 행동경제학의 선행 연구 전통이라는 의미이며 현대 행동재무와 동일시하지 않습니다."
+    },
+    "692": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 개발·구조변환, 인적자본·노동 분석. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/1979/summary/",
+        "https://www.nobelprize.org/laureate/692"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "development",
+        "human-capital"
+      ],
+      "fields": [
+        "개발경제학"
+      ]
+    },
+    "693": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 개발·구조변환. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/1979/summary/",
+        "https://www.nobelprize.org/laureate/693"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "development"
+      ],
+      "fields": [
+        "개발경제학"
+      ]
+    },
+    "694": {
+      "rationale": "노벨 공식 역사 해설은 Klein의 초기 분석을 케인스형 거시이론으로 명시하며 이후 모형은 더 절충적으로 변했다고 설명합니다. 공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 계량경제 모형. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/1980/summary/",
+        "https://www.nobelprize.org/laureate/694",
+        "https://www.nobelprize.org/prizes/uncategorized/the-sveriges-riksbank-prize-in-economic-sciences-in-memory-of-alfred-nobel-1969-2007/"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "econometric-models",
+        "keynesian"
+      ],
+      "fields": [
+        "거시계량모형"
+      ]
+    },
+    "695": {
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "sourceUrls": [
+        "https://www.nobelprize.org/uploads/2018/06/tobin-lecture.pdf",
+        "https://www.nobelprize.org/prizes/economic-sciences/1981/summary/",
+        "https://www.nobelprize.org/laureate/695"
+      ],
+      "schools": [
+        "keynesian",
+        "financial-macro"
+      ],
+      "fields": [
+        "금융시장·거시경제"
+      ],
+      "rationale": "노벨 강연이 Keynes–Hicks 모형과 금융·실물의 결합을 중심으로 자신의 분석 틀을 설명합니다. 공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 금융·거시 연계. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다."
+    },
+    "696": {
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "sourceUrls": [
+        "https://magazine.uchicago.edu/0910/features/chicago_schooled.shtml",
+        "https://www.nobelprize.org/prizes/economic-sciences/1982/summary/",
+        "https://www.nobelprize.org/laureate/696"
+      ],
+      "schools": [
+        "chicago",
+        "industrial-organization"
+      ],
+      "fields": [
+        "산업조직·규제"
+      ],
+      "rationale": "시카고대 자체 역사 해설에서 시카고학파의 중심 인물로 명시됩니다. 공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 산업조직·규제이론. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다."
+    },
+    "697": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 일반균형·후생이론. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/1983/summary/",
+        "https://www.nobelprize.org/laureate/697"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "general-equilibrium"
+      ],
+      "fields": [
+        "일반균형"
+      ]
+    },
+    "698": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 국민계정·경제측정. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/1984/summary/",
+        "https://www.nobelprize.org/laureate/698"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "national-accounts"
+      ],
+      "fields": [
+        "국민계정"
+      ]
+    },
+    "699": {
+      "rationale": "MIT의 공식 추모 기사에서 Samuelson은 Modigliani가 케인스 경제학을 현대적 형태로 바꾸었다고 평가합니다. 금융이론 전체를 이 학파로 환원하지 않습니다. 공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 생애주기·저축이론. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/1985/summary/",
+        "https://www.nobelprize.org/laureate/699",
+        "https://news.mit.edu/2003/modigliani"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "life-cycle",
+        "keynesian"
+      ],
+      "fields": [
+        "저축·금융시장"
+      ]
+    },
+    "700": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 공공선택·헌법경제학. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/1986/summary/",
+        "https://www.nobelprize.org/laureate/700"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "public-choice"
+      ],
+      "fields": [
+        "공공선택·헌법경제학"
+      ]
+    },
+    "701": {
+      "rationale": "MIT가 보존한 본인 인터뷰에서 Solow는 단기에는 케인스주의자, 장기에는 신고전파 경제학자라고 스스로 설명합니다. 공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 신고전파 성장모형. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/1987/summary/",
+        "https://www.nobelprize.org/laureate/701",
+        "https://infinite.mit.edu/video/robert-m-solow/"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "neoclassical-growth",
+        "keynesian"
+      ],
+      "fields": [
+        "경제성장"
+      ]
+    },
+    "702": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 일반균형·후생이론. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/1988/summary/",
+        "https://www.nobelprize.org/laureate/702"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "general-equilibrium"
+      ],
+      "fields": [
+        "시장이론·자원배분"
+      ]
+    },
+    "703": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 확률적 계량경제학. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/1989/summary/",
+        "https://www.nobelprize.org/laureate/703"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "probabilistic-econometrics"
+      ],
+      "fields": [
+        "계량경제학"
+      ]
+    },
+    "704": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 금융경제학·자산가격. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/1990/summary/",
+        "https://www.nobelprize.org/laureate/704"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "financial-economics"
+      ],
+      "fields": [
+        "금융경제학"
+      ]
+    },
+    "705": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 금융경제학·자산가격. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/1990/summary/",
+        "https://www.nobelprize.org/laureate/705"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "financial-economics"
+      ],
+      "fields": [
+        "금융경제학"
+      ]
+    },
+    "706": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 금융경제학·자산가격. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/1990/summary/",
+        "https://www.nobelprize.org/laureate/706"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "financial-economics"
+      ],
+      "fields": [
+        "금융경제학"
+      ]
+    },
+    "707": {
+      "status": "출처 근거 편집 분류",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/1991/coase/lecture/"
+      ],
+      "schools": [
+        "institutional"
+      ],
+      "fields": [
+        "거래비용·재산권"
+      ],
+      "rationale": "노벨 강연이 생산의 제도적 구조와 거래비용을 연구의 중심으로 설명합니다."
+    },
+    "708": {
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "sourceUrls": [
+        "https://magazine.uchicago.edu/0910/features/chicago_schooled.shtml",
+        "https://www.nobelprize.org/prizes/economic-sciences/1992/becker/biographical/",
+        "https://www.nobelprize.org/prizes/economic-sciences/1992/summary/",
+        "https://www.nobelprize.org/laureate/708"
+      ],
+      "schools": [
+        "chicago",
+        "human-capital"
+      ],
+      "fields": [
+        "인적자본·비시장행동"
+      ],
+      "rationale": "시카고대의 학파 해설과 본인의 노벨 자서전에서 Friedman·Stigler의 지적 영향 및 공동 연구를 확인했습니다. 공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 인적자본·노동 분석. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다."
+    },
+    "709": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 계량경제사. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/1993/summary/",
+        "https://www.nobelprize.org/laureate/709"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "cliometrics"
+      ],
+      "fields": [
+        "경제사·제도변화"
+      ]
+    },
+    "710": {
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/1993/north/lecture/",
+        "https://www.nobelprize.org/prizes/economic-sciences/1993/summary/",
+        "https://www.nobelprize.org/laureate/710"
+      ],
+      "schools": [
+        "institutional",
+        "cliometrics"
+      ],
+      "fields": [
+        "경제사·제도변화"
+      ],
+      "rationale": "노벨 강연이 제도·거래비용·인지와 장기 경제변화를 연결합니다. 전통적 제도학파와 구별한 제도 분석 전통입니다. 공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 계량경제사. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다."
+    },
+    "711": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 게임이론. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/1994/summary/",
+        "https://www.nobelprize.org/laureate/711"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "game-theory"
+      ],
+      "fields": [
+        "게임이론"
+      ]
+    },
+    "712": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 게임이론. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/1994/summary/",
+        "https://www.nobelprize.org/laureate/712"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "game-theory"
+      ],
+      "fields": [
+        "게임이론"
+      ]
+    },
+    "713": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 게임이론. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/1994/summary/",
+        "https://www.nobelprize.org/laureate/713"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "game-theory"
+      ],
+      "fields": [
+        "게임이론"
+      ]
+    },
+    "714": {
+      "status": "출처 근거 편집 분류",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/1995/summary/"
+      ],
+      "schools": [
+        "rational-expectations"
+      ],
+      "fields": [
+        "합리적 기대·거시경제"
+      ],
+      "rationale": "공식 수상 근거가 합리적 기대 가설의 발전과 적용을 명시합니다. 새고전학파와 연결되는 연구 전통을 표시합니다."
+    },
+    "715": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 정보경제학·유인. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/1996/summary/",
+        "https://www.nobelprize.org/laureate/715"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "information-economics"
+      ],
+      "fields": [
+        "정보·유인"
+      ]
+    },
+    "716": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 정보경제학·유인. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/1996/summary/",
+        "https://www.nobelprize.org/laureate/716"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "information-economics"
+      ],
+      "fields": [
+        "정보·유인"
+      ]
+    },
+    "717": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 파생상품 가격결정. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/1997/summary/",
+        "https://www.nobelprize.org/laureate/717"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "derivatives"
+      ],
+      "fields": [
+        "파생상품 가격"
+      ]
+    },
+    "718": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 파생상품 가격결정. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/1997/summary/",
+        "https://www.nobelprize.org/laureate/718"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "derivatives"
+      ],
+      "fields": [
+        "파생상품 가격"
+      ]
+    },
+    "719": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 사회선택·후생경제학. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/1998/summary/",
+        "https://www.nobelprize.org/laureate/719"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "social-choice"
+      ],
+      "fields": [
+        "후생경제학"
+      ]
+    },
+    "720": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 개방경제 거시·통화지역. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/1999/summary/",
+        "https://www.nobelprize.org/laureate/720"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "open-economy-macro"
+      ],
+      "fields": [
+        "국제거시·통화지역"
+      ]
+    },
+    "732": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 미시계량·개별선택. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2000/summary/",
+        "https://www.nobelprize.org/laureate/732"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "microeconometrics"
+      ],
+      "fields": [
+        "미시계량경제학"
+      ]
+    },
+    "733": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 미시계량·개별선택. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2000/summary/",
+        "https://www.nobelprize.org/laureate/733"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "microeconometrics"
+      ],
+      "fields": [
+        "미시계량경제학"
+      ]
+    },
+    "744": {
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2001/akerlof/biographical/",
+        "https://www.brookings.edu/wp-content/uploads/1988/01/1988a_bpea_greenwald_stiglitz_hall_fischer.pdf",
+        "https://www.nobelprize.org/prizes/economic-sciences/2001/summary/",
+        "https://www.nobelprize.org/laureate/744"
+      ],
+      "schools": [
+        "new-keynesian",
+        "information-economics"
+      ],
+      "fields": [
+        "정보경제학"
+      ],
+      "rationale": "본인의 노벨 자서전이 케인스 경제학의 미시적 기초를 세우려는 연구라고 설명합니다. 이는 연구 흐름의 편집 분류입니다. 공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 정보경제학·유인. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다."
+    },
+    "745": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 정보경제학·유인. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2001/summary/",
+        "https://www.nobelprize.org/laureate/745"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "information-economics"
+      ],
+      "fields": [
+        "정보경제학"
+      ]
+    },
+    "746": {
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "sourceUrls": [
+        "https://www.brookings.edu/wp-content/uploads/1988/01/1988a_bpea_greenwald_stiglitz_hall_fischer.pdf",
+        "https://www.nobelprize.org/prizes/economic-sciences/2001/stiglitz/biographical/",
+        "https://www.nobelprize.org/prizes/economic-sciences/2001/summary/",
+        "https://www.nobelprize.org/laureate/746"
+      ],
+      "schools": [
+        "new-keynesian",
+        "information-economics"
+      ],
+      "fields": [
+        "정보경제학"
+      ],
+      "rationale": "Greenwald와의 논문은 뉴케인지언 접근을 직접 논의합니다. 다만 노벨 자서전에서 본인은 특정 학파의 회원으로 취급되는 것에 거리를 두므로 연구 기여의 연결만 뜻합니다. 공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 정보경제학·유인. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다."
+    },
+    "759": {
+      "status": "출처 근거 편집 분류",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2002/kahneman/biographical/"
+      ],
+      "schools": [
+        "behavioral"
+      ],
+      "fields": [
+        "심리학·불확실성하 의사결정"
+      ],
+      "rationale": "본인의 노벨 자서전에서 심리학 연구와 Thaler의 행동경제학 형성에 대한 기여를 설명합니다."
+    },
+    "760": {
+      "status": "출처 근거 편집 분류",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2002/summary/"
+      ],
+      "schools": [
+        "experimental"
+      ],
+      "fields": [
+        "실험경제학·시장 메커니즘"
+      ],
+      "rationale": "공식 수상 근거가 시장 메커니즘의 연구에 실험실 실험을 확립한 공헌을 명시합니다. 방법론 태그입니다."
+    },
+    "771": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 경제시계열 분석. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2003/summary/",
+        "https://www.nobelprize.org/laureate/771"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "time-series"
+      ],
+      "fields": [
+        "시계열계량"
+      ]
+    },
+    "772": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 경제시계열 분석. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2003/summary/",
+        "https://www.nobelprize.org/laureate/772"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "time-series"
+      ],
+      "fields": [
+        "시계열계량"
+      ]
+    },
+    "786": {
+      "status": "출처 근거 편집 분류",
+      "sourceUrls": [
+        "https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2004.pdf",
+        "https://www.nobelprize.org/prizes/economic-sciences/2004/kydland/biographical/"
+      ],
+      "schools": [
+        "rbc"
+      ],
+      "fields": [
+        "동태거시·경기"
+      ],
+      "rationale": "공식 심화 해설과 Kydland의 자서전이 두 사람의 실물경기변동 모형 연구를 확인합니다."
+    },
+    "787": {
+      "status": "출처 근거 편집 분류",
+      "sourceUrls": [
+        "https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2004.pdf",
+        "https://www.nobelprize.org/prizes/economic-sciences/2004/kydland/biographical/"
+      ],
+      "schools": [
+        "rbc"
+      ],
+      "fields": [
+        "동태거시·경기"
+      ],
+      "rationale": "공식 심화 해설과 Kydland의 자서전이 두 사람의 실물경기변동 모형 연구를 확인합니다."
+    },
+    "799": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 게임이론. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2005/summary/",
+        "https://www.nobelprize.org/laureate/799"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "game-theory"
+      ],
+      "fields": [
+        "게임이론·협력"
+      ]
+    },
+    "800": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 게임이론. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2005/summary/",
+        "https://www.nobelprize.org/laureate/800"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "game-theory"
+      ],
+      "fields": [
+        "게임이론·협력"
+      ]
+    },
+    "807": {
+      "rationale": "본인의 노벨 자서전은 Taylor·Calvo와 뉴케인지언형 모형을 만들었다고 설명합니다. 이후 새고전·뉴케인지언 양쪽에 비판적이었음을 함께 고려한 초기 연구 연결입니다. 공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 거시정책·기간 간 선택. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2006/summary/",
+        "https://www.nobelprize.org/laureate/807",
+        "https://www.nobelprize.org/prizes/economic-sciences/2006/phelps/biographical/"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "intertemporal-macro",
+        "new-keynesian"
+      ],
+      "fields": [
+        "거시정책·기간간 선택"
+      ]
+    },
+    "820": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 메커니즘 설계. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2007/summary/",
+        "https://www.nobelprize.org/laureate/820"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "mechanism-design"
+      ],
+      "fields": [
+        "메커니즘 설계"
+      ]
+    },
+    "821": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 메커니즘 설계. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2007/summary/",
+        "https://www.nobelprize.org/laureate/821"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "mechanism-design"
+      ],
+      "fields": [
+        "메커니즘 설계"
+      ]
+    },
+    "822": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 메커니즘 설계. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2007/summary/",
+        "https://www.nobelprize.org/laureate/822"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "mechanism-design"
+      ],
+      "fields": [
+        "메커니즘 설계"
+      ]
+    },
+    "834": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 신무역·경제지리. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2008/summary/",
+        "https://www.nobelprize.org/laureate/834"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "new-trade"
+      ],
+      "fields": [
+        "국제무역·경제지리"
+      ]
+    },
+    "846": {
+      "status": "출처 근거 편집 분류",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2009/press-release/"
+      ],
+      "schools": [
+        "institutional"
+      ],
+      "fields": [
+        "경제 거버넌스"
+      ],
+      "rationale": "공식 수상 해설이 공유자원의 제도적 거버넌스를 설명합니다. Ostrom의 다중심 거버넌스 연구를 넓은 제도 분석 전통에 연결한 편집 분류입니다."
+    },
+    "847": {
+      "status": "출처 근거 편집 분류",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2009/williamson/biographical/"
+      ],
+      "schools": [
+        "institutional"
+      ],
+      "fields": [
+        "경제 거버넌스"
+      ],
+      "rationale": "본인의 노벨 자서전에서 거래비용 경제학과 신제도경제학 연구를 확인했습니다."
+    },
+    "856": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 탐색·매칭이론. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2010/summary/",
+        "https://www.nobelprize.org/laureate/856"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "search-matching"
+      ],
+      "fields": [
+        "탐색·매칭"
+      ]
+    },
+    "857": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 탐색·매칭이론. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2010/summary/",
+        "https://www.nobelprize.org/laureate/857"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "search-matching"
+      ],
+      "fields": [
+        "탐색·매칭"
+      ]
+    },
+    "858": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 탐색·매칭이론. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2010/summary/",
+        "https://www.nobelprize.org/laureate/858"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "search-matching"
+      ],
+      "fields": [
+        "탐색·매칭"
+      ]
+    },
+    "872": {
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "sourceUrls": [
+        "https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2011-1.pdf",
+        "https://www.nobelprize.org/prizes/economic-sciences/2011/summary/",
+        "https://www.nobelprize.org/laureate/872"
+      ],
+      "schools": [
+        "rational-expectations",
+        "macro-identification"
+      ],
+      "fields": [
+        "거시 인과·실증"
+      ],
+      "rationale": "공식 심화 해설이 합리적 기대 계량경제학과 정책체제 변화의 구조적 분석을 설명합니다. 공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 거시 인과식별. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다."
+    },
+    "873": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 거시 인과식별. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2011/summary/",
+        "https://www.nobelprize.org/laureate/873"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "macro-identification"
+      ],
+      "fields": [
+        "거시 인과·실증"
+      ]
+    },
+    "882": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 시장설계·안정매칭. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2012/summary/",
+        "https://www.nobelprize.org/laureate/882"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "market-design"
+      ],
+      "fields": [
+        "매칭·시장설계"
+      ]
+    },
+    "883": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 시장설계·안정매칭. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2012/summary/",
+        "https://www.nobelprize.org/laureate/883"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "market-design"
+      ],
+      "fields": [
+        "매칭·시장설계"
+      ]
+    },
+    "894": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 금융경제학·자산가격. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2013/summary/",
+        "https://www.nobelprize.org/laureate/894"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "financial-economics"
+      ],
+      "fields": [
+        "자산가격"
+      ]
+    },
+    "895": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 금융경제학·자산가격. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2013/summary/",
+        "https://www.nobelprize.org/laureate/895"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "financial-economics"
+      ],
+      "fields": [
+        "자산가격"
+      ]
+    },
+    "896": {
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2013/shiller/biographical/",
+        "https://www.nobelprize.org/prizes/economic-sciences/2013/summary/",
+        "https://www.nobelprize.org/laureate/896"
+      ],
+      "schools": [
+        "behavioral",
+        "financial-economics"
+      ],
+      "fields": [
+        "자산가격"
+      ],
+      "rationale": "본인의 노벨 자서전과 공식 해설에서 행동경제학·행동재무의 연구 흐름을 확인했습니다. 공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 금융경제학·자산가격. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다."
+    },
+    "915": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 산업조직·규제이론. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2014/summary/",
+        "https://www.nobelprize.org/laureate/915"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "industrial-organization"
+      ],
+      "fields": [
+        "산업조직·규제"
+      ]
+    },
+    "926": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 소비·빈곤·후생. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2015/summary/",
+        "https://www.nobelprize.org/laureate/926"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "consumption-welfare"
+      ],
+      "fields": [
+        "소비·빈곤·후생"
+      ]
+    },
+    "935": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 계약이론. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2016/summary/",
+        "https://www.nobelprize.org/laureate/935"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "contract-theory"
+      ],
+      "fields": [
+        "계약이론"
+      ]
+    },
+    "936": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 계약이론. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2016/summary/",
+        "https://www.nobelprize.org/laureate/936"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "contract-theory"
+      ],
+      "fields": [
+        "계약이론"
+      ]
+    },
+    "949": {
+      "status": "출처 근거 편집 분류",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2017/summary/"
+      ],
+      "schools": [
+        "behavioral"
+      ],
+      "fields": [
+        "행동경제학"
+      ],
+      "rationale": "공식 수상 근거 자체가 행동경제학에 대한 공헌을 명시합니다."
+    },
+    "968": {
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2018/summary/",
+        "https://www.nobelprize.org/laureate/968"
+      ],
+      "schools": [
+        "climate-economics"
+      ],
+      "fields": [
+        "기후경제학·장기성장"
+      ],
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 기후·통합평가. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다."
+    },
+    "969": {
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2018/summary/",
+        "https://www.nobelprize.org/laureate/969"
+      ],
+      "schools": [
+        "endogenous-growth"
+      ],
+      "fields": [
+        "기술혁신·내생적 성장"
+      ],
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 내생적 성장. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다."
+    },
+    "982": {
+      "status": "출처 근거 편집 분류",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2019/summary/"
+      ],
+      "schools": [
+        "experimental"
+      ],
+      "fields": [
+        "개발경제학·빈곤"
+      ],
+      "rationale": "공식 수상 근거의 빈곤 완화를 위한 실험적 접근에 근거한 방법론 태그입니다. 특정 거시 학파로 분류하지 않습니다."
+    },
+    "983": {
+      "status": "출처 근거 편집 분류",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2019/summary/"
+      ],
+      "schools": [
+        "experimental"
+      ],
+      "fields": [
+        "개발경제학·빈곤"
+      ],
+      "rationale": "공식 수상 근거의 빈곤 완화를 위한 실험적 접근에 근거한 방법론 태그입니다. 특정 거시 학파로 분류하지 않습니다."
+    },
+    "984": {
+      "status": "출처 근거 편집 분류",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2019/summary/"
+      ],
+      "schools": [
+        "experimental"
+      ],
+      "fields": [
+        "개발경제학·빈곤"
+      ],
+      "rationale": "공식 수상 근거의 빈곤 완화를 위한 실험적 접근에 근거한 방법론 태그입니다. 특정 거시 학파로 분류하지 않습니다."
+    },
+    "995": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 메커니즘 설계. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2020/summary/",
+        "https://www.nobelprize.org/laureate/995"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "mechanism-design"
+      ],
+      "fields": [
+        "경매이론"
+      ]
+    },
+    "996": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 메커니즘 설계. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2020/summary/",
+        "https://www.nobelprize.org/laureate/996"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "mechanism-design"
+      ],
+      "fields": [
+        "경매이론"
+      ]
+    },
+    "1007": {
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2021/summary/",
+        "https://www.nobelprize.org/laureate/1007"
+      ],
+      "schools": [
+        "causal-inference"
+      ],
+      "fields": [
+        "노동경제학·자연실험"
+      ],
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 자연실험·인과추론. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다."
+    },
+    "1008": {
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2021/summary/",
+        "https://www.nobelprize.org/laureate/1008"
+      ],
+      "schools": [
+        "causal-inference"
+      ],
+      "fields": [
+        "인과추론·자연실험"
+      ],
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 자연실험·인과추론. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다."
+    },
+    "1009": {
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2021/summary/",
+        "https://www.nobelprize.org/laureate/1009"
+      ],
+      "schools": [
+        "causal-inference"
+      ],
+      "fields": [
+        "인과추론·자연실험"
+      ],
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 자연실험·인과추론. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다."
+    },
+    "1021": {
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2022/bernanke/biographical/",
+        "https://www.nobelprize.org/prizes/economic-sciences/2022/summary/",
+        "https://www.nobelprize.org/laureate/1021"
+      ],
+      "schools": [
+        "new-keynesian",
+        "banking-crises"
+      ],
+      "fields": [
+        "은행·금융위기"
+      ],
+      "rationale": "본인 노벨 자서전이 금융가속기를 정량적 뉴케인지언 모형에 통합한 연구를 설명합니다. 전체 업적의 단일 학파 소속을 뜻하지 않습니다. 공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 은행·금융위기 이론. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다."
+    },
+    "1022": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 은행·금융위기 이론. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2022/summary/",
+        "https://www.nobelprize.org/laureate/1022"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "banking-crises"
+      ],
+      "fields": [
+        "은행·금융위기"
+      ]
+    },
+    "1023": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 은행·금융위기 이론. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2022/summary/",
+        "https://www.nobelprize.org/laureate/1023"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "banking-crises"
+      ],
+      "fields": [
+        "은행·금융위기"
+      ]
+    },
+    "1034": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 계량경제사, 젠더·노동경제사. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2023/summary/",
+        "https://www.nobelprize.org/laureate/1034"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "cliometrics",
+        "gender-labor-history"
+      ],
+      "fields": [
+        "여성 노동시장·경제사"
+      ]
+    },
+    "1044": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 신제도주의·제도 분석. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2024/summary/",
+        "https://www.nobelprize.org/laureate/1044"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "institutional"
+      ],
+      "fields": [
+        "제도·번영"
+      ]
+    },
+    "1045": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 신제도주의·제도 분석. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2024/summary/",
+        "https://www.nobelprize.org/laureate/1045"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "institutional"
+      ],
+      "fields": [
+        "제도·번영"
+      ]
+    },
+    "1046": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 신제도주의·제도 분석. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2024/summary/",
+        "https://www.nobelprize.org/laureate/1046"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "institutional"
+      ],
+      "fields": [
+        "제도·번영"
+      ]
+    },
+    "1058": {
+      "rationale": "공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 장기성장·경제사, 계량경제사. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2025/summary/",
+        "https://www.nobelprize.org/laureate/1058"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "growth-history",
+        "cliometrics"
+      ],
+      "fields": [
+        "혁신·장기성장"
+      ]
+    },
+    "1059": {
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "sourceUrls": [
+        "https://www.nobelprize.org/uploads/2025/10/advanced-economicsciencesprize2025.pdf",
+        "https://www.nobelprize.org/prizes/economic-sciences/2025/summary/",
+        "https://www.nobelprize.org/laureate/1059"
+      ],
+      "schools": [
+        "schumpeterian",
+        "endogenous-growth"
+      ],
+      "fields": [
+        "혁신·장기성장"
+      ],
+      "rationale": "공식 심화 해설이 창조적 파괴를 통한 성장 모형과 슘페터적 성장 연구를 설명합니다. 공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 내생적 성장. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다."
+    },
+    "1060": {
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "sourceUrls": [
+        "https://www.nobelprize.org/uploads/2025/10/advanced-economicsciencesprize2025.pdf",
+        "https://www.nobelprize.org/prizes/economic-sciences/2025/summary/",
+        "https://www.nobelprize.org/laureate/1060"
+      ],
+      "schools": [
+        "schumpeterian",
+        "endogenous-growth"
+      ],
+      "fields": [
+        "혁신·장기성장"
+      ],
+      "rationale": "공식 심화 해설이 창조적 파괴를 통한 성장 모형과 슘페터적 성장 연구를 설명합니다. 공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 내생적 성장. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다."
+    },
+    "1069": {
+      "rationale": "MIT의 공식 수상 해설은 Hall·Woodford 두 사람의 연구를 현대 안정화 정책의 뉴케인지언 모형에 연결합니다. 학교 소속이 아니라 연구 기여에 따른 연결입니다. 공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 거시정책·기간 간 선택. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다.",
+      "sourceUrls": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2026/summary/",
+        "https://www.nobelprize.org/laureate/1069",
+        "https://news.mit.edu/2026/robert-hall-michael-woodford-share-nobel-prize-economics-1012"
+      ],
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "schools": [
+        "intertemporal-macro",
+        "new-keynesian"
+      ],
+      "fields": [
+        "거시 안정화의 미시적 기초"
+      ]
+    },
+    "1070": {
+      "status": "공식 수상 업적 기반 연구 전통·방법론 분류",
+      "sourceUrls": [
+        "https://fas.columbia.edu/news/professor-michael-woodford-awarded-2024-nemmers-prize-economics-0",
+        "https://www.minneapolisfed.org/article/2014/interview-with-michael-woodford",
+        "https://www.nobelprize.org/prizes/economic-sciences/2026/summary/",
+        "https://www.nobelprize.org/laureate/1070"
+      ],
+      "schools": [
+        "new-keynesian",
+        "intertemporal-macro"
+      ],
+      "fields": [
+        "거시 안정화의 미시적 기초"
+      ],
+      "rationale": "소속 대학의 수상 해설이 뉴케인지언 접근 발전에 대한 공헌을 명시하고, 미니애폴리스 연준의 본인 인터뷰도 이 모형의 주요 설계자로 소개합니다. 공식 수상 근거와 수상 업적에 대응하는 연구 전통·방법론: 거시정책·기간 간 선택. 이는 편집 분류이며 역사적 학파나 정치적 입장의 가입·동의를 뜻하지 않습니다."
+    }
+  },
+  "reviewedAt": "2026-10-17"
+}

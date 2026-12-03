@@ -1,0 +1,49 @@
+{
+  "checkedAt": "2026-10-17",
+  "educationPeople": 92,
+  "educationRecords": 128,
+  "careerPeople": 31,
+  "careerRecords": 68,
+  "citizenshipPeople": 36,
+  "classified": 101,
+  "historicalSchools": 18,
+  "categories": 49,
+  "educationMissing": [
+    {
+      "id": "686",
+      "name": "Leonid Vitaliyevich Kantorovich"
+    },
+    {
+      "id": "690",
+      "name": "James E. Meade"
+    },
+    {
+      "id": "692",
+      "name": "Theodore W. Schultz"
+    },
+    {
+      "id": "697",
+      "name": "Gerard Debreu"
+    },
+    {
+      "id": "701",
+      "name": "Robert M. Solow"
+    },
+    {
+      "id": "703",
+      "name": "Trygve Haavelmo"
+    },
+    {
+      "id": "708",
+      "name": "Gary Becker"
+    },
+    {
+      "id": "714",
+      "name": "Robert E. Lucas Jr."
+    },
+    {
+      "id": "715",
+      "name": "James A. Mirrlees"
+    }
+  ]
+}
